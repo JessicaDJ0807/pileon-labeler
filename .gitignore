@@ -1,0 +1,23 @@
+.env
+__pycache__/
+results/review_queue.jsonl
+annotation_sheet.csv
+.pytest_cache/
+.ev
+.env.*
+!.env.example
+.venv/
+.DS_Store
+*.pyc
+results/**/review_queue.jsonl
+annotation_sheet2.csv
+
+# real Bluesky data (handles, replies): shared privately, not in the public repo
+data.csv
+fixtures/
+results/**/predictions.csv
+harassment_candidates.json
+examples.md
+targets.txt
+targets2.txt
+annotation_sheet*.csv

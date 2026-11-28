@@ -1,0 +1,7 @@
+handle
+# Accounts hand-marked as public figures / officials. They get the stricter
+# label threshold (label_share_public) and no volume-only "mass" shortcut,
+# because large-scale criticism of public officials is expected (A2 policy).
+# Verified accounts, >=50k followers, and bios naming a public office are
+# detected automatically; add others here, one handle per line.
+seanlwoodcock.bsky.social

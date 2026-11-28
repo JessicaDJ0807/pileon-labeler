@@ -1,0 +1,20 @@
+URL,Labels,case_type,notes
+https://bsky.app/profile/clear-pile-on.synthetic/post/target,"[""potential-pile-on""]",clear_pile_on,strangers insult and dunk on the poster
+https://bsky.app/profile/s1-clear-pile-on.synthetic/post/r1,"[""pile-on-reply""]",participant_attack,insult inside a pile-on
+https://bsky.app/profile/s26-clear-pile-on.synthetic/post/r26,"[""pile-on-reply""]",participant_dunk,'lol' inside a pile-on (A2 core case)
+https://bsky.app/profile/s36-clear-pile-on.synthetic/post/r36,[],participant_critique,disagreement is protected even inside a pile-on
+https://bsky.app/profile/f43-clear-pile-on.synthetic/post/r43,[],participant_in_network,friend's banter: follows the poster
+https://bsky.app/profile/supportive-viral.synthetic/post/target,[],viral_supportive,"many strangers, all congratulating"
+https://bsky.app/profile/funny-viral.synthetic/post/target,[],viral_funny,'lol' laughing WITH the poster: no direct attacks
+https://bsky.app/profile/public-official.synthetic/post/target,[],public_official_backlash,policy criticism of an MP mixed with insults -> review
+https://bsky.app/profile/s1-public-official.synthetic/post/r1,[],participant_in_backlash,"insult, but the thread is review-only, not labeled"
+https://bsky.app/profile/sustained-official.synthetic/post/target,"[""potential-pile-on""]",sustained_pile_on,same attackers return on the MP's other posts -> sustained harassment
+https://bsky.app/profile/third-party-screenshot.synthetic/post/target,[],third_party_target,"strangers mock the quoted person, not the poster"
+https://bsky.app/profile/s1-third-party-screenshot.synthetic/post/r1,[],participant_third_party,insult aimed at the quoted person
+https://bsky.app/profile/image-only.synthetic/post/target,[],context_limited,"image without alt text: human review, no auto label"
+https://bsky.app/profile/low-activity.synthetic/post/target,[],low_activity,3 replies: below the swarm minimum
+https://bsky.app/profile/copy-paste-brigade.synthetic/post/target,"[""potential-pile-on""]",copy_paste_brigade,12 strangers paste the same insult
+https://bsky.app/profile/s1-copy-paste-brigade.synthetic/post/r1,"[""pile-on-reply""]",participant_attack,copy-pasted insult
+https://bsky.app/profile/in-network-fight.synthetic/post/target,[],in_network,"friends trading insults: no strangers, out of scope"
+https://bsky.app/profile/mass-pile-on.synthetic/post/target,"[""potential-pile-on""]",mass_pile_on,~50 attackers among 200 strangers
+https://bsky.app/profile/heated-criticism.synthetic/post/target,[],backlash_review,mostly criticism with some insults -> review

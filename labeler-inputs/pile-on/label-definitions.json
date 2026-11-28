@@ -1,0 +1,30 @@
+{
+  "_comment": "Label values to declare on the labeler account (Ozone > Configure > Labels). Informational severity: the labels badge content, they do not adjudicate it.",
+  "labelValues": ["potential-pile-on", "pile-on-reply"],
+  "labelValueDefinitions": [
+    {
+      "identifier": "potential-pile-on",
+      "severity": "inform",
+      "blurs": "none",
+      "defaultSetting": "warn",
+      "adultOnly": false,
+      "locales": [{
+        "lang": "en",
+        "name": "Potential pile-on",
+        "description": "This post is receiving a sudden wave of replies or quotes from accounts outside the author's network, and a meaningful share of them personally attack or mock the author. Before replying, consider whether you are adding to a pile-on."
+      }]
+    },
+    {
+      "identifier": "pile-on-reply",
+      "severity": "inform",
+      "blurs": "content",
+      "defaultSetting": "warn",
+      "adultOnly": false,
+      "locales": [{
+        "lang": "en",
+        "name": "Possible pile-on reply",
+        "description": "A reply or quote from an account outside the author's network that personally attacks or mocks the author of a post that is receiving a potential pile-on. Disagreement and criticism are not labeled."
+      }]
+    }
+  ]
+}

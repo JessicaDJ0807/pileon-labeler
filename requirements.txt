@@ -1,0 +1,12 @@
+# core (tested with Python 3.10-3.13)
+atproto==0.0.75          # needs app.bsky.unspecced.getPostThreadV2 / getPostThreadOtherV2
+python-dotenv>=1.0
+psutil>=5.9              # memory measurement in test_policy_labeler.py
+pytest>=8.0              # unit tests in tests/
+
+# stage 2 model (optional: without these the labeler uses the keyword fallback, --no-nli)
+transformers>=4.40
+torch>=2.2
+
+# stage 2 with Claude instead of NLI (optional: --stage2 llm, needs ANTHROPIC_API_KEY)
+anthropic>=2.14
