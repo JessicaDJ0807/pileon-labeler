@@ -1,0 +1,41 @@
+{
+  "finalized_at": "2026-11-29T06:59:24Z",
+  "n_reviewed": 59,
+  "n_adjudicated": 0,
+  "n_changed_from_original": 8,
+  "changes": {
+    "A-t03-T00": [
+      "none",
+      "potential-pile-on"
+    ],
+    "A-t03-r01": [
+      "none",
+      "pile-on-reply"
+    ],
+    "A-t03-r06": [
+      "none",
+      "pile-on-reply"
+    ],
+    "A-t04-T00": [
+      "none",
+      "uncertain"
+    ],
+    "A-t04-r01": [
+      "none",
+      "uncertain"
+    ],
+    "A-t04-r07": [
+      "none",
+      "uncertain"
+    ],
+    "A-t04-r09": [
+      "none",
+      "uncertain"
+    ],
+    "A-t16-r09": [
+      "pile-on-reply",
+      "none"
+    ]
+  },
+  "output": "data_reviewed.csv"
+}

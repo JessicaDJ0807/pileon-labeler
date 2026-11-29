@@ -10,7 +10,7 @@ The two evaluations answer **different questions** and must **never be merged in
 | Unit | post URL; two labels (target / reply) | conversation scenario (primary); reply level (secondary) |
 | Role | **development set**: v4 rules and thresholds were chosen on it | **independent stress test**: 16-scenario held-out split frozen before v4 existed |
 | Typical case | ~235–263 strangers per positive thread | median 7 interactions per scenario |
-| Ground truth | AI-drafted; human review **not documented** | designer-intended; human review **pending** |
+| Ground truth | AI-drafted; human review **not documented** | written with AI assistance; human review (1 reviewer) **pending** |
 | `review` class | none | explicit `Uncertain` gold; `review` predictions handled separately |
 | Systems evaluated | v3, v4 NLI, v4 Claude (Member A's runs, replay) | **v4 NLI (run by Member B with the real labeler)**, 3 baselines, A2 prototype |
 

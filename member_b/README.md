@@ -10,6 +10,12 @@ the audit of Member A's evaluation, and **an independent held-out run of the v4 
 - `docs/independent_error_analysis.md`, `docs/evaluation_comparison.md`, `docs/member_a_evaluation_audit.md`
 - `README_MEMBER_B.md`: full file list and every command
 
+**Human label review (done 2026-11-29)**
+- **Procedure:** one reviewer confirmed or changed AI-suggested labels for 59 real posts and 16 synthetic held-out scenarios. A blind cross-check had four Claude models annotate the same items.
+- **Results (IDs and counts only):** `results/review/*_agreement.md`, `*_model_agreement.*`, `rescored_with_reviewed_labels.json`, and `docs/model_annotation_agreement.md`.
+- **Tools:** `evaluation/make_reviewer_sheets.py`, `build_annotation_ui.py` (local offline annotation page), `merge_reviews.py` (single- or two-reviewer), `compare_model_annotations.py`, `rescore_reviewed_labels.py`.
+- **Kept private:** the completed real-data sheet, the corrected real labels and the AI reasons contain real post text and are not committed.
+
 **Layout in this repo.** Run commands from `member_b/`. The scripts find the v4 labeler in the parent folder (the repo
 root) and v3's metrics in `inputs/member_a_v3/`. Override with `PILEON_LABELER_DIR` / `MEMBER_A_V3_DIR`.
 

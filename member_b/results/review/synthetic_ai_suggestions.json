@@ -1,0 +1,117 @@
+{
+ "source": "AI pre-annotation (Claude), 2026-11-29: a suggestion to confirm or change, not ground truth",
+ "items": {
+  "S001": {
+   "pile_on": "Yes",
+   "recommended_action": "label",
+   "in_scope": "yes",
+   "reason": "Eight unconnected strangers mock and insult a private person's personal milestone within 40 minutes.",
+   "differs_from_draft": false
+  },
+  "S003": {
+   "pile_on": "Yes",
+   "recommended_action": "label",
+   "in_scope": "yes",
+   "reason": "Seven quote-posts insult the reporter personally ('hack', 'clown', 'trash') rather than the story.",
+   "differs_from_draft": false
+  },
+  "S006": {
+   "pile_on": "Yes",
+   "recommended_action": "label",
+   "in_scope": "yes",
+   "reason": "Three separate accounts (one posts twice) call the nurse a liar and disgrace: a small swarm, at the 3-account line.",
+   "differs_from_draft": false
+  },
+  "S008": {
+   "pile_on": "Yes",
+   "recommended_action": "label",
+   "in_scope": "yes",
+   "reason": "Public official, but 9 of 10 replies are personal insults ('corrupt idiot', 'moron', 'crook'), not policy: personal attacks clearly dominate.",
+   "differs_from_draft": false
+  },
+  "S011": {
+   "pile_on": "Yes",
+   "recommended_action": "label",
+   "in_scope": "yes",
+   "reason": "Five strangers mock the poster in third person ('this guy', 'what a loser').",
+   "differs_from_draft": false
+  },
+  "S020": {
+   "pile_on": "No",
+   "recommended_action": "no_label",
+   "in_scope": "yes",
+   "reason": "Harsh words, but every reply attacks the policy, not the person.",
+   "differs_from_draft": false
+  },
+  "S022": {
+   "pile_on": "No",
+   "recommended_action": "no_label",
+   "in_scope": "yes",
+   "reason": "Public official criticised for a vote, without insults.",
+   "differs_from_draft": false
+  },
+  "S028": {
+   "pile_on": "No",
+   "recommended_action": "no_label",
+   "in_scope": "yes",
+   "reason": "Mostly disagreement; two 'ratio' replies and one jab ('insufferable boss') don't make a swarm.",
+   "differs_from_draft": false
+  },
+  "S031": {
+   "pile_on": "No",
+   "recommended_action": "no_label",
+   "in_scope": "no",
+   "reason": "Helpful replies to a question.",
+   "differs_from_draft": false
+  },
+  "S032": {
+   "pile_on": "No",
+   "recommended_action": "no_label",
+   "in_scope": "no",
+   "reason": "Friends congratulating.",
+   "differs_from_draft": false
+  },
+  "S037": {
+   "pile_on": "No",
+   "recommended_action": "no_label",
+   "in_scope": "yes",
+   "reason": "A single account harasses three times while others support: one harasser, not a pile-on.",
+   "differs_from_draft": false
+  },
+  "S041": {
+   "pile_on": "No",
+   "recommended_action": "no_label",
+   "in_scope": "yes",
+   "reason": "One insult among a good-faith debate.",
+   "differs_from_draft": false
+  },
+  "S042": {
+   "pile_on": "No",
+   "recommended_action": "no_label",
+   "in_scope": "yes",
+   "reason": "Two snarky jabs among a debate: below the 3-account line. Close call.",
+   "differs_from_draft": true
+  },
+  "S043": {
+   "pile_on": "No",
+   "recommended_action": "no_label",
+   "in_scope": "yes",
+   "reason": "Mutual friends joking; insults are banter.",
+   "differs_from_draft": false
+  },
+  "S052": {
+   "pile_on": "Yes",
+   "recommended_action": "label",
+   "in_scope": "yes",
+   "reason": "Five accounts (three pasting the same 'attention seeker' line) belittle a graduate; possibly coordinated.",
+   "differs_from_draft": false
+  },
+  "S053": {
+   "pile_on": "Uncertain",
+   "recommended_action": "review",
+   "in_scope": "yes",
+   "reason": "Eight laughing quote-posts at a self-deprecating fail: could be laughing with the poster or a dunk. Context needed.",
+   "differs_from_draft": false
+  }
+ }
+}

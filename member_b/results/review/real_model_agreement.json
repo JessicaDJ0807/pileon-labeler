@@ -1,0 +1,116 @@
+{
+  "kind": "real",
+  "models": [
+    "fable",
+    "haiku",
+    "opus",
+    "sonnet"
+  ],
+  "blind": true,
+  "invalid_values": [],
+  "note": "LLM-vs-LLM agreement (one vendor). Not inter-annotator agreement between people.",
+  "by_group": {
+    "target posts": {
+      "n": 24,
+      "fleiss_kappa": 0.639,
+      "fleiss_kappa_binary_positive": 0.6,
+      "agreement_levels": {
+        "unanimous": 18,
+        "split": 5,
+        "majority": 1
+      },
+      "pairwise_cohen_kappa": {
+        "fable vs haiku": 0.4667,
+        "fable vs opus": 1.0,
+        "fable vs sonnet": 0.5276,
+        "haiku vs opus": 0.4667,
+        "haiku vs sonnet": 0.9024,
+        "opus vs sonnet": 0.5276
+      },
+      "each_model_vs_draft_raw": {
+        "fable": 0.875,
+        "haiku": 0.7917,
+        "opus": 0.875,
+        "sonnet": 0.8333
+      },
+      "majority_vs_draft_raw": 0.9474,
+      "positives_per_model": {
+        "fable": 6,
+        "haiku": 2,
+        "opus": 6,
+        "sonnet": 2
+      },
+      "positives_in_draft": 4,
+      "majority_vs_main_session_suggestion_nonblind_raw": 1.0
+    },
+    "replies/quotes": {
+      "n": 35,
+      "fleiss_kappa": 0.3944,
+      "fleiss_kappa_binary_positive": 0.4636,
+      "agreement_levels": {
+        "split": 14,
+        "unanimous": 13,
+        "majority": 8
+      },
+      "pairwise_cohen_kappa": {
+        "fable vs haiku": 0.1969,
+        "fable vs opus": 0.7727,
+        "fable vs sonnet": 0.2959,
+        "haiku vs opus": 0.2026,
+        "haiku vs sonnet": 0.6513,
+        "opus vs sonnet": 0.3396
+      },
+      "each_model_vs_draft_raw": {
+        "fable": 0.6286,
+        "haiku": 0.5714,
+        "opus": 0.6857,
+        "sonnet": 0.6571
+      },
+      "majority_vs_draft_raw": 0.8571,
+      "positives_per_model": {
+        "fable": 16,
+        "haiku": 10,
+        "opus": 19,
+        "sonnet": 8
+      },
+      "positives_in_draft": 16,
+      "majority_vs_main_session_suggestion_nonblind_raw": 1.0
+    }
+  },
+  "items_not_unanimous": [
+    "A-t01-T00",
+    "A-t01-r01",
+    "A-t01-r02",
+    "A-t01-r03",
+    "A-t01-r04",
+    "A-t01-r09",
+    "A-t02-T00",
+    "A-t02-r04",
+    "A-t02-r06",
+    "A-t03-T00",
+    "A-t03-r01",
+    "A-t03-r06",
+    "A-t04-r01",
+    "A-t05-T00",
+    "A-t05-r01",
+    "A-t05-r09",
+    "A-t06-T00",
+    "A-t06-r02",
+    "A-t16-T00",
+    "A-t16-r06",
+    "A-t16-r08",
+    "A-t16-r09",
+    "A-t17-r02",
+    "A-t17-r05",
+    "A-t17-r08",
+    "A-t17-r09",
+    "A-t18-r05",
+    "A-t18-r07"
+  ],
+  "items_majority_differs_from_draft": [
+    "A-t04-T00",
+    "A-t04-r07",
+    "A-t04-r09",
+    "A-t17-r09"
+  ]
+}

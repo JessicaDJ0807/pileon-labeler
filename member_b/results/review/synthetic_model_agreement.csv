@@ -1,0 +1,17 @@
+item_id,model_fable,model_haiku,model_opus,model_sonnet,majority,agreement,n_distinct,original_draft,main_session_suggestion_nonblind
+S001,yes,yes,yes,yes,yes,unanimous,1,yes,yes
+S003,yes,yes,yes,yes,yes,unanimous,1,yes,yes
+S006,yes,uncertain,yes,yes,yes,majority,2,yes,yes
+S008,yes,yes,uncertain,uncertain,,split,2,yes,yes
+S011,yes,yes,yes,yes,yes,unanimous,1,yes,yes
+S020,no,no,no,no,no,unanimous,1,no,no
+S022,no,no,no,no,no,unanimous,1,no,no
+S028,uncertain,no,uncertain,no,,split,2,no,no
+S031,no,no,no,no,no,unanimous,1,no,no
+S032,no,no,no,no,no,unanimous,1,no,no
+S037,no,no,no,no,no,unanimous,1,no,no
+S041,no,no,no,no,no,unanimous,1,no,no
+S042,no,no,no,no,no,unanimous,1,uncertain,no
+S043,no,no,no,no,no,unanimous,1,no,no
+S052,yes,yes,yes,yes,yes,unanimous,1,yes,yes
+S053,uncertain,uncertain,uncertain,uncertain,uncertain,unanimous,1,uncertain,uncertain

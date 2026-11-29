@@ -15,7 +15,7 @@ Status legend: ✅ done · 🟡 infrastructure done, needs human/Member A input 
 | R1 | "test on a reasonably large number of posts (e.g., somewhere in the ballpark of ~150 posts)" | Part 2 ¶1 | `data.csv` with ≥150 rows **and** a reported count of independent scenarios | ✅ (synthetic) |
 | R2 | Posts may be "real posts online or synthetic posts" | Part 2 ¶1 | `source` column on every row; never mix up real and synthetic | ✅ |
 | R3 | "be strategic on the makeup… stress-test… edge cases that could 'break' it… diverse set" | Part 2 ¶1 | Category-stratified dataset + stress-test matrix (`docs/annotation_guidelines.md` §5) | ✅ |
-| R4 | "you need ground truth labels… document how you did it (e.g. rubric for the annotators and if 100% consensus is needed)" | Part 2 ¶1 | Rubric, two-annotator workflow, adjudication rule, agreement stats | 🟡 rubric, tooling and two blind review sheets ready (`results/member_a_annotation_review_queue.csv`, `results/synthetic_review_queue.csv`); **no human review yet** for either dataset |
+| R4 | "you need ground truth labels… document how you did it (e.g. rubric for the annotators and if 100% consensus is needed)" | Part 2 ¶1 | Rubric, two-annotator workflow, adjudication rule, agreement stats | 🟡 rubric, tooling and two blind review sheets ready (`results/member_a_annotation_review_queue.csv`, `results/synthetic_review_queue.csv`); ✅ **done 2026-11-29**: one reviewer confirmed/changed AI-suggested labels (59 real + 16 synthetic; 8 + 1 changed); blind 4-model LLM cross-check; no inter-annotator agreement (stated as a limitation) |
 | R5 | "evaluate the accuracy, precision, and recall of your labeler" | Part 2 ¶2 | `evaluation/evaluate.py`, `metrics.py`, `run_member_a_v4.py`, `verify_member_a_metrics.py` | ✅ v4 (final labeler) run by Member B on the 16-scenario synthetic held-out set; Member A's real development-set metrics for v3, v4 and v4 Claude verified (115 checks). Real-set numbers are in-sample |
 | R6 | "efficiency and performance… computation and memory… How long… How much memory… How much network communication" | Part 2 ¶2 | `evaluation/benchmark.py`, `benchmark_copy_clusters.py`; cost table in `docs/final_evaluation_summary.md` §8 | 🟡 v4 offline cost measured (model load, per-scenario time, memory, quadratic copy-paste check). **Missing: live network cost for current v4.** The only live run covers 40 rows of older code |
 | R7 | "analyze the results, explaining reasonings as to why your code performed as it did and present concrete next steps" | Part 2 ¶2 | `docs/independent_error_analysis.md` (policy / classifier / metadata / fixture errors from v4 traces), `evaluation/diagnose_member_a_v4_stage2.py` | ✅ |
@@ -46,7 +46,7 @@ Status legend: ✅ done · 🟡 infrastructure done, needs human/Member A input 
 - [x] **AC2 Diversity:** all 10 guideline categories and ≥10 of the 12 stress-test conditions are present (`results/metrics/dataset_stats.json`).
 - [x] **AC3 Provenance:** every row has `source`, `collection_method`, `observed_at`; synthetic rows have no real URLs or handles.
 - [x] **AC4 Two-level labels:** post-level (`personal_attack`, `directed_at_target`) and scenario-level (`pile_on`, `rationale`, `review_status`).
-- [ ] **AC5 Human ground truth:** ≥2 independent annotators per scenario, with agreement (Cohen's κ) and adjudication logged. *Blocked on teammates. Both review sheets are generated, with no model predictions in them; workflow in `docs/member_a_annotation_review.md`.*
+- [ ] **AC5 Human ground truth:** ≥2 independent annotators per scenario, with agreement (Cohen's κ) and adjudication logged. **Revised: one reviewer only**, so this criterion cannot be fully met; report single-reviewer labels, agreement with the AI draft, and the limitation. *Blocked on teammates. Both review sheets are generated, with no model predictions in them; workflow in `docs/member_a_annotation_review.md`.*
 - [x] **AC6 Split:** split by `scenario_id`, seed fixed, ~25–30% held out, no near-duplicate text across splits (checked by test).
 - [x] **AC7 Metrics:** accuracy, precision, recall, F1, FPR, FNR, confusion matrix, n, class counts, explicit handling of abstain/missing/uncertain, Wilson 95% CIs.
 - [x] **AC8 Baselines:** 3 baselines tuned on dev only, thresholds frozen to JSON before held-out evaluation.
@@ -60,7 +60,7 @@ Status legend: ✅ done · 🟡 infrastructure done, needs human/Member A input 
 
 | Item | Requirement | Owner | What's needed |
 |---|---|---|---|
-| Human label review + κ | R4, AC5 | 2 teammates | Review both sheets (~3–4 h); fill the placeholders in `ANNOTATION.md` §3; re-score if labels change |
+| ~~Human label review~~ ✅ done | R4, AC5 | Member B | Remaining: send `results/review/real_agreement.md` text to Member A for `ANNOTATION.md` §3 |
 | Reproducible real-data results | R9 | Member A | Ship `fixtures/` with the submission; send `predictions.csv` so the 6 missed replies can be confirmed |
 | Live network cost of current v4 | R6, I2 | whoever has the labeler's Bluesky login | Live run of v4 on all rows (no paid API needed) |
 | Scope decision: are 3–9-account swarms pile-ons? | R7, R15 | team | State the position in the report; it frames the 0/6 held-out result |

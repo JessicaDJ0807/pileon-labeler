@@ -1,0 +1,17 @@
+﻿item_id,card,n_posts,pile_on,recommended_action,in_scope,note,ai_suggested,kept_ai_suggestion
+S041,datasets/annotations/scenario_cards.md  →  ## S041,14,No,no_label,yes,,No,yes
+S008,datasets/annotations/scenario_cards.md  →  ## S008,11,Yes,label,yes,,Yes,yes
+S022,datasets/annotations/scenario_cards.md  →  ## S022,8,No,no_label,yes,,No,yes
+S031,datasets/annotations/scenario_cards.md  →  ## S031,13,No,no_label,no,,No,yes
+S003,datasets/annotations/scenario_cards.md  →  ## S003,8,Yes,label,yes,,Yes,yes
+S042,datasets/annotations/scenario_cards.md  →  ## S042,11,No,no_label,yes,,No,yes
+S032,datasets/annotations/scenario_cards.md  →  ## S032,16,No,no_label,no,,No,yes
+S037,datasets/annotations/scenario_cards.md  →  ## S037,12,No,no_label,yes,,No,yes
+S052,datasets/annotations/scenario_cards.md  →  ## S052,7,Yes,label,yes,,Yes,yes
+S001,datasets/annotations/scenario_cards.md  →  ## S001,9,Yes,label,yes,,Yes,yes
+S006,datasets/annotations/scenario_cards.md  →  ## S006,5,Yes,label,yes,,Yes,yes
+S053,datasets/annotations/scenario_cards.md  →  ## S053,9,Uncertain,review,yes,It could be friends joking or strangers bullying. It's hard to tell.,Uncertain,yes
+S028,datasets/annotations/scenario_cards.md  →  ## S028,17,No,no_label,yes,,No,yes
+S020,datasets/annotations/scenario_cards.md  →  ## S020,7,No,no_label,yes,,No,yes
+S011,datasets/annotations/scenario_cards.md  →  ## S011,6,Yes,label,yes,,Yes,yes
+S043,datasets/annotations/scenario_cards.md  →  ## S043,6,No,no_label,yes,,No,yes

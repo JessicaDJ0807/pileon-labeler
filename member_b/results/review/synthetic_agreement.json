@@ -1,0 +1,41 @@
+{
+  "kind": "synthetic",
+  "mode": "single_reviewer",
+  "merged_at": "2026-11-29T06:54:02Z",
+  "reviewers": [
+    "Member B"
+  ],
+  "n_items": 16,
+  "note": "One reviewer: no inter-annotator agreement exists. 'reviewer_vs_draft' compares the human decision with the original AI-assisted label; it is not a reliability measure.",
+  "by_group": {
+    "all": {
+      "reviewer_vs_draft": {
+        "n": 16,
+        "raw_agreement": 0.9375,
+        "cohen_kappa": 0.8904,
+        "pairs": {
+          "no | no": 8,
+          "no | uncertain": 1,
+          "uncertain | uncertain": 1,
+          "yes | yes": 6
+        }
+      },
+      "reviewer_vs_draft_binary_positive": {
+        "n": 16,
+        "raw_agreement": 1.0,
+        "cohen_kappa": 1.0,
+        "pairs": {
+          "False | False": 10,
+          "True | True": 6
+        }
+      },
+      "uncertain": 1
+    }
+  },
+  "n_changed_from_draft": 1,
+  "ai_preannotation": {
+    "n_with_suggestion": 16,
+    "n_decision_differs_from_suggestion": 0,
+    "n_any_field_changed": 0
+  }
+}

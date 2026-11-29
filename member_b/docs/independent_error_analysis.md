@@ -9,7 +9,7 @@
 | **[D]** | follows from the text in `data.csv` |
 | **[INF]** | inferred; needs Member A's `predictions.csv` to confirm |
 
-Ground truth: real set = AI-drafted, not human-reviewed. Synthetic set = designer-intended, not human-reviewed.
+Ground truth: real set = AI-drafted, not human-reviewed. Synthetic set = scenarios and labels written with AI assistance, not human-reviewed.
 
 ---
 

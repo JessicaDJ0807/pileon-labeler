@@ -14,7 +14,7 @@ No credentials are needed for anything except search-based candidate collection
 ## Reproduce every result (≈1 minute, offline)
 ```bash
 python src/prepare_dataset.py              # rebuild data.csv, scenario_labels.csv, splits (respects the freeze)
-python -m pytest evaluation/ -q            # 73 tests (54 framework + 12 Member A audit + 7 v4 adapter)
+python -m pytest evaluation/ -q            # 78 tests (54 framework + 12 Member A audit + 7 v4 adapter)
 python evaluation/evaluate.py --suite      # all systems × dev/held-out -> results/metrics/summary.md
 python evaluation/error_analysis.py        # FP/FN reports -> results/error_analysis/
 python evaluation/benchmark.py --all       # latency/memory/network -> results/benchmarks/summary.md
@@ -70,13 +70,15 @@ Member A's files (`member A/` = v3 hand-off; `pileon-labeler/` = v4 repository) 
 python evaluation/audit_member_a_data.py         # data.csv structure, consistency, flags, 90-row review queue
 python evaluation/verify_member_a_metrics.py     # v3 / v4 NLI / v4 Claude / live run: 115 arithmetic checks + figures
 python evaluation/make_synthetic_review_queue.py # blind 2-reviewer sheet for our scenarios (held-out first)
+python evaluation/make_reviewer_sheets.py       # blind sheets per reviewer -> results/review/ (real ones are PRIVATE)
+python evaluation/merge_reviews.py merge|finalize ...   # agreement, kappa, adjudication, corrected labels (docs/reviewer_instructions.md)
 
 # run the REAL v4 labeler on our scenarios (needs the arm64 venv with torch; see requirements-member-a-v4.txt)
 .venv-a/bin/python evaluation/run_member_a_v4.py --split heldout     # independent test (logged); also --split dev
 .venv-a/bin/python evaluation/diagnose_member_a_v4_stage2.py --split heldout   # classifier-only diagnostic
 .venv-a/bin/python evaluation/compare_heldout_systems.py             # v4 vs baselines, same 14 scenarios
 .venv-a/bin/python evaluation/benchmark_copy_clusters.py             # copy-paste check scaling (slow: ~30 min)
-python -m pytest evaluation/ -q                                      # 73 tests
+python -m pytest evaluation/ -q                                      # 78 tests
 ```
 | File | Purpose |
 |---|---|

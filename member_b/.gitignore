@@ -10,3 +10,10 @@ results/member_a_v4/fixtures_*/
 .venv*/
 __pycache__/
 .pytest_cache/
+# human review: everything with real post text stays private (sheets, annotator pages, adjudication,
+# corrected labels, AI suggestion reasons, raw model annotations); ID/count summaries are committed
+results/review/real_reviewer1*
+results/review/real_adjudication.csv
+results/review/real_ai_suggestions.json
+results/review/real_model_annotations/
+results/review/data_reviewed.csv

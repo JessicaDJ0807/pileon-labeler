@@ -1,0 +1,17 @@
+item_id,card,original_label,reviewer_decision,reviewer_note,status,final_decision,final_recommended_action,adjudicator,explanation
+S001,datasets/annotations/scenario_cards.md  →  ## S001,yes,yes,,SINGLE,yes,label,Member B,
+S003,datasets/annotations/scenario_cards.md  →  ## S003,yes,yes,,SINGLE,yes,label,Member B,
+S006,datasets/annotations/scenario_cards.md  →  ## S006,yes,yes,,SINGLE,yes,label,Member B,
+S008,datasets/annotations/scenario_cards.md  →  ## S008,yes,yes,,SINGLE,yes,label,Member B,
+S011,datasets/annotations/scenario_cards.md  →  ## S011,yes,yes,,SINGLE,yes,label,Member B,
+S020,datasets/annotations/scenario_cards.md  →  ## S020,no,no,,SINGLE,no,no_label,Member B,
+S022,datasets/annotations/scenario_cards.md  →  ## S022,no,no,,SINGLE,no,no_label,Member B,
+S028,datasets/annotations/scenario_cards.md  →  ## S028,no,no,,SINGLE,no,no_label,Member B,
+S031,datasets/annotations/scenario_cards.md  →  ## S031,no,no,,SINGLE,no,no_label,Member B,
+S032,datasets/annotations/scenario_cards.md  →  ## S032,no,no,,SINGLE,no,no_label,Member B,
+S037,datasets/annotations/scenario_cards.md  →  ## S037,no,no,,SINGLE,no,no_label,Member B,
+S041,datasets/annotations/scenario_cards.md  →  ## S041,no,no,,SINGLE,no,no_label,Member B,
+S042,datasets/annotations/scenario_cards.md  →  ## S042,uncertain,no,,SINGLE,no,no_label,Member B,
+S043,datasets/annotations/scenario_cards.md  →  ## S043,no,no,,SINGLE,no,no_label,Member B,
+S052,datasets/annotations/scenario_cards.md  →  ## S052,yes,yes,,SINGLE,yes,label,Member B,
+S053,datasets/annotations/scenario_cards.md  →  ## S053,uncertain,uncertain,It could be friends joking or strangers bullying. It's hard to tell.,SINGLE,uncertain,review,Member B,It could be friends joking or strangers bullying. It's hard to tell.

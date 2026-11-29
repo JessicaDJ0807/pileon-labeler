@@ -35,7 +35,7 @@ Tags: **[verified]** = re-run or recomputed by Member B · **[reported]** = Memb
 - **Real data [reported]:** 6 missed replies (3 attacks, 3 mocking "dunks"). They are likely handle or name jokes and quote-dunks without insult words. 0 false positives, but 12 snarky critiques match the insult rules and are saved only by the thread gate.
 
 **Caveats (say them out loud)**
-- **Labels:** real labels were drafted with AI help, synthetic labels by their designer. **No human review yet.** Two blind review sheets are ready.
+- **Labels:** real labels were drafted with AI help, synthetic scenarios and labels were also drafted with AI assistance. **No human review yet.** Two blind review sheets are ready.
 - **Thresholds and rules were tuned on the same 24 conversations we report:** a best case.
 - **Cost [verified]:** v4 NLI on an M5 Pro takes ~4 s to load the model, 0.3 s per scenario and ~0.8 GB of memory. The copy-paste check alone takes ~3 s on a real 250-reply thread and grows quadratically (76 s at 1,000; ~20 min at 4,000). The only live-API run is 40 rows of **older code**; Claude's cost is unmeasured because its answers came from a cache.
 

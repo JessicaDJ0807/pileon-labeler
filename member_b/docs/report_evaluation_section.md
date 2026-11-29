@@ -14,8 +14,12 @@
 
 **Ground truth.**
 - *Real set:* labels drafted with AI assistance against a written rubric. A pile-on needs multiple out-of-network accounts personally attacking or mocking one identifiable poster; criticism, support and third-party insults are never positive.
-- *Synthetic set:* the designer's intended labels, including an explicit *Uncertain* class.
-- [TEAM: replace this sentence once review is done: "Two members independently reviewed all positives, all borderline rows and a sample of negatives (Cohen's κ = __); disagreements were resolved by __."] Until then, the labels are unreviewed.
+- *Synthetic set:* scenarios and intended labels written with AI assistance, including an explicit *Uncertain* class.
+- **Human review (one reviewer).** An AI pass (Claude) first suggested a label with a one-line reason for every item. One team member then checked each item, without seeing the original draft labels or model predictions, and confirmed or changed it; the reviewer's decision is final.
+  - *Real set:* 59 posts were reviewed: all 24 conversation-level decisions, all drafted positives, all borderline rows and the hardest negatives. The reviewer agreed with the original AI-assisted draft on 92% of conversations and 83% of replies. 8 labels changed: one conversation became a pile-on and one became *uncertain*. The other 205 rows (all drafted negatives) were not re-reviewed.
+  - *Synthetic held-out set:* all 16 scenarios were reviewed; 1 label changed.
+  - **Limitations:** with a single reviewer there is no inter-annotator agreement. Because the reviewer confirmed AI suggestions, the labels are not independent of AI judgment.
+  - **LLM cross-check:** four Claude models labeled the same items blind. LLM-to-LLM agreement (Fleiss' κ) was 0.64 on conversations, 0.39 on replies and 0.81 on synthetic scenarios; low-agreement items were prioritized. This is agreement between models, not between people.
 
 **Why this evaluation fits a pile-on labeler.**
 - A pile-on is a property of a *conversation*: one "lol" is harmless, while ten strangers posting "lol" at a person's milestone are not. So the primary unit is the conversation (the target post's `potential-pile-on` label), and reply-level labels are scored separately.
@@ -28,18 +32,22 @@
 
 ## 4. Results
 
+All numbers below use the **human-reviewed labels**. *Uncertain* items are excluded.
+
 | | Pile-on posts caught | Attacking replies caught | False positives |
 |---|---|---|---|
-| Real set, v3 (earlier iteration) | 3/4 | 4/16 | 3 critics flagged |
-| **Real set, v4 (final, default)** | **4/4** (95% CI 0.51–1.00) | **10/16** (0.39–0.82) | **0** |
-| Real set, v4 with optional Claude classifier¹ | 4/4 | 14/16 | 0 |
-| **Synthetic held-out, v4** | **0/6** (0.00–0.39) | 0/36 | **0/8** |
-| Synthetic held-out, hostile-keyword baseline | 6/6 | – | 3/8 |
-| Synthetic held-out, volume baseline | 5/6 | – | 8/8 |
+| Real set, v3 (earlier iteration) | 3/5 | 3–4/17 | 3–4 replies |
+| **Real set, v4 (final, default)** | **4/5** (95% CI 0.38–0.96) | **9–10/17** (≈0.31–0.78) | **0–1** |
+| Real set, v4 with optional Claude classifier¹ | 4/5 | 13–14/17 | 0–1 |
+| **Synthetic held-out, v4** | **0/6** (0.00–0.39) | 0/36 | **0/9** |
+| Synthetic held-out, hostile-keyword baseline | 6/6 | – | 4/9 |
+| Synthetic held-out, volume baseline | 5/6 | – | 9/9 |
 
 ¹Answers replayed from a saved cache; not tested on held-out data, and cost not measured.
 
-The real-set rows are **in-sample**: v4's thresholds and rules were tuned on these 24 conversations.
+- **Where the ranges come from:** Member A's per-row predictions are unavailable. Each changed row's prediction was deduced from the per-case-type counts, except one reply (the profane critique that review moved to "not an attack"), whose prediction can't be deduced. Hence ranges like 9–10/17.
+- **Against the original draft labels,** v4 scored 4/4 posts and 10/16 replies with 0 false positives. Review added one pile-on conversation that every version misses: a heated political argument with only about a dozen strangers.
+- **The real-set rows are in-sample:** v4's thresholds and rules were tuned on these 24 conversations.
 
 **Cost** (Apple M5 Pro, replay):
 - loading the NLI model ≈ 4 s;
@@ -53,6 +61,7 @@ The labeler's copy-paste check grows quadratically: about 3 s for a 250-reply th
 **Why it performed this way.**
 - **Policy scope, not the model, explains the held-out result.** v4 never labels a thread with fewer than 10 replies+quotes or fewer than about 10 attackers ("five attackers is an argument, not a swarm").
   - Every held-out pile-on we wrote involves 3–10 accounts, so all were skipped. One public-figure swarm was 60% abusive but had only about 6 attackers, so it went to human review.
+  - The same rule explains the one real conversation the reviewed labels add and every version misses: a heated political argument in which only about a dozen strangers took part.
   - The same rule gives v4 its strength: no false alarms on harsh criticism, single-account harassment, satire, third-party targets or public-official backlash, in either dataset.
 - **The reply classifier is the second bottleneck.** Run on every held-out reply, it finds 20 of 43 directed attacks (precision 0.91). It misses attacks that do not address the poster as "you" ("this man is a walking joke"), bare insults ("moron") and dismissals.
   - On the real set, the remaining misses are name or handle jokes and quote-dunks without insult words. The optional Claude classifier closes most of that gap (14/16).

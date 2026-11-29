@@ -1,0 +1,13 @@
+{
+  "finalized_at": "2026-11-29T06:54:02Z",
+  "n_reviewed": 16,
+  "n_adjudicated": 0,
+  "n_changed_from_original": 1,
+  "changes": {
+    "S042": [
+      "uncertain",
+      "no"
+    ]
+  },
+  "output": "scenario_labels_reviewed.csv"
+}

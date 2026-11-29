@@ -28,11 +28,11 @@
 
 ## 3. Annotation and verification status
 - **Real set: AI-drafted labels, human review not documented.** `ANNOTATION.md` still contains `[team: confirm]` / `[team: fill in]`.
-- **Synthetic set: designer-intended labels, not yet reviewed.**
+- **Synthetic set: scenarios and intended labels written with AI assistance, not yet reviewed.**
 - **Review sheets (no model predictions in either):**
   - `results/member_a_annotation_review_queue.csv` (90 rows): all 20 positives, all 7 BORDERLINE rows, 22 criticism and 13 third-party rows, plus sampled negatives;
   - `results/synthetic_review_queue.csv` (54 scenarios, held-out first).
-- **No inter-annotator agreement exists yet**, for either set. Workflow: `docs/member_a_annotation_review.md`.
+- **Done 2026-11-29: one human reviewer**, confirming or changing AI suggestions. Agreement with the AI draft: 92% of conversations, 83% of replies, 94% of scenarios; 8 of 59 real and 1 of 16 synthetic labels changed. This is not inter-annotator agreement. A blind four-model LLM cross-check gave Fleiss' κ 0.64 / 0.39 / 0.81 (`docs/model_annotation_agreement.md`). Workflow: `docs/member_a_annotation_review.md`.
 
 ## 4. Evaluation design
 - **Development set:** per-label metrics from Member A's replay runs (v3, v4 NLI, v4 Claude).
@@ -44,6 +44,17 @@
   - Member A's own `test_policy_labeler.py`, replaying the same fixtures, gives identical predictions.
 
 ## 5. Performance
+
+> **Update 2026-11-29: human-reviewed labels.**
+> - **The review:** one reviewer confirmed or changed AI-suggested labels for 59 real posts and 16 held-out scenarios. Real labels changed: 8 of 59 (t03 became a pile-on; t04 became uncertain; one reply became not-an-attack). Synthetic: 1 of 16 (S042 became No).
+> - **Re-scored, real set:**
+>   - v4 NLI: posts 4/5, replies 9–10/17, 0–1 false positives;
+>   - v4 Claude: 4/5, 13–14/17, 0–1;
+>   - v3: 3/5, 3–4/17, 3–4.
+> - **Re-scored, held-out:** v4 0/6 and 0/9; hostile-lexicon baseline 6/6 and 4/9; volume baseline 5/6 and 9/9.
+> - **Where the ranges come from:** one row's prediction can't be deduced without `predictions.csv`.
+> - Source: `results/review/rescored_with_reviewed_labels.json`. The tables below use the original draft labels.
+
 **Development set (real, in-sample, ◐ reported + ✅ arithmetic):**
 
 | Version | Post precision | Post recall | Reply precision | Reply recall (95% CI) | Overall P / R | FP |
@@ -89,7 +100,7 @@
   - `review` routing is unscored;
   - the public-figure 50% rule is untested.
 - **Synthetic set:**
-  - unreviewed designer labels;
+  - unreviewed, AI-assisted labels;
   - small scenarios that mostly fall outside v4's scope;
   - fixture defaults for metadata we do not have (follower counts, account ages, no hidden replies, no author history), listed in `evaluation/run_member_a_v4.py`;
   - the held-out split has now been used once for v4.

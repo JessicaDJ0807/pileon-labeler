@@ -1,10 +1,12 @@
 # Human review of Member A's ground truth: workflow
 
-**Status (2026-11-28, after Member A's v4 hand-off): NOT STARTED** for both datasets. No reviewer decisions exist. Member A's `ANNOTATION.md` (identical in `pileon-labeler/`) still has the `[team: confirm]` / `[team: fill in]` placeholders. Do not cite agreement numbers until this is done.
+**Status (2026-11-29): NOT STARTED. Revised plan: one reviewer (Member B)** using the local annotation pages and `merge_reviews.py single`; see `docs/reviewer_instructions.md`. The two-reviewer workflow below still applies if a second person joins. No reviewer decisions exist. Member A's `ANNOTATION.md` (identical in `pileon-labeler/`) still has the `[team: confirm]` / `[team: fill in]` placeholders. Do not cite agreement numbers until this is done.
 
 **Independence rule:** reviewers never see model predictions. Neither queue contains predictions, and `review_reason` describes only the text or annotation (e.g. "BORDERLINE", "critique inside a pile-on thread"), never where a model erred.
 
 Why it's needed: `member A/data.csv` labels were drafted with AI assistance, and ANNOTATION.md §3 still has the placeholders `[team: confirm]` and `[team: fill in …]`.
+
+**Ready-to-use tools (2026-11-29):** `python evaluation/make_reviewer_sheets.py` writes blind sheets to `results/review/` (real: 94 items = the 90-row queue plus the 4 missing thread targets; synthetic: the 16 held-out scenarios). The sheets hide the draft label, case type, notes, priority and review reason. `python evaluation/merge_reviews.py merge|finalize …` computes agreement and writes the adjudication sheet and corrected-label files. Reviewer-facing instructions: `docs/reviewer_instructions.md`.
 
 ## Rubric (consistent with Assignment 2)
 A **pile-on** requires multiple accounts collectively targeting one identifiable person with abusive behaviour. High engagement, strong criticism, or individual hostility alone does not establish a pile-on.

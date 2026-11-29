@@ -1,0 +1,55 @@
+{
+  "kind": "synthetic",
+  "models": [
+    "fable",
+    "haiku",
+    "opus",
+    "sonnet"
+  ],
+  "blind": true,
+  "invalid_values": [],
+  "note": "LLM-vs-LLM agreement (one vendor). Not inter-annotator agreement between people.",
+  "by_group": {
+    "scenarios": {
+      "n": 16,
+      "fleiss_kappa": 0.8059,
+      "fleiss_kappa_binary_positive": 0.8346,
+      "agreement_levels": {
+        "unanimous": 13,
+        "split": 2,
+        "majority": 1
+      },
+      "pairwise_cohen_kappa": {
+        "fable vs haiku": 0.7867,
+        "fable vs opus": 0.8974,
+        "fable vs sonnet": 0.7867,
+        "haiku vs opus": 0.6863,
+        "haiku vs sonnet": 0.7808,
+        "opus vs sonnet": 0.8954
+      },
+      "each_model_vs_draft_raw": {
+        "fable": 0.875,
+        "haiku": 0.875,
+        "opus": 0.8125,
+        "sonnet": 0.875
+      },
+      "majority_vs_draft_raw": 0.9286,
+      "positives_per_model": {
+        "fable": 6,
+        "haiku": 5,
+        "opus": 5,
+        "sonnet": 5
+      },
+      "positives_in_draft": 6,
+      "majority_vs_main_session_suggestion_nonblind_raw": 1.0
+    }
+  },
+  "items_not_unanimous": [
+    "S006",
+    "S008",
+    "S028"
+  ],
+  "items_majority_differs_from_draft": [
+    "S042"
+  ]
+}
