@@ -134,7 +134,7 @@ Live latency or API cost for v4 is **not** available. Claude latency figures are
   - `results/member_a_metrics_verification.json`.
 - **Held-out run:** `results/member_a_v4/`, including `A_v4_nli_heldout_summary.json`, `*_traces.jsonl`, `heldout_comparison.json`, `stage2_diagnostic_heldout.json` and `copy_cluster_benchmark.json`.
 - **Logs and frozen settings:** `results/metrics/heldout_eval_log.jsonl`, `results/metrics/frozen_thresholds.json`.
-- **Figures:** `results/figures/`, including `heldout_v4_vs_baselines.png`, `member_a_label_performance.png`, `member_a_confusion_matrices.png`, `member_a_errors_by_case_type.png`, `member_a_class_balance.png` and `member_a_v4_copy_cluster_scaling.png`.
+- **Figures:** `results/figures/`, including `heldout_v4_vs_baselines.png`, `member_a_label_performance_reviewed.png` (reviewed labels; `member_a_label_performance.png` = original draft labels), `member_a_confusion_matrices.png`, `member_a_errors_by_case_type.png`, `member_a_class_balance.png` and `member_a_v4_copy_cluster_scaling.png`.
 - **Detail:**
   - `docs/member_a_evaluation_audit.md`
   - `docs/independent_error_analysis.md`

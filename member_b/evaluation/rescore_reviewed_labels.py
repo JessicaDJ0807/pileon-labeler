@@ -104,11 +104,67 @@ def heldout_rescore():
     return out
 
 
+def plot(real: dict):
+    """Precision/recall per label and version with the reviewed labels. Where the value depends on an
+    undeducible prediction, the solid bar is the lower value and the light segment extends to the upper one."""
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    VCOL = {"v3": "#b3b3b3", "v4_nli": "#257de0", "v4_llm": "#f47230"}
+    VSHORT = {"v3": "v3 (historical)", "v4_nli": "v4 local NLI (default)", "v4_llm": "v4 Claude (opt-in, cached)"}
+    INK, INK2, GRID = "#191919", "#666666", "#e6e6e6"
+    fig, axes = plt.subplots(1, 2, figsize=(7.6, 3.7), dpi=170, sharey=True)
+    for ax, (g, title) in zip(axes, [("target", "potential-pile-on (24 target posts; 5 positive, 1 uncertain)"),
+                                     ("reply", "pile-on-reply (240 replies; 17 positive, 3 uncertain)")]):
+        vs = list(real["versions"])
+        w = 0.26
+        for k, v in enumerate(vs):
+            scen = [s_[g] for s_ in real["versions"][v]["reviewed_labels"]]
+            for i, met in enumerate(("precision", "recall")):
+                x = i + (k - (len(vs) - 1) / 2) * w
+                vals = [c[met] for c in scen if c[met] is not None]
+                if not vals:
+                    continue
+                lo, hi = min(vals), max(vals)
+                ax.bar(x, lo, width=w - 0.03, color=VCOL[v], label=VSHORT[v] if (i == 0 and g == "target") else None)
+                if hi > lo:
+                    ax.bar(x, hi - lo, bottom=lo, width=w - 0.03, color=VCOL[v], alpha=0.35)
+                cis = []
+                for c in scen:
+                    n = c["tp"] + (c["fp"] if met == "precision" else c["fn"])
+                    if n:
+                        cis.append(wilson(c["tp"], n))
+                if cis:
+                    cl, ch = min(ci[0] for ci in cis), max(ci[1] for ci in cis)
+                    ax.errorbar(x, hi, yerr=[[hi - cl], [ch - hi]], fmt="none", ecolor=INK2, lw=0.8, capsize=2)
+                fr = sorted({f"{c['tp']}/{c['tp'] + (c['fp'] if met == 'precision' else c['fn'])}" for c in scen},
+                            key=lambda f_: int(f_.split("/")[0]) / int(f_.split("/")[1]), reverse=True)   # top = upper value
+                ax.text(x, (max(ci[1] for ci in cis) if cis else hi) + 0.025, "\n".join(fr) if len(fr) > 1 else fr[0],
+                        ha="center", va="bottom", fontsize=5.6, color=INK)
+        ax.set_xticks([0, 1], ["precision", "recall"], fontsize=7.5, color=INK)
+        ax.set_ylim(0, 1.25)
+        ax.set_yticks([0, .25, .5, .75, 1])
+        ax.set_title(title, fontsize=7.2, color=INK)
+        ax.spines[["top", "right"]].set_visible(False)
+        ax.spines[["left", "bottom"]].set_color(INK2)
+        ax.tick_params(colors=INK2, labelsize=7)
+        ax.yaxis.grid(True, color=GRID, lw=0.6)
+        ax.set_axisbelow(True)
+    fig.legend(fontsize=7, frameon=False, ncol=3, loc="lower center", bbox_to_anchor=(0.5, -0.01))
+    fig.suptitle("Member A labeler on its development set, scored with HUMAN-REVIEWED labels (same data used for tuning)\n"
+                 "light segment = range where one row's prediction can't be deduced without predictions.csv; "
+                 "whiskers = Wilson 95% CI", fontsize=7.2, color=INK, x=0.02, ha="left")
+    fig.tight_layout(rect=(0, 0.07, 1, 0.92))
+    fig.savefig(ROOT / "results" / "figures" / "member_a_label_performance_reviewed.png")
+    plt.close(fig)
+
+
 def main():
     res = {"note": "Labels: human-reviewed (one reviewer, AI pre-annotation). Real-data predictions deduced from "
                    "per-case-type counts; ranges where a row's prediction cannot be deduced.",
            "real": real_rescore(), "synthetic_heldout": heldout_rescore()}
     (REVIEW / "rescored_with_reviewed_labels.json").write_text(json.dumps(res, indent=2, default=str))
+    plot(res["real"])
     for v, r in res["real"]["versions"].items():
         print(v, "unknown:", r["undeducible_rows"])
         for s in r["reviewed_labels"]:
