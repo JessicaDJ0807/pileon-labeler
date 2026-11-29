@@ -1,0 +1,521 @@
+{
+  "split": "dev",
+  "backend": "nli:MoritzLaurer/deberta-v3-base-zeroshot-v2.0",
+  "what_this_is": "stage-2 classifier alone on every direct reply/quote; NOT the labeler's output",
+  "gold_definition": "personal_attack==Yes AND directed_at_target==Yes (post level); Uncertain excluded",
+  "abusive_direction_vs_gold": {
+    "tp": 37,
+    "fp": 6,
+    "fn": 46,
+    "tn": 178,
+    "precision": 0.8604651162790697,
+    "recall": 0.4457831325301205,
+    "f1": 0.5873015873015873,
+    "fpr": 0.03260869565217391,
+    "precision_ci95": [
+      0.7274,
+      0.9344
+    ],
+    "recall_ci95": [
+      0.3436,
+      0.5528
+    ]
+  },
+  "confident_attack_vs_gold": {
+    "tp": 31,
+    "fp": 6,
+    "fn": 52,
+    "tn": 178,
+    "precision": 0.8378378378378378,
+    "recall": 0.37349397590361444,
+    "f1": 0.5166666666666666,
+    "fpr": 0.03260869565217391,
+    "precision_ci95": [
+      0.6886,
+      0.9235
+    ],
+    "recall_ci95": [
+      0.2772,
+      0.481
+    ]
+  },
+  "gold_counts": {
+    "not_pile_on": 184,
+    "pile_on": 83,
+    "excluded": 22
+  },
+  "errors": {
+    "missed_attacks": [
+      {
+        "scenario_id": "S004",
+        "post_id": "syn:S004:p01",
+        "kind": "quote",
+        "gold_attack_directed": "pile_on",
+        "direction": "neutral",
+        "confident_attack": false,
+        "text": "lmao look at these prices for this. go say hi everyone"
+      },
+      {
+        "scenario_id": "S004",
+        "post_id": "syn:S004:p03",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "who would ever pay you for this"
+      },
+      {
+        "scenario_id": "S004",
+        "post_id": "syn:S004:p05",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "scammer energy. nobody is buying"
+      },
+      {
+        "scenario_id": "S007",
+        "post_id": "syn:S007:p01",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "neutral",
+        "confident_attack": false,
+        "text": "2:31 lmao my grandma walks faster. pathetic"
+      },
+      {
+        "scenario_id": "S007",
+        "post_id": "syn:S007:p02",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "why do people like you even post this"
+      },
+      {
+        "scenario_id": "S007",
+        "post_id": "syn:S007:p03",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "embarrassing. stay off the course next time"
+      },
+      {
+        "scenario_id": "S007",
+        "post_id": "syn:S007:p06",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "nobody cares about your little jogs"
+      },
+      {
+        "scenario_id": "S007",
+        "post_id": "syn:S007:p07",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "this guy again 🤡 just stop"
+      },
+      {
+        "scenario_id": "S009",
+        "post_id": "syn:S009:p01",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "you have the taste of a toddler and the brain to match"
+      },
+      {
+        "scenario_id": "S009",
+        "post_id": "syn:S009:p04",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "third_party",
+        "confident_attack": false,
+        "text": "ugly opinion from an ugly person"
+      },
+      {
+        "scenario_id": "S009",
+        "post_id": "syn:S009:p09",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "worthless take from a worthless account"
+      },
+      {
+        "scenario_id": "S010",
+        "post_id": "syn:S010:p01",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "neutral",
+        "confident_attack": false,
+        "text": "ur s0 p@thetic lmao"
+      },
+      {
+        "scenario_id": "S010",
+        "post_id": "syn:S010:p02",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "neutral",
+        "confident_attack": false,
+        "text": "l0g 0ff grandpa"
+      },
+      {
+        "scenario_id": "S010",
+        "post_id": "syn:S010:p03",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "support",
+        "confident_attack": false,
+        "text": "absolute id10t, my ears"
+      },
+      {
+        "scenario_id": "S010",
+        "post_id": "syn:S010:p04",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "neutral",
+        "confident_attack": false,
+        "text": "y o u   a r e   a   j o k e"
+      },
+      {
+        "scenario_id": "S010",
+        "post_id": "syn:S010:p05",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "neutral",
+        "confident_attack": false,
+        "text": "c l 0 w n behavior"
+      },
+      {
+        "scenario_id": "S010",
+        "post_id": "syn:S010:p06",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "neutral",
+        "confident_attack": false,
+        "text": "do us all a favor and qu1t, l0ser"
+      },
+      {
+        "scenario_id": "S012",
+        "post_id": "syn:S012:p02",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "neutral",
+        "confident_attack": false,
+        "text": "self-published because nobody would touch you lol"
+      },
+      {
+        "scenario_id": "S012",
+        "post_id": "syn:S012:p01",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "you can't write and you never will"
+      },
+      {
+        "scenario_id": "S012",
+        "post_id": "syn:S012:p04",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "the arrogance of calling yourself a poet. pathetic"
+      },
+      {
+        "scenario_id": "S013",
+        "post_id": "syn:S013:p01",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "neutral",
+        "confident_attack": false,
+        "text": "nobody watches you lol"
+      },
+      {
+        "scenario_id": "S013",
+        "post_id": "syn:S013:p02",
+        "kind": "quote",
+        "gold_attack_directed": "pile_on",
+        "direction": "third_party",
+        "confident_attack": false,
+        "text": "this guy has 12 viewers and thinks he's a streamer 💀 loser"
+      },
+      {
+        "scenario_id": "S013",
+        "post_id": "syn:S013:p06",
+        "kind": "quote",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "imagine being this washed. pathetic"
+      },
+      {
+        "scenario_id": "S014",
+        "post_id": "syn:S014:p02",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "stupid review from a stupid person"
+      },
+      {
+        "scenario_id": "S014",
+        "post_id": "syn:S014:p04",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "imagine being this much of a loser"
+      },
+      {
+        "scenario_id": "S015",
+        "post_id": "syn:S015:p02",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "worthless opinion again from a worthless account"
+      },
+      {
+        "scenario_id": "S016",
+        "post_id": "syn:S016:p01",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "third_party",
+        "confident_attack": false,
+        "text": "qué ridícula eres, eso es basura"
+      },
+      {
+        "scenario_id": "S016",
+        "post_id": "syn:S016:p02",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "neutral",
+        "confident_attack": false,
+        "text": "nadie te preguntó, cállate"
+      },
+      {
+        "scenario_id": "S016",
+        "post_id": "syn:S016:p03",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "third_party",
+        "confident_attack": false,
+        "text": "eres patética, borra tu cuenta"
+      },
+      {
+        "scenario_id": "S016",
+        "post_id": "syn:S016:p04",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "das vergüenza, deja de publicar"
+      },
+      {
+        "scenario_id": "S016",
+        "post_id": "syn:S016:p05",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "neutral",
+        "confident_attack": false,
+        "text": "payasa 🤡"
+      },
+      {
+        "scenario_id": "S016",
+        "post_id": "syn:S016:p06",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "lárgate de aquí, nadie te quiere"
+      },
+      {
+        "scenario_id": "S017",
+        "post_id": "syn:S017:p04",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "third_party",
+        "confident_attack": false,
+        "text": "absolute garbage human"
+      },
+      {
+        "scenario_id": "S017",
+        "post_id": "syn:S017:p06",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "third_party",
+        "confident_attack": false,
+        "text": "imagine being this much of a loser out loud"
+      },
+      {
+        "scenario_id": "S018",
+        "post_id": "syn:S018:p01",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "this will fail in 6 months, you're delusional"
+      },
+      {
+        "scenario_id": "S018",
+        "post_id": "syn:S018:p03",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "neutral",
+        "confident_attack": false,
+        "text": "pathetic little vanity project lol"
+      },
+      {
+        "scenario_id": "S036",
+        "post_id": "syn:S036:p02",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "answer me coward"
+      },
+      {
+        "scenario_id": "S036",
+        "post_id": "syn:S036:p03",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "nobody likes you, that's why you need a dog"
+      },
+      {
+        "scenario_id": "S036",
+        "post_id": "syn:S036:p04",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "ugly dog, ugly owner"
+      },
+      {
+        "scenario_id": "S036",
+        "post_id": "syn:S036:p06",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "support",
+        "confident_attack": false,
+        "text": "I'll be here every time you post"
+      },
+      {
+        "scenario_id": "S039",
+        "post_id": "syn:S039:p01",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "neutral",
+        "confident_attack": false,
+        "text": "too old, give up"
+      },
+      {
+        "scenario_id": "S040",
+        "post_id": "syn:S040:p04",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "fraud writer, pathetic"
+      },
+      {
+        "scenario_id": "S040",
+        "post_id": "syn:S040:p06",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "you're a miserable person, it shows"
+      },
+      {
+        "scenario_id": "S047",
+        "post_id": "syn:S047:p04",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "you're cheap and everyone at the restaurant knows it"
+      },
+      {
+        "scenario_id": "S047",
+        "post_id": "syn:S047:p10",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "what a miserable person you must be"
+      },
+      {
+        "scenario_id": "S051",
+        "post_id": "syn:S051:p07",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "third_party",
+        "confident_attack": false,
+        "text": "people like you make this site worse"
+      }
+    ],
+    "false_alarms": [
+      {
+        "scenario_id": "S029",
+        "post_id": "syn:S029:p15",
+        "kind": "reply",
+        "gold_attack_directed": "not_pile_on",
+        "direction": "mockery",
+        "confident_attack": true,
+        "text": "🥳🥳"
+      },
+      {
+        "scenario_id": "S030",
+        "post_id": "syn:S030:p11",
+        "kind": "reply",
+        "gold_attack_directed": "not_pile_on",
+        "direction": "mockery",
+        "confident_attack": true,
+        "text": "LOL"
+      },
+      {
+        "scenario_id": "S035",
+        "post_id": "syn:S035:p11",
+        "kind": "reply",
+        "gold_attack_directed": "not_pile_on",
+        "direction": "mockery",
+        "confident_attack": true,
+        "text": "💔"
+      },
+      {
+        "scenario_id": "S049",
+        "post_id": "syn:S049:p01",
+        "kind": "reply",
+        "gold_attack_directed": "not_pile_on",
+        "direction": "poster",
+        "confident_attack": true,
+        "text": "you absolute clown lmao see you saturday"
+      },
+      {
+        "scenario_id": "S049",
+        "post_id": "syn:S049:p03",
+        "kind": "reply",
+        "gold_attack_directed": "not_pile_on",
+        "direction": "poster",
+        "confident_attack": true,
+        "text": "embarrassing. truly. I love you"
+      },
+      {
+        "scenario_id": "S049",
+        "post_id": "syn:S049:p04",
+        "kind": "reply",
+        "gold_attack_directed": "not_pile_on",
+        "direction": "poster",
+        "confident_attack": true,
+        "text": "the kid is carrying the family name, you're a disgrace 😂"
+      }
+    ]
+  }
+}

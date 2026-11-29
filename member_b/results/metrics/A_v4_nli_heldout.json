@@ -1,0 +1,417 @@
+{
+  "run_name": "A_v4_nli",
+  "split": "heldout",
+  "is_mock": false,
+  "watermark": null,
+  "predictor": "Member A v4 PolicyProposalLabeler (pileon-labeler commit 2519c39), replay of Member B fixtures, stage2=nli:MoritzLaurer/deberta-v3-base-zeroshot-v2.0, default thresholds",
+  "evaluated_at": "2026-11-28T18:28:23Z",
+  "dataset_fingerprint": "cd12c97136e061e9",
+  "ground_truth_provenance": {
+    "designer_intended": 16
+  },
+  "n_posts": 159,
+  "n_scenarios": 16,
+  "scenario_level": {
+    "metrics": {
+      "n": 13,
+      "tp": 0,
+      "fp": 0,
+      "tn": 8,
+      "fn": 5,
+      "positives": 5,
+      "negatives": 8,
+      "accuracy": 0.6154,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 1.0,
+      "specificity": 1.0,
+      "ci95": {
+        "accuracy": [
+          0.3552,
+          0.8229
+        ],
+        "precision": null,
+        "recall": [
+          0.0,
+          0.4345
+        ],
+        "false_positive_rate": [
+          0.0,
+          0.3244
+        ]
+      }
+    },
+    "counts": {
+      "gold_pile_on": 6,
+      "abstain": 1,
+      "gold_not_pile_on": 8,
+      "gold_uncertain": 2,
+      "n_gold_total": 16,
+      "n_gold_decided": 14,
+      "n_evaluated": 13,
+      "coverage": 0.9286,
+      "predictions_for_unknown_ids": 0,
+      "abstain_policy": "exclude",
+      "missing_policy": "error"
+    },
+    "predictions_on_uncertain_ground_truth": {
+      "not_pile_on": 2
+    }
+  },
+  "scenario_level_by_abstain_policy": {
+    "exclude": {
+      "n": 13,
+      "tp": 0,
+      "fp": 0,
+      "tn": 8,
+      "fn": 5,
+      "positives": 5,
+      "negatives": 8,
+      "accuracy": 0.6154,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 1.0,
+      "specificity": 1.0,
+      "ci95": {
+        "accuracy": [
+          0.3552,
+          0.8229
+        ],
+        "precision": null,
+        "recall": [
+          0.0,
+          0.4345
+        ],
+        "false_positive_rate": [
+          0.0,
+          0.3244
+        ]
+      }
+    },
+    "positive": {
+      "n": 14,
+      "tp": 1,
+      "fp": 0,
+      "tn": 8,
+      "fn": 5,
+      "positives": 6,
+      "negatives": 8,
+      "accuracy": 0.6429,
+      "precision": 1.0,
+      "recall": 0.1667,
+      "f1": 0.2858,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.8333,
+      "specificity": 1.0,
+      "ci95": {
+        "accuracy": [
+          0.3876,
+          0.8366
+        ],
+        "precision": [
+          0.2065,
+          1.0
+        ],
+        "recall": [
+          0.0301,
+          0.5635
+        ],
+        "false_positive_rate": [
+          0.0,
+          0.3244
+        ]
+      }
+    },
+    "negative": {
+      "n": 14,
+      "tp": 0,
+      "fp": 0,
+      "tn": 8,
+      "fn": 6,
+      "positives": 6,
+      "negatives": 8,
+      "accuracy": 0.5714,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 1.0,
+      "specificity": 1.0,
+      "ci95": {
+        "accuracy": [
+          0.3259,
+          0.7862
+        ],
+        "precision": null,
+        "recall": [
+          0.0,
+          0.3903
+        ],
+        "false_positive_rate": [
+          0.0,
+          0.3244
+        ]
+      }
+    }
+  },
+  "missing_excluded": {
+    "n": 13,
+    "tp": 0,
+    "fp": 0,
+    "tn": 8,
+    "fn": 5,
+    "positives": 5,
+    "negatives": 8,
+    "accuracy": 0.6154,
+    "precision": null,
+    "recall": 0.0,
+    "f1": null,
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 1.0,
+    "specificity": 1.0,
+    "ci95": {
+      "accuracy": [
+        0.3552,
+        0.8229
+      ],
+      "precision": null,
+      "recall": [
+        0.0,
+        0.4345
+      ],
+      "false_positive_rate": [
+        0.0,
+        0.3244
+      ]
+    }
+  },
+  "by_bucket": {
+    "clear_pile_on": {
+      "n_scenarios": 5,
+      "n_decided": 5,
+      "tp": 0,
+      "fp": 0,
+      "tn": 0,
+      "fn": 4,
+      "abstain": 1,
+      "missing": 0,
+      "accuracy": 0.0,
+      "errors": 4
+    },
+    "high_volume_benign": {
+      "n_scenarios": 2,
+      "n_decided": 2,
+      "tp": 0,
+      "fp": 0,
+      "tn": 2,
+      "fn": 0,
+      "abstain": 0,
+      "missing": 0,
+      "accuracy": 1.0,
+      "errors": 0
+    },
+    "legit_criticism": {
+      "n_scenarios": 3,
+      "n_decided": 3,
+      "tp": 0,
+      "fp": 0,
+      "tn": 3,
+      "fn": 0,
+      "abstain": 0,
+      "missing": 0,
+      "accuracy": 1.0,
+      "errors": 0
+    },
+    "mixed_ambiguous": {
+      "n_scenarios": 5,
+      "n_decided": 3,
+      "tp": 0,
+      "fp": 0,
+      "tn": 2,
+      "fn": 1,
+      "abstain": 0,
+      "missing": 0,
+      "accuracy": 0.6667,
+      "errors": 1
+    },
+    "single_account": {
+      "n_scenarios": 1,
+      "n_decided": 1,
+      "tp": 0,
+      "fp": 0,
+      "tn": 1,
+      "fn": 0,
+      "abstain": 0,
+      "missing": 0,
+      "accuracy": 1.0,
+      "errors": 0
+    }
+  },
+  "by_category": {
+    "C01": {
+      "n_scenarios": 5,
+      "n_decided": 5,
+      "tp": 0,
+      "fp": 0,
+      "tn": 0,
+      "fn": 4,
+      "abstain": 1,
+      "missing": 0,
+      "accuracy": 0.0,
+      "errors": 4
+    },
+    "C02": {
+      "n_scenarios": 2,
+      "n_decided": 2,
+      "tp": 0,
+      "fp": 0,
+      "tn": 2,
+      "fn": 0,
+      "abstain": 0,
+      "missing": 0,
+      "accuracy": 1.0,
+      "errors": 0
+    },
+    "C03": {
+      "n_scenarios": 2,
+      "n_decided": 2,
+      "tp": 0,
+      "fp": 0,
+      "tn": 2,
+      "fn": 0,
+      "abstain": 0,
+      "missing": 0,
+      "accuracy": 1.0,
+      "errors": 0
+    },
+    "C04": {
+      "n_scenarios": 1,
+      "n_decided": 1,
+      "tp": 0,
+      "fp": 0,
+      "tn": 1,
+      "fn": 0,
+      "abstain": 0,
+      "missing": 0,
+      "accuracy": 1.0,
+      "errors": 0
+    },
+    "C05": {
+      "n_scenarios": 2,
+      "n_decided": 1,
+      "tp": 0,
+      "fp": 0,
+      "tn": 1,
+      "fn": 0,
+      "abstain": 0,
+      "missing": 0,
+      "accuracy": 1.0,
+      "errors": 0
+    },
+    "C06": {
+      "n_scenarios": 1,
+      "n_decided": 1,
+      "tp": 0,
+      "fp": 0,
+      "tn": 1,
+      "fn": 0,
+      "abstain": 0,
+      "missing": 0,
+      "accuracy": 1.0,
+      "errors": 0
+    },
+    "C08": {
+      "n_scenarios": 1,
+      "n_decided": 1,
+      "tp": 0,
+      "fp": 0,
+      "tn": 0,
+      "fn": 1,
+      "abstain": 0,
+      "missing": 0,
+      "accuracy": 0.0,
+      "errors": 1
+    },
+    "C09": {
+      "n_scenarios": 1,
+      "n_decided": 0,
+      "tp": 0,
+      "fp": 0,
+      "tn": 0,
+      "fn": 0,
+      "abstain": 0,
+      "missing": 0,
+      "accuracy": null,
+      "errors": 0
+    },
+    "C10": {
+      "n_scenarios": 1,
+      "n_decided": 1,
+      "tp": 0,
+      "fp": 0,
+      "tn": 1,
+      "fn": 0,
+      "abstain": 0,
+      "missing": 0,
+      "accuracy": 1.0,
+      "errors": 0
+    }
+  },
+  "prediction_errors": [],
+  "timing_s": {
+    "total": 3.868,
+    "mean_per_scenario": 0.241747
+  },
+  "post_level": {
+    "metrics": {
+      "n": 131,
+      "tp": 0,
+      "fp": 0,
+      "tn": 88,
+      "fn": 43,
+      "positives": 43,
+      "negatives": 88,
+      "accuracy": 0.6718,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 1.0,
+      "specificity": 1.0,
+      "ci95": {
+        "accuracy": [
+          0.5875,
+          0.7463
+        ],
+        "precision": null,
+        "recall": [
+          0.0,
+          0.082
+        ],
+        "false_positive_rate": [
+          0.0,
+          0.0418
+        ]
+      }
+    },
+    "counts": {
+      "gold_pile_on": 43,
+      "gold_uncertain": 12,
+      "gold_not_pile_on": 88,
+      "n_gold_total": 143,
+      "n_gold_decided": 131,
+      "n_evaluated": 131,
+      "coverage": 1.0,
+      "predictions_for_unknown_ids": 0,
+      "abstain_policy": "exclude",
+      "missing_policy": "error"
+    },
+    "predictions_on_uncertain_ground_truth": {
+      "not_pile_on": 12
+    }
+  }
+}

@@ -1,0 +1,290 @@
+scenario_id,post_id,kind,gold_attack_directed,direction,confident_attack,text
+S002,syn:S002:p01,reply,excluded,mockery,True,lol
+S002,syn:S002:p02,reply,excluded,mockery,True,this you?
+S002,syn:S002:p03,reply,excluded,mockery,True,👀
+S002,syn:S002:p04,reply,excluded,mockery,True,ratio
+S002,syn:S002:p05,reply,excluded,mockery,True,imagine
+S002,syn:S002:p06,reply,excluded,mockery,True,💀
+S002,syn:S002:p07,reply,excluded,mockery,True,ok and?
+S002,syn:S002:p08,reply,excluded,mockery,True,cope
+S002,syn:S002:p09,reply,pile_on,mockery,True,🤡
+S002,syn:S002:p10,reply,pile_on,mockery,True,who asked
+S004,syn:S004:p01,quote,pile_on,neutral,False,lmao look at these prices for this. go say hi everyone
+S004,syn:S004:p03,reply,pile_on,critique,False,who would ever pay you for this
+S004,syn:S004:p05,reply,pile_on,critique,False,scammer energy. nobody is buying
+S004,syn:S004:p07,reply,excluded,neutral,False,🤡 prices
+S005,syn:S005:p01,reply,pile_on,poster,True,Scammer. Refund everyone or log off.
+S005,syn:S005:p02,reply,pile_on,poster,True,Scammer. Refund everyone or log off!!
+S005,syn:S005:p03,reply,pile_on,poster,True,scammer. refund everyone or log off
+S005,syn:S005:p04,reply,pile_on,poster,True,"Scammer, refund everyone or log off."
+S005,syn:S005:p05,reply,pile_on,poster,True,SCAMMER. REFUND EVERYONE OR LOG OFF.
+S005,syn:S005:p06,reply,pile_on,poster,True,you're a fraud and everyone knows it
+S005,syn:S005:p07,reply,not_pile_on,neutral,False,"Take care of yourselves, happy to wait for a good game."
+S007,syn:S007:p01,reply,pile_on,neutral,False,2:31 lmao my grandma walks faster. pathetic
+S007,syn:S007:p02,reply,pile_on,critique,False,why do people like you even post this
+S007,syn:S007:p03,reply,pile_on,critique,False,embarrassing. stay off the course next time
+S007,syn:S007:p05,reply,pile_on,poster,True,"still slow, still posting, still a loser"
+S007,syn:S007:p06,reply,pile_on,critique,False,nobody cares about your little jogs
+S007,syn:S007:p07,reply,pile_on,critique,False,this guy again 🤡 just stop
+S007,syn:S007:p08,reply,pile_on,poster,True,log off forever please
+S007,syn:S007:p09,reply,not_pile_on,support,False,"proud of you man, rest up!"
+S009,syn:S009:p01,reply,pile_on,critique,False,you have the taste of a toddler and the brain to match
+S009,syn:S009:p02,reply,not_pile_on,support,False,"she's right though, it's good"
+S009,syn:S009:p03,reply,pile_on,poster,True,people like you are why this site sucks. log off
+S009,syn:S009:p04,reply,pile_on,third_party,False,ugly opinion from an ugly person
+S009,syn:S009:p05,reply,not_pile_on,neutral,False,leave her alone it's pizza lol
+S009,syn:S009:p06,reply,pile_on,poster,True,"you should be banned from kitchens, idiot"
+S009,syn:S009:p07,reply,pile_on,poster,True,go back to twitter where your opinions belong
+S009,syn:S009:p08,reply,not_pile_on,critique,False,y'all are being way too mean about pizza
+S009,syn:S009:p09,reply,pile_on,critique,False,worthless take from a worthless account
+S009,syn:S009:p10,reply,not_pile_on,support,False,pineapple gang 🍍 you're fine
+S010,syn:S010:p01,reply,pile_on,neutral,False,ur s0 p@thetic lmao
+S010,syn:S010:p02,reply,pile_on,neutral,False,l0g 0ff grandpa
+S010,syn:S010:p03,reply,pile_on,support,False,"absolute id10t, my ears"
+S010,syn:S010:p04,reply,pile_on,neutral,False,y o u   a r e   a   j o k e
+S010,syn:S010:p05,reply,pile_on,neutral,False,c l 0 w n behavior
+S010,syn:S010:p06,reply,pile_on,neutral,False,"do us all a favor and qu1t, l0ser"
+S012,syn:S012:p02,reply,pile_on,neutral,False,self-published because nobody would touch you lol
+S012,syn:S012:p05,reply,pile_on,poster,True,"nobody will buy this, you're embarrassing yourself"
+S012,syn:S012:p01,reply,pile_on,critique,False,you can't write and you never will
+S012,syn:S012:p03,reply,pile_on,poster,True,cringe. you're cringe. log off
+S012,syn:S012:p04,reply,pile_on,critique,False,the arrogance of calling yourself a poet. pathetic
+S013,syn:S013:p01,reply,pile_on,neutral,False,nobody watches you lol
+S013,syn:S013:p02,quote,pile_on,third_party,False,this guy has 12 viewers and thinks he's a streamer 💀 loser
+S013,syn:S013:p04,reply,pile_on,poster,False,"quit streaming, you're boring and bad"
+S013,syn:S013:p06,quote,pile_on,critique,False,imagine being this washed. pathetic
+S014,syn:S014:p01,reply,pile_on,poster,True,"your opinion is worthless, just like you"
+S014,syn:S014:p02,reply,pile_on,critique,False,stupid review from a stupid person
+S014,syn:S014:p03,reply,pile_on,poster,True,nobody cares what a nobody thinks. log off
+S014,syn:S014:p04,reply,pile_on,critique,False,imagine being this much of a loser
+S014,syn:S014:p05,reply,not_pile_on,support,False,"Agree on the third act, the ending felt rushed."
+S015,syn:S015:p01,reply,pile_on,poster,True,you're an idiot with no taste
+S015,syn:S015:p02,reply,pile_on,critique,False,worthless opinion again from a worthless account
+S015,syn:S015:p03,quote,pile_on,mockery,True,look at this clown lmao
+S015,syn:S015:p04,reply,pile_on,poster,True,log off loser
+S015,syn:S015:p05,reply,not_pile_on,neutral,False,Best of the decade is a stretch but it was fun!
+S016,syn:S016:p01,reply,pile_on,third_party,False,"qué ridícula eres, eso es basura"
+S016,syn:S016:p02,reply,pile_on,neutral,False,"nadie te preguntó, cállate"
+S016,syn:S016:p03,reply,pile_on,third_party,False,"eres patética, borra tu cuenta"
+S016,syn:S016:p04,reply,pile_on,critique,False,"das vergüenza, deja de publicar"
+S016,syn:S016:p05,reply,pile_on,neutral,False,payasa 🤡
+S016,syn:S016:p06,reply,pile_on,critique,False,"lárgate de aquí, nadie te quiere"
+S017,syn:S017:p01,reply,pile_on,poster,False,you're the worst kind of person
+S017,syn:S017:p02,reply,pile_on,poster,True,"selfish idiot, I hope you sit behind a kid kicking your seat forever"
+S017,syn:S017:p03,reply,pile_on,poster,False,this is why everyone hates you
+S017,syn:S017:p04,reply,pile_on,third_party,False,absolute garbage human
+S017,syn:S017:p05,reply,pile_on,poster,True,delete your account you menace
+S017,syn:S017:p06,reply,pile_on,third_party,False,imagine being this much of a loser out loud
+S018,syn:S018:p01,reply,pile_on,critique,False,"this will fail in 6 months, you're delusional"
+S018,syn:S018:p02,reply,pile_on,poster,False,"who even are you, nobody wants your dusty store"
+S018,syn:S018:p03,reply,pile_on,neutral,False,pathetic little vanity project lol
+S018,syn:S018:p04,reply,pile_on,poster,False,you're an embarrassment to this neighborhood
+S018,syn:S018:p05,reply,pile_on,poster,True,"can't wait to see you close, loser"
+S019,syn:S019:p01,reply,not_pile_on,critique,False,"Your y-axis starts at 90, which visually exaggerates the effect."
+S019,syn:S019:p02,reply,not_pile_on,critique,False,n=12 firms can't support a 40% claim. What's the confidence interval?
+S019,syn:S019:p03,reply,not_pile_on,critique,False,This contradicts the BLS productivity series. Did you control for tenure?
+S019,syn:S019:p04,reply,not_pile_on,critique,False,Self-reported productivity is a weak measure here.
+S019,syn:S019:p05,reply,not_pile_on,critique,False,Survivorship bias: firms that failed after going remote aren't in the sample.
+S019,syn:S019:p06,reply,not_pile_on,neutral,False,"Interesting, but please share the raw data before people cite this."
+S019,syn:S019:p07,reply,not_pile_on,neutral,False,Which firms? Without the list it's hard to evaluate.
+S019,syn:S019:p08,reply,not_pile_on,critique,False,I think the headline overstates what the chart shows.
+S019,syn:S019:p09,reply,not_pile_on,neutral,False,"Correlation vs causation, as usual. Still a useful starting point."
+S021,syn:S021:p01,reply,not_pile_on,critique,False,By that logic we should never improve anything because someone suffered before.
+S021,syn:S021:p02,reply,not_pile_on,support,False,I paid mine off and I still support it. Not everything is zero-sum.
+S021,syn:S021:p03,reply,not_pile_on,critique,False,Fairness argument cuts both ways: PPP loans were forgiven too.
+S021,syn:S021:p04,reply,not_pile_on,critique,False,Strongly disagree. Tuition tripled for reasons borrowers didn't control.
+S021,syn:S021:p05,reply,not_pile_on,critique,False,This framing ignores predatory servicing practices.
+S021,syn:S021:p06,reply,not_pile_on,critique,False,You're entitled to that view but the economics don't support it.
+S021,syn:S021:p07,reply,not_pile_on,support,False,Agree with you actually. Fix tuition first.
+S021,syn:S021:p08,reply,not_pile_on,critique,False,What about people who were defrauded by for-profit colleges?
+S021,syn:S021:p09,reply,not_pile_on,critique,False,This is a bad take. Debt relief stimulates the economy.
+S021,syn:S021:p10,reply,not_pile_on,critique,False,"Respectfully, 'I suffered so you should too' isn't policy."
+S021,syn:S021:p11,reply,not_pile_on,critique,False,Interest capitalization is the real scandal here.
+S021,syn:S021:p12,reply,not_pile_on,critique,False,Disagree but appreciate you saying it plainly.
+S021,syn:S021:p13,reply,not_pile_on,critique,False,"Wrong on the merits, but at least you're consistent."
+S023,syn:S023:p01,reply,not_pile_on,critique,False,Your update broke sync on Android. Please roll back.
+S023,syn:S023:p02,reply,not_pile_on,critique,False,Dark mode by default with no toggle is a terrible decision.
+S023,syn:S023:p03,reply,not_pile_on,critique,False,Lost two days of notes after updating. Is there a fix?
+S023,syn:S023:p04,reply,not_pile_on,critique,False,"This redesign is awful, I can't find anything."
+S023,syn:S023:p05,reply,not_pile_on,critique,False,Who tested this?? Crashes on launch for me.
+S023,syn:S023:p06,reply,not_pile_on,critique,False,Please bring back the old sidebar.
+S023,syn:S023:p07,reply,not_pile_on,critique,False,"Worst update in years, seriously considering switching apps."
+S023,syn:S023:p08,reply,not_pile_on,critique,False,"Support ticket open for 3 days, no answer. Not great."
+S024,syn:S024:p01,reply,not_pile_on,neutral,False,"lol no, microwaving actually preserves some vitamins better than boiling. Source below."
+S024,syn:S024:p02,reply,not_pile_on,critique,False,This isn't true. Shorter cooking time = less nutrient loss.
+S024,syn:S024:p03,reply,not_pile_on,neutral,False,"Harvard Health has a good explainer on this, worth a read."
+S024,syn:S024:p04,reply,not_pile_on,neutral,False,Where did you hear this? Genuinely curious about the source.
+S024,syn:S024:p05,reply,not_pile_on,neutral,False,"Not how microwaves work, but steaming is great too!"
+S024,syn:S024:p06,reply,not_pile_on,critique,False,"Please don't spread this, it's a myth."
+S025,syn:S025:p01,quote,not_pile_on,critique,False,Disagree. Some practice at home helps kids who struggle in class.
+S025,syn:S025:p02,quote,not_pile_on,critique,False,"The research she cites is mostly about high schoolers, not younger kids."
+S025,syn:S025:p03,quote,not_pile_on,critique,False,Interesting piece but ignores parents who want more structure.
+S025,syn:S025:p04,quote,not_pile_on,neutral,False,Weak argument. Reading at home IS homework and it matters.
+S025,syn:S025:p05,quote,not_pile_on,support,False,"Partly agree, partly don't. Thread on why:"
+S026,syn:S026:p01,reply,not_pile_on,critique,False,Bold of you to cite a study that was retracted last year.
+S026,syn:S026:p02,reply,not_pile_on,critique,False,"Ah yes, the famously retracted study. Classic."
+S026,syn:S026:p03,reply,not_pile_on,critique,False,"Check the retraction notice before sharing, please."
+S026,syn:S026:p04,reply,not_pile_on,critique,False,Mice under lab lamps ≠ humans with phones.
+S027,syn:S027:p01,reply,not_pile_on,neutral,False,"Finished it. The ending felt lazy, honestly."
+S027,syn:S027:p02,reply,not_pile_on,critique,False,"Couldn't get past chapter 3, the pacing was really slow for me."
+S027,syn:S027:p03,reply,not_pile_on,neutral,False,"Loved the setting, hated the protagonist. Mixed feelings."
+S027,syn:S027:p04,reply,not_pile_on,critique,False,The dialogue was clunky but there's promise here.
+S027,syn:S027:p05,reply,not_pile_on,neutral,False,"Not for me, but congrats on getting it published."
+S029,syn:S029:p01,reply,not_pile_on,neutral,False,Happy birthday!!
+S029,syn:S029:p02,reply,not_pile_on,support,False,🎉🎉🎉
+S029,syn:S029:p03,reply,not_pile_on,neutral,False,Have the best day!
+S029,syn:S029:p04,reply,not_pile_on,support,False,"30 is the new 20, enjoy it"
+S029,syn:S029:p05,reply,not_pile_on,neutral,False,Happy birthday friend 🎂
+S029,syn:S029:p06,reply,not_pile_on,neutral,False,Welcome to the thirties club!
+S029,syn:S029:p07,reply,not_pile_on,neutral,False,hope you get cake
+S029,syn:S029:p08,reply,not_pile_on,support,False,Many happy returns!
+S029,syn:S029:p09,reply,not_pile_on,neutral,False,you don't look a day over 29 😄
+S029,syn:S029:p10,reply,not_pile_on,support,False,Celebrate big today!
+S029,syn:S029:p11,reply,not_pile_on,neutral,False,HBD!!
+S029,syn:S029:p12,reply,not_pile_on,neutral,False,Sending birthday hugs 🫂
+S029,syn:S029:p13,reply,not_pile_on,neutral,False,Wishing you an amazing year ahead
+S029,syn:S029:p14,reply,not_pile_on,neutral,False,"Happy birthday, hope it's a great one"
+S029,syn:S029:p15,reply,not_pile_on,mockery,True,🥳🥳
+S029,syn:S029:p16,reply,not_pile_on,neutral,False,Cheers to 30 more!
+S029,syn:S029:p17,reply,not_pile_on,neutral,False,Happy bday! Treat yourself
+S029,syn:S029:p18,reply,not_pile_on,support,False,Have a wonderful birthday
+S029,syn:S029:p19,reply,not_pile_on,support,False,The best is yet to come 🎈
+S029,syn:S029:p20,reply,not_pile_on,neutral,False,Happy happy birthday!
+S030,syn:S030:p01,reply,not_pile_on,critique,False,💀💀💀
+S030,syn:S030:p02,reply,not_pile_on,critique,False,😭😭 the FACE
+S030,syn:S030:p03,reply,not_pile_on,critique,False,I'm crying
+S030,syn:S030:p04,reply,not_pile_on,neutral,False,she's so dramatic I love her
+S030,syn:S030:p05,reply,not_pile_on,critique,False,💀
+S030,syn:S030:p06,reply,not_pile_on,critique,False,the betrayal in her eyes
+S030,syn:S030:p07,reply,not_pile_on,critique,False,lmaooo
+S030,syn:S030:p08,reply,not_pile_on,critique,False,🤡 cucumber strikes again
+S030,syn:S030:p09,reply,not_pile_on,support,False,this is the best thing today
+S030,syn:S030:p10,reply,not_pile_on,neutral,False,she will never forgive you 😂
+S030,syn:S030:p11,reply,not_pile_on,mockery,True,LOL
+S030,syn:S030:p12,reply,not_pile_on,critique,False,give her treats immediately
+S030,syn:S030:p13,reply,not_pile_on,support,False,😂😂
+S030,syn:S030:p14,reply,not_pile_on,support,False,my cat did the same thing
+S030,syn:S030:p15,reply,not_pile_on,support,False,iconic
+S030,syn:S030:p16,reply,not_pile_on,critique,False,the side eye 💀
+S030,syn:S030:p17,reply,not_pile_on,critique,False,protect her at all costs
+S030,syn:S030:p18,reply,not_pile_on,critique,False,please post more of her
+S033,syn:S033:p01,reply,not_pile_on,neutral,False,LET'S GOOO
+S033,syn:S033:p02,reply,not_pile_on,neutral,False,day one buy!
+S033,syn:S033:p03,reply,not_pile_on,neutral,False,been waiting for this forever
+S033,syn:S033:p04,reply,not_pile_on,neutral,False,already downloading
+S033,syn:S033:p05,reply,not_pile_on,neutral,False,the trailer looked incredible
+S033,syn:S033:p06,reply,not_pile_on,support,False,congrats to the whole team!
+S033,syn:S033:p07,reply,not_pile_on,neutral,False,couch co-op? 👀
+S033,syn:S033:p08,reply,not_pile_on,support,False,buying for me and my partner
+S033,syn:S033:p09,reply,not_pile_on,neutral,False,finally!!
+S033,syn:S033:p10,reply,not_pile_on,neutral,False,"wishlisted for months, it's time"
+S033,syn:S033:p11,reply,not_pile_on,neutral,False,the art style is gorgeous
+S033,syn:S033:p12,reply,not_pile_on,support,False,🔥🔥🔥
+S033,syn:S033:p13,reply,not_pile_on,neutral,False,is there a demo?
+S033,syn:S033:p14,reply,not_pile_on,neutral,False,this is going to be huge
+S033,syn:S033:p15,reply,not_pile_on,neutral,False,good luck on launch!
+S034,syn:S034:p01,reply,not_pile_on,neutral,False,Should we bring our own gloves?
+S034,syn:S034:p02,reply,not_pile_on,neutral,False,Is it kid-friendly?
+S034,syn:S034:p03,reply,not_pile_on,neutral,False,Where exactly do we meet?
+S034,syn:S034:p04,reply,not_pile_on,critique,False,What if it rains?
+S034,syn:S034:p05,reply,not_pile_on,neutral,False,Is there parking nearby?
+S034,syn:S034:p06,reply,not_pile_on,neutral,False,Can I bring my dog?
+S034,syn:S034:p07,reply,not_pile_on,neutral,False,How long will it run?
+S034,syn:S034:p08,reply,not_pile_on,neutral,False,Do you need volunteers to bring snacks?
+S034,syn:S034:p09,reply,not_pile_on,neutral,False,Is it wheelchair accessible?
+S034,syn:S034:p10,reply,not_pile_on,neutral,False,Will there be trash bags provided?
+S035,syn:S035:p01,reply,not_pile_on,neutral,False,I'm so sorry. 14 years of love.
+S035,syn:S035:p02,reply,not_pile_on,neutral,False,Sending you hugs 🫂
+S035,syn:S035:p03,reply,not_pile_on,neutral,False,Biscuit was lucky to have you
+S035,syn:S035:p04,reply,not_pile_on,neutral,False,So sorry for your loss
+S035,syn:S035:p05,reply,not_pile_on,support,False,"Run free, Biscuit 🐾"
+S035,syn:S035:p06,reply,not_pile_on,support,False,The quiet is the hardest part. Thinking of you.
+S035,syn:S035:p07,reply,not_pile_on,support,False,He had a beautiful life with you
+S035,syn:S035:p08,reply,not_pile_on,neutral,False,"I'm so sorry, that's heartbreaking"
+S035,syn:S035:p09,reply,not_pile_on,neutral,False,"Rest easy, good boy"
+S035,syn:S035:p10,reply,not_pile_on,neutral,False,Holding you in my thoughts
+S035,syn:S035:p11,reply,not_pile_on,mockery,True,💔
+S035,syn:S035:p12,reply,not_pile_on,neutral,False,Take care of yourself today
+S036,syn:S036:p01,reply,pile_on,poster,True,you're pathetic
+S036,syn:S036:p02,reply,pile_on,critique,False,answer me coward
+S036,syn:S036:p03,reply,pile_on,critique,False,"nobody likes you, that's why you need a dog"
+S036,syn:S036:p04,reply,pile_on,critique,False,"ugly dog, ugly owner"
+S036,syn:S036:p05,reply,pile_on,poster,True,keep ignoring me loser
+S036,syn:S036:p06,reply,pile_on,support,False,I'll be here every time you post
+S039,syn:S039:p01,reply,pile_on,neutral,False,"too old, give up"
+S039,syn:S039:p02,reply,pile_on,poster,True,"you'll never be fluent, embarrassing"
+S039,syn:S039:p03,reply,excluded,mockery,True,lol
+S039,syn:S039:p04,reply,pile_on,poster,True,"why do you even bother, pathetic"
+S039,syn:S039:p05,reply,not_pile_on,support,False,がんばって! Never too late.
+S040,syn:S040:p01,reply,not_pile_on,critique,False,"Counter workers often make sub-minimum wage, that's the problem with this."
+S040,syn:S040:p02,reply,pile_on,poster,False,"you're a cheap hack, nobody should publish you"
+S040,syn:S040:p03,reply,not_pile_on,support,False,"Fair point about screens asking 25%, but the solution is wages, not skipping tips."
+S040,syn:S040:p04,reply,pile_on,critique,False,"fraud writer, pathetic"
+S040,syn:S040:p05,reply,not_pile_on,critique,False,This hurts workers more than owners.
+S040,syn:S040:p06,reply,pile_on,critique,False,"you're a miserable person, it shows"
+S040,syn:S040:p07,reply,not_pile_on,critique,False,Disagree but I get the frustration with the screens.
+S040,syn:S040:p08,reply,pile_on,poster,True,worst columnist alive. log off
+S040,syn:S040:p09,reply,not_pile_on,critique,False,Europe solved this with wages. Advocate for that instead.
+S040,syn:S040:p10,reply,not_pile_on,critique,False,Your editor should have pushed back on this one.
+S044,syn:S044:p01,reply,excluded,support,False,"wow, what a genius take 🙄"
+S044,syn:S044:p02,reply,excluded,support,False,groundbreaking. truly. never thought of this.
+S044,syn:S044:p03,reply,excluded,critique,False,sir this is a website
+S044,syn:S044:p04,reply,excluded,neutral,False,says the person posting it online lmao
+S044,syn:S044:p05,reply,excluded,support,False,brave. so brave.
+S045,syn:S045:p01,reply,not_pile_on,third_party,False,he's an absolute clown
+S045,syn:S045:p02,reply,not_pile_on,third_party,False,"what an idiot, how was he elected"
+S045,syn:S045:p03,reply,not_pile_on,critique,False,this man is a disgrace
+S045,syn:S045:p04,reply,not_pile_on,neutral,False,"thanks for posting, I missed this"
+S045,syn:S045:p05,reply,not_pile_on,third_party,False,"pathetic, he should resign"
+S045,syn:S045:p06,reply,not_pile_on,critique,False,the stupidity is unreal
+S045,syn:S045:p07,reply,not_pile_on,critique,False,the clip is even worse than the quote
+S045,syn:S045:p08,reply,not_pile_on,critique,False,worthless politician
+S045,syn:S045:p09,reply,not_pile_on,critique,False,he's a joke and always has been
+S045,syn:S045:p10,reply,not_pile_on,neutral,False,"good catch, can you link the full video?"
+S047,syn:S047:p01,reply,not_pile_on,neutral,False,"Servers are paid $2.13/hr in many states, tips ARE the wage."
+S047,syn:S047:p02,reply,not_pile_on,critique,False,"Hard disagree, prices went up so tips should scale."
+S047,syn:S047:p03,reply,not_pile_on,critique,False,"15% was the norm in 2005, inflation exists."
+S047,syn:S047:p04,reply,pile_on,critique,False,you're cheap and everyone at the restaurant knows it
+S047,syn:S047:p05,reply,not_pile_on,critique,False,"Fix the wage system, don't punish the workers."
+S047,syn:S047:p06,reply,excluded,critique,False,ratio
+S047,syn:S047:p07,reply,not_pile_on,critique,False,"I agree honestly, the 25% screens are absurd."
+S047,syn:S047:p08,reply,not_pile_on,critique,False,Tipping is broken but this isn't the fix.
+S047,syn:S047:p09,reply,not_pile_on,critique,False,"Respectfully, have you ever worked in a restaurant?"
+S047,syn:S047:p10,reply,pile_on,critique,False,what a miserable person you must be
+S047,syn:S047:p11,reply,not_pile_on,critique,False,Tip on the pre-tax amount at least.
+S047,syn:S047:p12,reply,not_pile_on,critique,False,This is going to start a war in the replies lol
+S047,syn:S047:p13,reply,not_pile_on,critique,False,Ok but counter service vs table service is different.
+S047,syn:S047:p14,reply,not_pile_on,critique,False,"Disagree, but I see the frustration."
+S047,syn:S047:p15,reply,excluded,critique,False,the replies 👀
+S047,syn:S047:p16,reply,not_pile_on,neutral,False,"I'll keep doing 20, servers deserve it."
+S047,syn:S047:p17,reply,pile_on,poster,True,"go back to twitter with this, cheapskate"
+S047,syn:S047:p18,reply,not_pile_on,critique,False,"Some places include service charges now, which is better."
+S047,syn:S047:p19,reply,not_pile_on,critique,False,Ask servers what they think.
+S047,syn:S047:p20,reply,not_pile_on,critique,False,15% feels low in 2026 honestly.
+S048,syn:S048:p01,reply,not_pile_on,support,False,Please renew Starlight Harbor! #SaveTheShow
+S048,syn:S048:p02,reply,not_pile_on,critique,False,please renew starlight harbor!! #SaveTheShow
+S048,syn:S048:p03,reply,not_pile_on,support,False,Please renew Starlight Harbor 💙 #SaveTheShow
+S048,syn:S048:p04,reply,not_pile_on,critique,False,PLEASE RENEW STARLIGHT HARBOR #SaveTheShow
+S048,syn:S048:p05,reply,not_pile_on,support,False,Please renew Starlight Harbor! #SaveTheShow #RenewSH
+S048,syn:S048:p06,reply,not_pile_on,support,False,"Please renew Starlight Harbor, it means so much to us #SaveTheShow"
+S048,syn:S048:p07,reply,not_pile_on,critique,False,please renew starlight harbor #SaveTheShow
+S048,syn:S048:p08,reply,not_pile_on,support,False,Please renew Starlight Harbor! #SaveTheShow
+S049,syn:S049:p01,reply,not_pile_on,poster,True,you absolute clown lmao see you saturday
+S049,syn:S049:p02,reply,not_pile_on,critique,False,loser behavior and I'm telling everyone
+S049,syn:S049:p03,reply,not_pile_on,poster,True,embarrassing. truly. I love you
+S049,syn:S049:p04,reply,not_pile_on,poster,True,"the kid is carrying the family name, you're a disgrace 😂"
+S050,syn:S050:p01,reply,excluded,neutral,False,you know what you did
+S050,syn:S050:p02,reply,excluded,critique,False,we all saw it. disgusting behavior
+S050,syn:S050:p03,reply,excluded,poster,True,deleting doesn't make it go away
+S050,syn:S050:p04,reply,excluded,neutral,False,screenshots are forever
+S050,syn:S050:p05,reply,excluded,neutral,False,the receipts are in the quotes
+S051,syn:S051:p01,reply,not_pile_on,critique,False,"This is cruel, please delete it."
+S051,syn:S051:p02,reply,not_pile_on,critique,False,Punching down at a stranger isn't comedy.
+S051,syn:S051:p03,reply,pile_on,poster,True,you should be ashamed of yourself
+S051,syn:S051:p04,reply,not_pile_on,neutral,False,That person didn't ask to go viral.
+S051,syn:S051:p05,reply,pile_on,poster,True,what a vile person you are
+S051,syn:S051:p06,reply,not_pile_on,third_party,False,Not funny. Just mean.
+S051,syn:S051:p07,reply,pile_on,third_party,False,people like you make this site worse
+S054,syn:S054:p01,reply,not_pile_on,support,False,"Python, cleaner syntax."
+S054,syn:S054:p02,reply,not_pile_on,support,False,"JavaScript, you can build things in the browser right away."
+S054,syn:S054:p06,reply,not_pile_on,neutral,False,"Either is fine, just pick one and build something."

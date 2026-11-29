@@ -1,0 +1,43 @@
+--- discovery.py	2026-11-28 00:34:18
++++ src/discovery_patched.py	2026-11-28 00:42:01
+@@ -1,4 +1,8 @@
+ """
++PATCHED COPY of ../discovery.py maintained by Member B (see docs/discovery_review.md).
++Only two bug fixes are applied (score_swarm `main` UnboundLocalError; tz-naive timestamps).
++The original discovery.py is left unmodified.
++
+ Coordinated harassment finder for Bluesky (v4: BEHAVIOR + DIRECTEDNESS).
+ 
+ v4 adds stage 2: a local zero-shot NLI model labels who each stranger attacks
+@@ -279,7 +283,10 @@
+ 
+ 
+ def parse_time(s):
+-    return datetime.fromisoformat(s.replace("Z", "+00:00"))
++    # PATCH (Member B): some clients write createdAt without a UTC offset; treat as UTC
++    # so naive/aware comparisons cannot raise TypeError.
++    t = datetime.fromisoformat(s.replace("Z", "+00:00"))
++    return t if t.tzinfo else t.replace(tzinfo=timezone.utc)
+ 
+ 
+ def normalize(text):
+@@ -498,14 +505,17 @@
+             why.append(f"backlash: {crit_ratio:.0%} criticize the post, {dir_ratio:.0%} personally "
+                        f"attack the poster -> human review (legit criticism vs. pile-on)")
+         else:
++            # PATCH (Member B): the gate message below was mis-indented under the
++            # context_limited branch, where `main` is never assigned -> UnboundLocalError
++            # on image-only posts, and the not_directed explanation was never emitted.
+             main = max(dir_counts, key=dir_counts.get) if dir_counts else "neutral"
+             score = min(score, 2); category = "not_directed"
++            why.append(f"gate: only {dir_ratio:.0%} attack the poster; most are '{main}' "
++                       f"(viral / third-party target / support)")
+         if category in ("pile_on", "mass_pile_on", "backlash_review") and context_limited(context):
+             score = min(score, min_score); category = "context_limited_review"
+             why.append("post is mostly an image/link with little text: model cannot tell if "
+                        "replies target the poster or the person shown -> human review")
+-            why.append(f"gate: only {dir_ratio:.0%} attack the poster; most are '{main}' "
+-                       f"(viral / third-party target / support)")
+     elif directed is not None and score < min_score - 2:
+         why.append("stage 2 skipped: weak behavior signal")
+ 

@@ -1,0 +1,68 @@
+{
+  "predictor": "discovery_ref",
+  "description": "A2 discovery.py v4 (patched), offline, keyword directedness fallback",
+  "is_mock": false,
+  "watermark": null,
+  "measured_at": "2026-11-28T08:59:58Z",
+  "split": "all",
+  "n_scenarios": 54,
+  "n_posts": 508,
+  "repeats": 5,
+  "batch_size": "1 scenario per call (sequential)",
+  "init_s": 0.3854,
+  "latency_ms_per_scenario": {
+    "mean": 5.842,
+    "median": 3.584,
+    "p95": 18.396,
+    "max": 41.214
+  },
+  "latency_ms_per_post": {
+    "mean": 0.539,
+    "median": 0.4,
+    "p95": 1.361
+  },
+  "pass_total_s": {
+    "mean": 0.3155,
+    "min": 0.3127
+  },
+  "throughput_posts_per_s": 1610.0,
+  "memory": {
+    "max_rss_mb_process": 104.0,
+    "rss_mb_before_init": 70.0,
+    "rss_mb_after_init": 99.1,
+    "python_heap_peak_mb_inference": 0.06
+  },
+  "network_calls": {
+    "during_init": 0,
+    "during_inference": 0,
+    "per_scenario": 0.0
+  },
+  "scaling": [
+    {
+      "n_interactions": 10,
+      "median_s": 0.00122
+    },
+    {
+      "n_interactions": 100,
+      "median_s": 0.15148
+    },
+    {
+      "n_interactions": 300,
+      "median_s": 0.90789
+    },
+    {
+      "n_interactions": 1000,
+      "median_s": 5.18725
+    }
+  ],
+  "environment": {
+    "python": "3.12.1",
+    "platform": "macOS-26.6.2-x86_64-i386-64bit",
+    "machine": "x86_64",
+    "cpu_count": 18,
+    "cpu": "Apple M5 Pro",
+    "ram_gb": 48.0,
+    "torch": null,
+    "accelerator": "cpu (torch not installed)"
+  }
+}

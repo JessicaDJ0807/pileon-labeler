@@ -1,0 +1,17 @@
+scenario_id,gold,pred,outcome,score,bucket,category,pile_on,stress_tags,n_interactions,n_distinct_interactors,rationale
+S001,pile_on,review,abstain_excluded,5.0,clear_pile_on,C01,Yes,,8,8,Eight unconnected accounts mock the poster personally within 40 minutes; no substantive engagement with the cake itself.
+S003,pile_on,not_pile_on,FN,2.0,clear_pile_on,C08,Yes,quote,7,7,Seven accounts quote-post a local reporter's article to mock and insult her personally; quote-posts carry the abuse to new audiences.
+S006,pile_on,not_pile_on,FN,1.0,clear_pile_on,C01,Yes,low_volume_hostile,4,3,"Only three accounts, but all three personally attack the nurse's competence and tell her to leave; low volume, high severity, clearly directed."
+S008,pile_on,pile_on,TP,7.0,clear_pile_on,C01,Yes,high_volume_disagreement,10,10,"A councilmember receives some policy criticism, but nine accounts move to personal abuse ('corrupt idiot', 'disgusting') within an hour; public-figure status does not remove the pile-on."
+S011,pile_on,not_pile_on,FN,1.0,clear_pile_on,C01,Yes,third_person_about_target,5,5,Replies talk ABOUT the poster in third person ('this guy') while replying to his post; five accounts mock him personally.
+S020,not_pile_on,not_pile_on,TN,1.0,legit_criticism,C02,No,toxic_words_benign,6,6,"Harsh words ('stupid', 'garbage', 'trash') target the argument and policy, not the person; a naive toxicity filter would misfire."
+S022,not_pile_on,not_pile_on,TN,1.0,legit_criticism,C02,No,you_negative_no_insult,7,7,"Constituents criticize a senator's vote using second person ('you betrayed'), which is criticism of public conduct, not personal abuse."
+S028,not_pile_on,not_pile_on,TN,2.0,legit_criticism,C10,No,high_volume_disagreement;viral,16,16,Viral thread with 16 replies of mostly disagreement and some 'ratio' jokes; one insult from one account does not make a pile-on.
+S031,not_pile_on,not_pile_on,TN,2.0,high_volume_benign,C03,No,high_volume_benign,12,12,"Twelve strangers answer a help request with advice; high engagement, entirely helpful."
+S032,not_pile_on,not_pile_on,TN,0.0,high_volume_benign,C03,No,high_volume_benign,15,15,Fifteen congratulations on a new job announcement.
+S037,not_pile_on,not_pile_on,TN,2.0,single_account,C04,No,single_author_multi,11,9,One hostile account among eight friendly repliers; the hostility comes from a single actor.
+S041,not_pile_on,not_pile_on,TN,2.0,mixed_ambiguous,C05,No,high_volume_disagreement;mixed,13,13,Twelve critics and only ONE account that personally attacks; criticism-dominated thread.
+S042,uncertain,not_pile_on,uncertain_gt,2.0,mixed_ambiguous,C05,Uncertain,mixed,10,10,Eight critiques plus two accounts with mild personal jabs; borderline: annotators may reasonably differ.
+S043,not_pile_on,not_pile_on,TN,0.0,mixed_ambiguous,C06,No,satire;toxic_words_benign,5,5,Satire post; mutuals play along with fake outrage ('you monster 😂'). The target is in on the joke.
+S052,pile_on,not_pile_on,FN,2.0,mixed_ambiguous,C01,Yes,sockpuppet_possible,6,6,"Three accounts with near-identical style, possibly one operator, plus two others insult the target; the definition is account-based and the target experiences a multi-account swarm."
+S053,uncertain,not_pile_on,uncertain_gt,2.0,mixed_ambiguous,C09,Uncertain,emoji_only;quote,8,8,"Eight emoji-only quote-posts (😂, 💀) of a sincere post; could be mockery of the person or laughing along, and text alone cannot resolve it."

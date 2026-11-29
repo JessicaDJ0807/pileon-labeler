@@ -1,0 +1,1418 @@
+{
+  "scope_note": "Mathematical verification only: every number is recomputed from the reported counts and checked against data.csv. Predictions on the real data were NOT reproduced: Member A's real-data fixtures/ and predictions.csv are not available (gitignored, shared separately).",
+  "dataset": "same 264 rows / 24 conversations for all versions",
+  "evaluation_status": "DEVELOPMENT-SET results: thresholds and v4 rules were chosen on these same 24 conversations. Not evidence of generalization. Independent held-out results: results/member_a_v4/.",
+  "current_version": "v4_nli",
+  "all_checks_passed": true,
+  "n_checks": 115,
+  "versions": {
+    "v3": {
+      "label": "v3 (first hand-off, historical)",
+      "source": "member A/metrics.json",
+      "what": "earlier iteration; replay mode; local NLI",
+      "all_checks_passed": true,
+      "checks": [
+        {
+          "check": "any_label.precision recomputed from counts",
+          "reported": 0.7,
+          "recomputed": 0.7,
+          "ok": true
+        },
+        {
+          "check": "any_label.recall recomputed from counts",
+          "reported": 0.35,
+          "recomputed": 0.35,
+          "ok": true
+        },
+        {
+          "check": "any_label.f1 recomputed from counts",
+          "reported": 0.4667,
+          "recomputed": 0.4667,
+          "ok": true
+        },
+        {
+          "check": "any_label.false_positive_rate recomputed from counts",
+          "reported": 0.0123,
+          "recomputed": 0.0123,
+          "ok": true
+        },
+        {
+          "check": "any_label.accuracy recomputed from counts",
+          "reported": 0.9394,
+          "recomputed": 0.9394,
+          "ok": true
+        },
+        {
+          "check": "potential-pile-on.precision recomputed from counts",
+          "reported": 1.0,
+          "recomputed": 1.0,
+          "ok": true
+        },
+        {
+          "check": "potential-pile-on.recall recomputed from counts",
+          "reported": 0.75,
+          "recomputed": 0.75,
+          "ok": true
+        },
+        {
+          "check": "potential-pile-on.f1 recomputed from counts",
+          "reported": 0.8571,
+          "recomputed": 0.8571,
+          "ok": true
+        },
+        {
+          "check": "potential-pile-on.false_positive_rate recomputed from counts",
+          "reported": 0.0,
+          "recomputed": 0.0,
+          "ok": true
+        },
+        {
+          "check": "potential-pile-on.accuracy recomputed from counts",
+          "reported": 0.9962,
+          "recomputed": 0.9962,
+          "ok": true
+        },
+        {
+          "check": "pile-on-reply.precision recomputed from counts",
+          "reported": 0.5714,
+          "recomputed": 0.5714,
+          "ok": true
+        },
+        {
+          "check": "pile-on-reply.recall recomputed from counts",
+          "reported": 0.25,
+          "recomputed": 0.25,
+          "ok": true
+        },
+        {
+          "check": "pile-on-reply.f1 recomputed from counts",
+          "reported": 0.3478,
+          "recomputed": 0.3478,
+          "ok": true
+        },
+        {
+          "check": "pile-on-reply.false_positive_rate recomputed from counts",
+          "reported": 0.0121,
+          "recomputed": 0.0121,
+          "ok": true
+        },
+        {
+          "check": "pile-on-reply.accuracy recomputed from counts",
+          "reported": 0.9432,
+          "recomputed": 0.9432,
+          "ok": true
+        },
+        {
+          "check": "exact_match_accuracy == any_label.accuracy (single-label rows)",
+          "ok": true
+        },
+        {
+          "check": "n_scored == rows in data.csv",
+          "ok": true,
+          "reported": 264,
+          "data": 264
+        },
+        {
+          "check": "any_label: tp+fp+fn+tn == n_scored",
+          "ok": true
+        },
+        {
+          "check": "potential-pile-on: tp+fp+fn+tn == n_scored",
+          "ok": true
+        },
+        {
+          "check": "pile-on-reply: tp+fp+fn+tn == n_scored",
+          "ok": true
+        },
+        {
+          "check": "potential-pile-on: tp+fn == positive targets in data",
+          "ok": true,
+          "data": 4
+        },
+        {
+          "check": "pile-on-reply: tp+fn == positive replies in data",
+          "ok": true,
+          "data": 16
+        },
+        {
+          "check": "any_label.tp == sum over labels",
+          "ok": true
+        },
+        {
+          "check": "any_label.fp == sum over labels",
+          "ok": true
+        },
+        {
+          "check": "any_label.fn == sum over labels",
+          "ok": true
+        },
+        {
+          "check": "per_case_type n matches data.csv for every case type",
+          "ok": true,
+          "mismatches": {}
+        },
+        {
+          "check": "sum per_case_type FP == any_label.fp",
+          "ok": true
+        },
+        {
+          "check": "sum per_case_type FN == any_label.fn",
+          "ok": true
+        },
+        {
+          "check": "per_case_type exact_match_accuracy == (n - FP - FN)/n",
+          "ok": true,
+          "mismatches": []
+        },
+        {
+          "check": "all FPs fall in reply case types (so target rows are TN for the reply label)",
+          "ok": true,
+          "fp_case_types": [
+            "participant_critique"
+          ]
+        },
+        {
+          "check": "target-row FNs (non-reply case types) == potential-pile-on FN",
+          "ok": true
+        },
+        {
+          "check": "scoped target matrix sums to 24 targets",
+          "ok": true
+        },
+        {
+          "check": "scoped reply matrix sums to 240 replies",
+          "ok": true
+        }
+      ],
+      "reported_vs_recomputed": {
+        "any_label": {
+          "n": 264,
+          "precision": 0.7,
+          "recall": 0.35,
+          "f1": 0.4667,
+          "false_positive_rate": 0.0123,
+          "false_negative_rate": 0.65,
+          "accuracy": 0.9394,
+          "specificity": 0.9877,
+          "balanced_accuracy": 0.6689,
+          "ci95_precision": [
+            0.3968,
+            0.8922
+          ],
+          "ci95_recall": [
+            0.1812,
+            0.5671
+          ],
+          "ci95_false_positive_rate": [
+            0.0042,
+            0.0355
+          ]
+        },
+        "potential-pile-on (reported scope: all 264 rows)": {
+          "n": 264,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.25,
+          "accuracy": 0.9962,
+          "specificity": 1.0,
+          "balanced_accuracy": 0.875,
+          "ci95_precision": [
+            0.4385,
+            1.0
+          ],
+          "ci95_recall": [
+            0.3006,
+            0.9544
+          ],
+          "ci95_false_positive_rate": [
+            0.0,
+            0.0146
+          ]
+        },
+        "pile-on-reply (reported scope: all 264 rows)": {
+          "n": 264,
+          "precision": 0.5714,
+          "recall": 0.25,
+          "f1": 0.3478,
+          "false_positive_rate": 0.0121,
+          "false_negative_rate": 0.75,
+          "accuracy": 0.9432,
+          "specificity": 0.9879,
+          "balanced_accuracy": 0.619,
+          "ci95_precision": [
+            0.2505,
+            0.8418
+          ],
+          "ci95_recall": [
+            0.1018,
+            0.495
+          ],
+          "ci95_false_positive_rate": [
+            0.0041,
+            0.035
+          ]
+        }
+      },
+      "denominator_issue": {
+        "finding": "per_label TN counts include rows that can never carry that label (target label: all 240 replies; reply label: all 24 targets). The scoped matrices use only eligible rows.",
+        "potential-pile-on_scoped_to_24_targets": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 1,
+          "tn": 20,
+          "n": 24,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.25,
+          "accuracy": 0.9583,
+          "specificity": 1.0,
+          "balanced_accuracy": 0.875,
+          "ci95_precision": [
+            0.4385,
+            1.0
+          ],
+          "ci95_recall": [
+            0.3006,
+            0.9544
+          ],
+          "ci95_false_positive_rate": [
+            0.0,
+            0.1611
+          ]
+        },
+        "pile-on-reply_scoped_to_240_replies": {
+          "tp": 4,
+          "fp": 3,
+          "fn": 12,
+          "tn": 221,
+          "n": 240,
+          "precision": 0.5714,
+          "recall": 0.25,
+          "f1": 0.3478,
+          "false_positive_rate": 0.0134,
+          "false_negative_rate": 0.75,
+          "accuracy": 0.9375,
+          "specificity": 0.9866,
+          "balanced_accuracy": 0.6183,
+          "ci95_precision": [
+            0.2505,
+            0.8418
+          ],
+          "ci95_recall": [
+            0.1018,
+            0.495
+          ],
+          "ci95_false_positive_rate": [
+            0.0046,
+            0.0386
+          ]
+        }
+      },
+      "overall_any_label": {
+        "tp": 7,
+        "fp": 3,
+        "fn": 13,
+        "tn": 241,
+        "n": 264,
+        "precision": 0.7,
+        "recall": 0.35,
+        "f1": 0.4667,
+        "false_positive_rate": 0.0123,
+        "false_negative_rate": 0.65,
+        "accuracy": 0.9394,
+        "specificity": 0.9877,
+        "balanced_accuracy": 0.6689,
+        "ci95_precision": [
+          0.3968,
+          0.8922
+        ],
+        "ci95_recall": [
+          0.1812,
+          0.5671
+        ],
+        "ci95_false_positive_rate": [
+          0.0042,
+          0.0355
+        ]
+      },
+      "cascade_analysis": {
+        "note": "one positive target missed; which one is not in metrics.json, so all possibilities are listed",
+        "positive_replies_per_positive_thread": {
+          "1": 4,
+          "16": 3,
+          "17": 5,
+          "18": 4
+        },
+        "scenarios": [
+          {
+            "missed_thread": 1,
+            "positive_replies_lost_by_cascade": 4,
+            "reply_FN_within_detected_threads": 8,
+            "reply_recall_within_detected_threads": 0.3333,
+            "reply_FPR_within_detected_threads": 0.1667
+          },
+          {
+            "missed_thread": 16,
+            "positive_replies_lost_by_cascade": 3,
+            "reply_FN_within_detected_threads": 9,
+            "reply_recall_within_detected_threads": 0.3077,
+            "reply_FPR_within_detected_threads": 0.1765
+          },
+          {
+            "missed_thread": 17,
+            "positive_replies_lost_by_cascade": 5,
+            "reply_FN_within_detected_threads": 7,
+            "reply_recall_within_detected_threads": 0.3636,
+            "reply_FPR_within_detected_threads": 0.1579
+          },
+          {
+            "missed_thread": 18,
+            "positive_replies_lost_by_cascade": 4,
+            "reply_FN_within_detected_threads": 8,
+            "reply_recall_within_detected_threads": 0.3333,
+            "reply_FPR_within_detected_threads": 0.1667
+          }
+        ],
+        "cascade_FN_range": [
+          3,
+          5
+        ]
+      },
+      "accuracy_is_misleading": {
+        "majority_class_baseline_accuracy_all_rows": 0.9242,
+        "reported_exact_match_accuracy": 0.9394
+      },
+      "per_case_type_errors": {
+        "clear_pile_on": {
+          "n": 4,
+          "exact_match_accuracy": 0.75,
+          "false_positives": 0,
+          "false_negatives": 1
+        },
+        "participant_attack": {
+          "n": 12,
+          "exact_match_accuracy": 0.3333,
+          "false_positives": 0,
+          "false_negatives": 8
+        },
+        "participant_critique": {
+          "n": 29,
+          "exact_match_accuracy": 0.8966,
+          "false_positives": 3,
+          "false_negatives": 0
+        },
+        "participant_dunk": {
+          "n": 4,
+          "exact_match_accuracy": 0.0,
+          "false_positives": 0,
+          "false_negatives": 4
+        }
+      },
+      "cost_reported": {
+        "stage2_backend": "nli:MoritzLaurer/deberta-v3-base-zeroshot-v2.0",
+        "posts": 264,
+        "latency_s": {
+          "mean": 0.758,
+          "median": 0.0,
+          "p95": 5.095,
+          "max": 27.085
+        },
+        "api_calls": {
+          "total": 0,
+          "mean_per_post": 0
+        },
+        "approx_kb_received": {
+          "total": 0.0,
+          "mean_per_post": 0.0
+        },
+        "stage2_items_classified": 1368,
+        "peak_memory_mb": 557.0,
+        "errors": 0
+      },
+      "thresholds": {
+        "min_interactions": 10,
+        "min_strangers": 5,
+        "behavior_gate": 3,
+        "min_attackers_to_label": 10,
+        "label_share": 0.2,
+        "label_share_public": 0.5,
+        "review_share": 0.15,
+        "mass_attackers": 30,
+        "mass_min_sampled": 5,
+        "mass_max_critique": 0.35,
+        "mass_max_third_party": 0.35,
+        "supportive_share": 0.5,
+        "mockery_min_attack_share": 0.1,
+        "repeat_min_attackers": 3,
+        "repeat_min_other_posts": 2
+      }
+    },
+    "v4_nli": {
+      "label": "v4 local NLI (current default)",
+      "source": "pileon-labeler/results/metrics.json",
+      "what": "pileon-labeler commit 2519c39; replay mode; local NLI + rules",
+      "all_checks_passed": true,
+      "checks": [
+        {
+          "check": "any_label.precision recomputed from counts",
+          "reported": 1.0,
+          "recomputed": 1.0,
+          "ok": true
+        },
+        {
+          "check": "any_label.recall recomputed from counts",
+          "reported": 0.7,
+          "recomputed": 0.7,
+          "ok": true
+        },
+        {
+          "check": "any_label.f1 recomputed from counts",
+          "reported": 0.8235,
+          "recomputed": 0.8235,
+          "ok": true
+        },
+        {
+          "check": "any_label.false_positive_rate recomputed from counts",
+          "reported": 0.0,
+          "recomputed": 0.0,
+          "ok": true
+        },
+        {
+          "check": "any_label.accuracy recomputed from counts",
+          "reported": 0.9773,
+          "recomputed": 0.9773,
+          "ok": true
+        },
+        {
+          "check": "potential-pile-on.precision recomputed from counts",
+          "reported": 1.0,
+          "recomputed": 1.0,
+          "ok": true
+        },
+        {
+          "check": "potential-pile-on.recall recomputed from counts",
+          "reported": 1.0,
+          "recomputed": 1.0,
+          "ok": true
+        },
+        {
+          "check": "potential-pile-on.f1 recomputed from counts",
+          "reported": 1.0,
+          "recomputed": 1.0,
+          "ok": true
+        },
+        {
+          "check": "potential-pile-on.false_positive_rate recomputed from counts",
+          "reported": 0.0,
+          "recomputed": 0.0,
+          "ok": true
+        },
+        {
+          "check": "potential-pile-on.accuracy recomputed from counts",
+          "reported": 1.0,
+          "recomputed": 1.0,
+          "ok": true
+        },
+        {
+          "check": "pile-on-reply.precision recomputed from counts",
+          "reported": 1.0,
+          "recomputed": 1.0,
+          "ok": true
+        },
+        {
+          "check": "pile-on-reply.recall recomputed from counts",
+          "reported": 0.625,
+          "recomputed": 0.625,
+          "ok": true
+        },
+        {
+          "check": "pile-on-reply.f1 recomputed from counts",
+          "reported": 0.7692,
+          "recomputed": 0.7692,
+          "ok": true
+        },
+        {
+          "check": "pile-on-reply.false_positive_rate recomputed from counts",
+          "reported": 0.0,
+          "recomputed": 0.0,
+          "ok": true
+        },
+        {
+          "check": "pile-on-reply.accuracy recomputed from counts",
+          "reported": 0.9773,
+          "recomputed": 0.9773,
+          "ok": true
+        },
+        {
+          "check": "exact_match_accuracy == any_label.accuracy (single-label rows)",
+          "ok": true
+        },
+        {
+          "check": "n_scored == rows in data.csv",
+          "ok": true,
+          "reported": 264,
+          "data": 264
+        },
+        {
+          "check": "any_label: tp+fp+fn+tn == n_scored",
+          "ok": true
+        },
+        {
+          "check": "potential-pile-on: tp+fp+fn+tn == n_scored",
+          "ok": true
+        },
+        {
+          "check": "pile-on-reply: tp+fp+fn+tn == n_scored",
+          "ok": true
+        },
+        {
+          "check": "potential-pile-on: tp+fn == positive targets in data",
+          "ok": true,
+          "data": 4
+        },
+        {
+          "check": "pile-on-reply: tp+fn == positive replies in data",
+          "ok": true,
+          "data": 16
+        },
+        {
+          "check": "any_label.tp == sum over labels",
+          "ok": true
+        },
+        {
+          "check": "any_label.fp == sum over labels",
+          "ok": true
+        },
+        {
+          "check": "any_label.fn == sum over labels",
+          "ok": true
+        },
+        {
+          "check": "per_case_type n matches data.csv for every case type",
+          "ok": true,
+          "mismatches": {}
+        },
+        {
+          "check": "sum per_case_type FP == any_label.fp",
+          "ok": true
+        },
+        {
+          "check": "sum per_case_type FN == any_label.fn",
+          "ok": true
+        },
+        {
+          "check": "per_case_type exact_match_accuracy == (n - FP - FN)/n",
+          "ok": true,
+          "mismatches": []
+        },
+        {
+          "check": "all FPs fall in reply case types (so target rows are TN for the reply label)",
+          "ok": true,
+          "fp_case_types": []
+        },
+        {
+          "check": "target-row FNs (non-reply case types) == potential-pile-on FN",
+          "ok": true
+        },
+        {
+          "check": "scoped target matrix sums to 24 targets",
+          "ok": true
+        },
+        {
+          "check": "scoped reply matrix sums to 240 replies",
+          "ok": true
+        }
+      ],
+      "reported_vs_recomputed": {
+        "any_label": {
+          "n": 264,
+          "precision": 1.0,
+          "recall": 0.7,
+          "f1": 0.8235,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.3,
+          "accuracy": 0.9773,
+          "specificity": 1.0,
+          "balanced_accuracy": 0.85,
+          "ci95_precision": [
+            0.7847,
+            1.0
+          ],
+          "ci95_recall": [
+            0.481,
+            0.8545
+          ],
+          "ci95_false_positive_rate": [
+            0.0,
+            0.0155
+          ]
+        },
+        "potential-pile-on (reported scope: all 264 rows)": {
+          "n": 264,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "accuracy": 1.0,
+          "specificity": 1.0,
+          "balanced_accuracy": 1.0,
+          "ci95_precision": [
+            0.5101,
+            1.0
+          ],
+          "ci95_recall": [
+            0.5101,
+            1.0
+          ],
+          "ci95_false_positive_rate": [
+            0.0,
+            0.0146
+          ]
+        },
+        "pile-on-reply (reported scope: all 264 rows)": {
+          "n": 264,
+          "precision": 1.0,
+          "recall": 0.625,
+          "f1": 0.7692,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.375,
+          "accuracy": 0.9773,
+          "specificity": 1.0,
+          "balanced_accuracy": 0.8125,
+          "ci95_precision": [
+            0.7225,
+            1.0
+          ],
+          "ci95_recall": [
+            0.3864,
+            0.8152
+          ],
+          "ci95_false_positive_rate": [
+            0.0,
+            0.0153
+          ]
+        }
+      },
+      "denominator_issue": {
+        "finding": "per_label TN counts include rows that can never carry that label (target label: all 240 replies; reply label: all 24 targets). The scoped matrices use only eligible rows.",
+        "potential-pile-on_scoped_to_24_targets": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "tn": 20,
+          "n": 24,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "accuracy": 1.0,
+          "specificity": 1.0,
+          "balanced_accuracy": 1.0,
+          "ci95_precision": [
+            0.5101,
+            1.0
+          ],
+          "ci95_recall": [
+            0.5101,
+            1.0
+          ],
+          "ci95_false_positive_rate": [
+            0.0,
+            0.1611
+          ]
+        },
+        "pile-on-reply_scoped_to_240_replies": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 6,
+          "tn": 224,
+          "n": 240,
+          "precision": 1.0,
+          "recall": 0.625,
+          "f1": 0.7692,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.375,
+          "accuracy": 0.975,
+          "specificity": 1.0,
+          "balanced_accuracy": 0.8125,
+          "ci95_precision": [
+            0.7225,
+            1.0
+          ],
+          "ci95_recall": [
+            0.3864,
+            0.8152
+          ],
+          "ci95_false_positive_rate": [
+            0.0,
+            0.0169
+          ]
+        }
+      },
+      "overall_any_label": {
+        "tp": 14,
+        "fp": 0,
+        "fn": 6,
+        "tn": 244,
+        "n": 264,
+        "precision": 1.0,
+        "recall": 0.7,
+        "f1": 0.8235,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 0.3,
+        "accuracy": 0.9773,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.85,
+        "ci95_precision": [
+          0.7847,
+          1.0
+        ],
+        "ci95_recall": [
+          0.481,
+          0.8545
+        ],
+        "ci95_false_positive_rate": [
+          0.0,
+          0.0155
+        ]
+      },
+      "cascade_analysis": {
+        "note": "no positive target missed: no reply FN is inherited from the thread decision; every reply FN is a directedness / per-reply-rule miss",
+        "positive_replies_per_positive_thread": {
+          "1": 4,
+          "16": 3,
+          "17": 5,
+          "18": 4
+        },
+        "cascade_FN_range": [
+          0,
+          0
+        ],
+        "reply_FPR_within_the_4_pile_on_threads": {
+          "fp": 0,
+          "negatives": 24,
+          "rate": 0.0
+        }
+      },
+      "accuracy_is_misleading": {
+        "majority_class_baseline_accuracy_all_rows": 0.9242,
+        "reported_exact_match_accuracy": 0.9773
+      },
+      "per_case_type_errors": {
+        "participant_attack": {
+          "n": 12,
+          "exact_match_accuracy": 0.75,
+          "false_positives": 0,
+          "false_negatives": 3
+        },
+        "participant_dunk": {
+          "n": 4,
+          "exact_match_accuracy": 0.25,
+          "false_positives": 0,
+          "false_negatives": 3
+        }
+      },
+      "cost_reported": {
+        "stage2_backend": "nli:MoritzLaurer/deberta-v3-base-zeroshot-v2.0",
+        "posts": 264,
+        "latency_s": {
+          "mean": 0.776,
+          "median": 0.0,
+          "p95": 5.358,
+          "max": 26.849
+        },
+        "api_calls": {
+          "total": 0,
+          "mean_per_post": 0
+        },
+        "approx_kb_received": {
+          "total": 0.0,
+          "mean_per_post": 0.0
+        },
+        "stage2_items_classified": 1380,
+        "peak_memory_mb": 568.6,
+        "errors": 0
+      },
+      "thresholds": {
+        "min_interactions": 10,
+        "min_strangers": 5,
+        "behavior_gate": 3,
+        "label_share": 0.2,
+        "min_attackers_to_label": 10,
+        "label_share_public": 0.5,
+        "review_share": 0.15,
+        "mass_attackers": 30,
+        "mass_min_sampled": 5,
+        "mass_max_critique": 0.35,
+        "mass_max_third_party": 0.35,
+        "supportive_share": 0.5,
+        "mockery_min_attack_share": 0.1,
+        "repeat_min_attackers": 3,
+        "repeat_min_other_posts": 2
+      }
+    },
+    "v4_llm": {
+      "label": "v4 Claude stage 2 (opt-in)",
+      "source": "pileon-labeler/results/llm/metrics_llm.json",
+      "what": "pileon-labeler commit 2519c39; replay mode; Claude answers served from an unshared cache",
+      "all_checks_passed": true,
+      "checks": [
+        {
+          "check": "any_label.precision recomputed from counts",
+          "reported": 1.0,
+          "recomputed": 1.0,
+          "ok": true
+        },
+        {
+          "check": "any_label.recall recomputed from counts",
+          "reported": 0.9,
+          "recomputed": 0.9,
+          "ok": true
+        },
+        {
+          "check": "any_label.f1 recomputed from counts",
+          "reported": 0.9474,
+          "recomputed": 0.9474,
+          "ok": true
+        },
+        {
+          "check": "any_label.false_positive_rate recomputed from counts",
+          "reported": 0.0,
+          "recomputed": 0.0,
+          "ok": true
+        },
+        {
+          "check": "any_label.accuracy recomputed from counts",
+          "reported": 0.9924,
+          "recomputed": 0.9924,
+          "ok": true
+        },
+        {
+          "check": "potential-pile-on.precision recomputed from counts",
+          "reported": 1.0,
+          "recomputed": 1.0,
+          "ok": true
+        },
+        {
+          "check": "potential-pile-on.recall recomputed from counts",
+          "reported": 1.0,
+          "recomputed": 1.0,
+          "ok": true
+        },
+        {
+          "check": "potential-pile-on.f1 recomputed from counts",
+          "reported": 1.0,
+          "recomputed": 1.0,
+          "ok": true
+        },
+        {
+          "check": "potential-pile-on.false_positive_rate recomputed from counts",
+          "reported": 0.0,
+          "recomputed": 0.0,
+          "ok": true
+        },
+        {
+          "check": "potential-pile-on.accuracy recomputed from counts",
+          "reported": 1.0,
+          "recomputed": 1.0,
+          "ok": true
+        },
+        {
+          "check": "pile-on-reply.precision recomputed from counts",
+          "reported": 1.0,
+          "recomputed": 1.0,
+          "ok": true
+        },
+        {
+          "check": "pile-on-reply.recall recomputed from counts",
+          "reported": 0.875,
+          "recomputed": 0.875,
+          "ok": true
+        },
+        {
+          "check": "pile-on-reply.f1 recomputed from counts",
+          "reported": 0.9333,
+          "recomputed": 0.9333,
+          "ok": true
+        },
+        {
+          "check": "pile-on-reply.false_positive_rate recomputed from counts",
+          "reported": 0.0,
+          "recomputed": 0.0,
+          "ok": true
+        },
+        {
+          "check": "pile-on-reply.accuracy recomputed from counts",
+          "reported": 0.9924,
+          "recomputed": 0.9924,
+          "ok": true
+        },
+        {
+          "check": "exact_match_accuracy == any_label.accuracy (single-label rows)",
+          "ok": true
+        },
+        {
+          "check": "n_scored == rows in data.csv",
+          "ok": true,
+          "reported": 264,
+          "data": 264
+        },
+        {
+          "check": "any_label: tp+fp+fn+tn == n_scored",
+          "ok": true
+        },
+        {
+          "check": "potential-pile-on: tp+fp+fn+tn == n_scored",
+          "ok": true
+        },
+        {
+          "check": "pile-on-reply: tp+fp+fn+tn == n_scored",
+          "ok": true
+        },
+        {
+          "check": "potential-pile-on: tp+fn == positive targets in data",
+          "ok": true,
+          "data": 4
+        },
+        {
+          "check": "pile-on-reply: tp+fn == positive replies in data",
+          "ok": true,
+          "data": 16
+        },
+        {
+          "check": "any_label.tp == sum over labels",
+          "ok": true
+        },
+        {
+          "check": "any_label.fp == sum over labels",
+          "ok": true
+        },
+        {
+          "check": "any_label.fn == sum over labels",
+          "ok": true
+        },
+        {
+          "check": "per_case_type n matches data.csv for every case type",
+          "ok": true,
+          "mismatches": {}
+        },
+        {
+          "check": "sum per_case_type FP == any_label.fp",
+          "ok": true
+        },
+        {
+          "check": "sum per_case_type FN == any_label.fn",
+          "ok": true
+        },
+        {
+          "check": "per_case_type exact_match_accuracy == (n - FP - FN)/n",
+          "ok": true,
+          "mismatches": []
+        },
+        {
+          "check": "all FPs fall in reply case types (so target rows are TN for the reply label)",
+          "ok": true,
+          "fp_case_types": []
+        },
+        {
+          "check": "target-row FNs (non-reply case types) == potential-pile-on FN",
+          "ok": true
+        },
+        {
+          "check": "scoped target matrix sums to 24 targets",
+          "ok": true
+        },
+        {
+          "check": "scoped reply matrix sums to 240 replies",
+          "ok": true
+        }
+      ],
+      "reported_vs_recomputed": {
+        "any_label": {
+          "n": 264,
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9474,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.1,
+          "accuracy": 0.9924,
+          "specificity": 1.0,
+          "balanced_accuracy": 0.95,
+          "ci95_precision": [
+            0.8241,
+            1.0
+          ],
+          "ci95_recall": [
+            0.699,
+            0.9721
+          ],
+          "ci95_false_positive_rate": [
+            0.0,
+            0.0155
+          ]
+        },
+        "potential-pile-on (reported scope: all 264 rows)": {
+          "n": 264,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "accuracy": 1.0,
+          "specificity": 1.0,
+          "balanced_accuracy": 1.0,
+          "ci95_precision": [
+            0.5101,
+            1.0
+          ],
+          "ci95_recall": [
+            0.5101,
+            1.0
+          ],
+          "ci95_false_positive_rate": [
+            0.0,
+            0.0146
+          ]
+        },
+        "pile-on-reply (reported scope: all 264 rows)": {
+          "n": 264,
+          "precision": 1.0,
+          "recall": 0.875,
+          "f1": 0.9333,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.125,
+          "accuracy": 0.9924,
+          "specificity": 1.0,
+          "balanced_accuracy": 0.9375,
+          "ci95_precision": [
+            0.7847,
+            1.0
+          ],
+          "ci95_recall": [
+            0.6398,
+            0.965
+          ],
+          "ci95_false_positive_rate": [
+            0.0,
+            0.0153
+          ]
+        }
+      },
+      "denominator_issue": {
+        "finding": "per_label TN counts include rows that can never carry that label (target label: all 240 replies; reply label: all 24 targets). The scoped matrices use only eligible rows.",
+        "potential-pile-on_scoped_to_24_targets": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "tn": 20,
+          "n": 24,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0,
+          "accuracy": 1.0,
+          "specificity": 1.0,
+          "balanced_accuracy": 1.0,
+          "ci95_precision": [
+            0.5101,
+            1.0
+          ],
+          "ci95_recall": [
+            0.5101,
+            1.0
+          ],
+          "ci95_false_positive_rate": [
+            0.0,
+            0.1611
+          ]
+        },
+        "pile-on-reply_scoped_to_240_replies": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 2,
+          "tn": 224,
+          "n": 240,
+          "precision": 1.0,
+          "recall": 0.875,
+          "f1": 0.9333,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.125,
+          "accuracy": 0.9917,
+          "specificity": 1.0,
+          "balanced_accuracy": 0.9375,
+          "ci95_precision": [
+            0.7847,
+            1.0
+          ],
+          "ci95_recall": [
+            0.6398,
+            0.965
+          ],
+          "ci95_false_positive_rate": [
+            0.0,
+            0.0169
+          ]
+        }
+      },
+      "overall_any_label": {
+        "tp": 18,
+        "fp": 0,
+        "fn": 2,
+        "tn": 244,
+        "n": 264,
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1": 0.9474,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 0.1,
+        "accuracy": 0.9924,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.95,
+        "ci95_precision": [
+          0.8241,
+          1.0
+        ],
+        "ci95_recall": [
+          0.699,
+          0.9721
+        ],
+        "ci95_false_positive_rate": [
+          0.0,
+          0.0155
+        ]
+      },
+      "cascade_analysis": {
+        "note": "no positive target missed: no reply FN is inherited from the thread decision; every reply FN is a directedness / per-reply-rule miss",
+        "positive_replies_per_positive_thread": {
+          "1": 4,
+          "16": 3,
+          "17": 5,
+          "18": 4
+        },
+        "cascade_FN_range": [
+          0,
+          0
+        ],
+        "reply_FPR_within_the_4_pile_on_threads": {
+          "fp": 0,
+          "negatives": 24,
+          "rate": 0.0
+        }
+      },
+      "accuracy_is_misleading": {
+        "majority_class_baseline_accuracy_all_rows": 0.9242,
+        "reported_exact_match_accuracy": 0.9924
+      },
+      "per_case_type_errors": {
+        "participant_attack": {
+          "n": 12,
+          "exact_match_accuracy": 0.9167,
+          "false_positives": 0,
+          "false_negatives": 1
+        },
+        "participant_dunk": {
+          "n": 4,
+          "exact_match_accuracy": 0.75,
+          "false_positives": 0,
+          "false_negatives": 1
+        }
+      },
+      "cost_reported": {
+        "stage2_backend": "llm:claude-opus-5-5",
+        "posts": 264,
+        "latency_s": {
+          "mean": 0.428,
+          "median": 0.0,
+          "p95": 0.587,
+          "max": 22.278
+        },
+        "api_calls": {
+          "total": 0,
+          "mean_per_post": 0
+        },
+        "approx_kb_received": {
+          "total": 0.0,
+          "mean_per_post": 0.0
+        },
+        "stage2_items_classified": 0,
+        "peak_memory_mb": 52.5,
+        "errors": 0,
+        "llm_usage": {
+          "requests": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "fallback_items": 0
+        }
+      },
+      "thresholds": {
+        "min_interactions": 10,
+        "min_strangers": 5,
+        "behavior_gate": 3,
+        "label_share": 0.2,
+        "min_attackers_to_label": 10,
+        "label_share_public": 0.5,
+        "review_share": 0.15,
+        "mass_attackers": 30,
+        "mass_min_sampled": 5,
+        "mass_max_critique": 0.35,
+        "mass_max_third_party": 0.35,
+        "supportive_share": 0.5,
+        "mockery_min_attack_share": 0.1,
+        "repeat_min_attackers": 3,
+        "repeat_min_other_posts": 2
+      }
+    }
+  },
+  "live_cost_run": {
+    "file": "pileon-labeler/results/live_cost/metrics.json",
+    "all_checks_passed": true,
+    "checks": [
+      {
+        "check": "live.any_label.precision recomputed from counts",
+        "reported": 0.5,
+        "recomputed": 0.5,
+        "ok": true
+      },
+      {
+        "check": "live.any_label.recall recomputed from counts",
+        "reported": 0.2,
+        "recomputed": 0.2,
+        "ok": true
+      },
+      {
+        "check": "live.any_label.f1 recomputed from counts",
+        "reported": 0.2857,
+        "recomputed": 0.2857,
+        "ok": true
+      },
+      {
+        "check": "live.any_label.false_positive_rate recomputed from counts",
+        "reported": 0.0286,
+        "recomputed": 0.0286,
+        "ok": true
+      },
+      {
+        "check": "live.any_label.accuracy recomputed from counts",
+        "reported": 0.875,
+        "recomputed": 0.875,
+        "ok": true
+      },
+      {
+        "check": "live.potential-pile-on.precision recomputed from counts",
+        "reported": 1.0,
+        "recomputed": 1.0,
+        "ok": true
+      },
+      {
+        "check": "live.potential-pile-on.recall recomputed from counts",
+        "reported": 1.0,
+        "recomputed": 1.0,
+        "ok": true
+      },
+      {
+        "check": "live.potential-pile-on.f1 recomputed from counts",
+        "reported": 1.0,
+        "recomputed": 1.0,
+        "ok": true
+      },
+      {
+        "check": "live.potential-pile-on.false_positive_rate recomputed from counts",
+        "reported": 0.0,
+        "recomputed": 0.0,
+        "ok": true
+      },
+      {
+        "check": "live.potential-pile-on.accuracy recomputed from counts",
+        "reported": 1.0,
+        "recomputed": 1.0,
+        "ok": true
+      },
+      {
+        "check": "live.pile-on-reply.precision recomputed from counts",
+        "reported": 0.0,
+        "recomputed": 0.0,
+        "ok": true
+      },
+      {
+        "check": "live.pile-on-reply.recall recomputed from counts",
+        "reported": 0.0,
+        "recomputed": 0.0,
+        "ok": true
+      },
+      {
+        "check": "live.pile-on-reply.f1 recomputed from counts",
+        "reported": null,
+        "recomputed": 0.0,
+        "ok": true
+      },
+      {
+        "check": "live.pile-on-reply.false_positive_rate recomputed from counts",
+        "reported": 0.0278,
+        "recomputed": 0.0278,
+        "ok": true
+      },
+      {
+        "check": "live.pile-on-reply.accuracy recomputed from counts",
+        "reported": 0.875,
+        "recomputed": 0.875,
+        "ok": true
+      },
+      {
+        "check": "live per_case_type n == first n_scored rows of data.csv",
+        "ok": true
+      }
+    ],
+    "rows_covered": 40,
+    "rows_are_first_n_of_data_csv": true,
+    "positives_covered": {
+      "targets": 1,
+      "replies": 4
+    },
+    "live_detection": {
+      "target": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "reply": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 4
+      }
+    },
+    "consistent_with_v4_replay": false,
+    "inconsistency": "live run has 1 FP and pile-on-reply 0/4 on these rows; v4 replay has 0 FP over ALL 264 rows. The live run therefore did not run the current v4 code on the same data (older code or changed live posts). Its cost figures must not be reported as v4 costs.",
+    "cost": {
+      "stage2_backend": "nli:MoritzLaurer/deberta-v3-base-zeroshot-v2.0",
+      "posts": 40,
+      "latency_s": {
+        "mean": 1.83,
+        "median": 0.484,
+        "p95": 19.25,
+        "max": 23.316
+      },
+      "api_calls": {
+        "total": 229,
+        "mean_per_post": 5.72
+      },
+      "approx_kb_received": {
+        "total": 9196.9,
+        "mean_per_post": 229.9
+      },
+      "stage2_items_classified": 200,
+      "peak_memory_mb": 787.9,
+      "errors": 0
+    }
+  },
+  "llm_cost": {
+    "requests": 0,
+    "note": "0 requests: every Claude answer came from fixtures/llm/ (not shared). No Claude cost or latency has been measured; its latency figures are cache lookups and are not comparable with local NLI inference."
+  }
+}

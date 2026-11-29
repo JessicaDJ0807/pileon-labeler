@@ -1,0 +1,8 @@
+# Environment for running Member A's v4 labeler (pileon-labeler/) on Member B's scenarios
+# (evaluation/run_member_a_v4.py, diagnose_member_a_v4_stage2.py, benchmark_copy_clusters.py).
+# Tested: Python 3.11 arm64 (Apple M5 Pro, macOS), torch MPS backend. The x86_64 .venv cannot install
+# current torch, so this is a separate venv:  (from member_b/) python3.11 -m venv .venv-a && .venv-a/bin/pip install -r requirements-member-a-v4.txt
+-r requirements-memberb.txt
+-r ../requirements.txt
+sentencepiece
+protobuf

@@ -1,0 +1,131 @@
+{
+  "function": "pileon.signals.find_copy_clusters (Member A v4, unmodified)",
+  "hardware": {
+    "python": "3.11.18",
+    "machine": "arm64",
+    "system": "macOS-26.6.2-arm64-arm-64bit",
+    "cpu": "Apple M5 Pro",
+    "memory_gb": 48
+  },
+  "results": [
+    {
+      "n_interactions": 50,
+      "case": "all distinct (worst case)",
+      "seconds": 0.1732,
+      "repeats": 3,
+      "clusters_found": 0
+    },
+    {
+      "n_interactions": 50,
+      "case": "20% copy-pasted",
+      "seconds": 0.1733,
+      "repeats": 3,
+      "clusters_found": 2
+    },
+    {
+      "n_interactions": 100,
+      "case": "all distinct (worst case)",
+      "seconds": 0.8028,
+      "repeats": 3,
+      "clusters_found": 0
+    },
+    {
+      "n_interactions": 100,
+      "case": "20% copy-pasted",
+      "seconds": 0.5033,
+      "repeats": 3,
+      "clusters_found": 3
+    },
+    {
+      "n_interactions": 250,
+      "case": "all distinct (worst case)",
+      "seconds": 4.6625,
+      "repeats": 3,
+      "clusters_found": 0
+    },
+    {
+      "n_interactions": 250,
+      "case": "20% copy-pasted",
+      "seconds": 3.1609,
+      "repeats": 3,
+      "clusters_found": 3
+    },
+    {
+      "n_interactions": 500,
+      "case": "all distinct (worst case)",
+      "seconds": 19.0733,
+      "repeats": 3,
+      "clusters_found": 0
+    },
+    {
+      "n_interactions": 500,
+      "case": "20% copy-pasted",
+      "seconds": 11.9905,
+      "repeats": 3,
+      "clusters_found": 3
+    },
+    {
+      "n_interactions": 1000,
+      "case": "all distinct (worst case)",
+      "seconds": 76.133,
+      "repeats": 3,
+      "clusters_found": 0
+    },
+    {
+      "n_interactions": 1000,
+      "case": "20% copy-pasted",
+      "seconds": 47.519,
+      "repeats": 3,
+      "clusters_found": 3
+    },
+    {
+      "n_interactions": 2000,
+      "case": "all distinct (worst case)",
+      "seconds": 306.9699,
+      "repeats": 1,
+      "clusters_found": null
+    },
+    {
+      "n_interactions": 2000,
+      "case": "20% copy-pasted",
+      "seconds": 193.4298,
+      "repeats": 1,
+      "clusters_found": null
+    },
+    {
+      "n_interactions": 4000,
+      "case": "all distinct (worst case)",
+      "seconds": 1224.0361,
+      "repeats": 1,
+      "clusters_found": null
+    },
+    {
+      "n_interactions": 4000,
+      "case": "20% copy-pasted",
+      "seconds": 777.8322,
+      "repeats": 1,
+      "clusters_found": null
+    }
+  ],
+  "worst_case_growth_exponents": [
+    2.21,
+    1.92,
+    2.03,
+    2.0,
+    2.01,
+    2.0
+  ],
+  "context": {
+    "member_a_real_threads": "~235-263 strangers per positive thread (data.csv notes)",
+    "v4_fetch_cap": "all direct replies + up to 300 quotes (QUOTE_PAGES=3)",
+    "runs_on": "every stranger interaction in stage 1 (not the 60-item NLI sample)"
+  },
+  "note": "Generated texts, not real posts. Real replies are shorter on average and SequenceMatcher cost depends on text length, so absolute times are indicative.",
+  "real_text_calibration": {
+    "source": "the 232 non-empty real reply/quote texts in member A/data.csv (local file, not published)",
+    "n_interactions": 232,
+    "seconds_median_of_3": 2.928,
+    "median_chars": 74.5,
+    "note": "real text at n~240 vs generated worst case at n=250 shows how much the generated vocabulary inflates absolute times"
+  }
+}

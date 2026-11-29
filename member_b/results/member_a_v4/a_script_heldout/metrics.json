@@ -1,0 +1,139 @@
+{
+  "n_scored": 135,
+  "exact_match_accuracy": 0.6889,
+  "any_label": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 42,
+    "tn": 93,
+    "precision": null,
+    "recall": 0.0,
+    "f1": null,
+    "false_positive_rate": 0.0,
+    "accuracy": 0.6889
+  },
+  "per_label": {
+    "potential-pile-on": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 6,
+      "tn": 129,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "false_positive_rate": 0.0,
+      "accuracy": 0.9556
+    },
+    "pile-on-reply": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 36,
+      "tn": 99,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "false_positive_rate": 0.0,
+      "accuracy": 0.7333
+    }
+  },
+  "per_case_type": {
+    "reply:clear_pile_on": {
+      "n": 32,
+      "exact_match_accuracy": 0.0312,
+      "false_positives": 0,
+      "false_negatives": 31
+    },
+    "reply:high_volume_benign": {
+      "n": 27,
+      "exact_match_accuracy": 1.0,
+      "false_positives": 0,
+      "false_negatives": 0
+    },
+    "reply:legit_criticism": {
+      "n": 27,
+      "exact_match_accuracy": 1.0,
+      "false_positives": 0,
+      "false_negatives": 0
+    },
+    "reply:mixed_ambiguous": {
+      "n": 24,
+      "exact_match_accuracy": 0.7917,
+      "false_positives": 0,
+      "false_negatives": 5
+    },
+    "reply:single_account": {
+      "n": 11,
+      "exact_match_accuracy": 1.0,
+      "false_positives": 0,
+      "false_negatives": 0
+    },
+    "scenario:clear_pile_on": {
+      "n": 5,
+      "exact_match_accuracy": 0.0,
+      "false_positives": 0,
+      "false_negatives": 5
+    },
+    "scenario:high_volume_benign": {
+      "n": 2,
+      "exact_match_accuracy": 1.0,
+      "false_positives": 0,
+      "false_negatives": 0
+    },
+    "scenario:legit_criticism": {
+      "n": 3,
+      "exact_match_accuracy": 1.0,
+      "false_positives": 0,
+      "false_negatives": 0
+    },
+    "scenario:mixed_ambiguous": {
+      "n": 3,
+      "exact_match_accuracy": 0.6667,
+      "false_positives": 0,
+      "false_negatives": 1
+    },
+    "scenario:single_account": {
+      "n": 1,
+      "exact_match_accuracy": 1.0,
+      "false_positives": 0,
+      "false_negatives": 0
+    }
+  },
+  "cost": {
+    "stage2_backend": "nli:MoritzLaurer/deberta-v3-base-zeroshot-v2.0",
+    "posts": 159,
+    "latency_s": {
+      "mean": 0.007,
+      "median": 0.0,
+      "p95": 0.003,
+      "max": 0.27
+    },
+    "api_calls": {
+      "total": 0,
+      "mean_per_post": 0
+    },
+    "approx_kb_received": {
+      "total": 0.0,
+      "mean_per_post": 0.0
+    },
+    "stage2_items_classified": 70,
+    "peak_memory_mb": 714.7,
+    "errors": 0
+  },
+  "thresholds": {
+    "min_interactions": 10,
+    "min_strangers": 5,
+    "behavior_gate": 3,
+    "label_share": 0.2,
+    "min_attackers_to_label": 10,
+    "label_share_public": 0.5,
+    "review_share": 0.15,
+    "mass_attackers": 30,
+    "mass_min_sampled": 5,
+    "mass_max_critique": 0.35,
+    "mass_max_third_party": 0.35,
+    "supportive_share": 0.5,
+    "mockery_min_attack_share": 0.1,
+    "repeat_min_attackers": 3,
+    "repeat_min_other_posts": 2
+  }
+}

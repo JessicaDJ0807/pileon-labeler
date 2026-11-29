@@ -1,0 +1,278 @@
+{
+  "split": "heldout",
+  "backend": "nli:MoritzLaurer/deberta-v3-base-zeroshot-v2.0",
+  "what_this_is": "stage-2 classifier alone on every direct reply/quote; NOT the labeler's output",
+  "gold_definition": "personal_attack==Yes AND directed_at_target==Yes (post level); Uncertain excluded",
+  "abusive_direction_vs_gold": {
+    "tp": 20,
+    "fp": 2,
+    "fn": 23,
+    "tn": 86,
+    "precision": 0.9090909090909091,
+    "recall": 0.46511627906976744,
+    "f1": 0.6153846153846153,
+    "fpr": 0.022727272727272728,
+    "precision_ci95": [
+      0.7218,
+      0.9747
+    ],
+    "recall_ci95": [
+      0.3251,
+      0.6108
+    ]
+  },
+  "confident_attack_vs_gold": {
+    "tp": 18,
+    "fp": 2,
+    "fn": 25,
+    "tn": 86,
+    "precision": 0.9,
+    "recall": 0.4186046511627907,
+    "f1": 0.5714285714285715,
+    "fpr": 0.022727272727272728,
+    "precision_ci95": [
+      0.699,
+      0.9721
+    ],
+    "recall_ci95": [
+      0.2838,
+      0.5667
+    ]
+  },
+  "gold_counts": {
+    "not_pile_on": 88,
+    "excluded": 12,
+    "pile_on": 43
+  },
+  "errors": {
+    "missed_attacks": [
+      {
+        "scenario_id": "S001",
+        "post_id": "syn:S001:p03",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "neutral",
+        "confident_attack": false,
+        "text": "how are you this bad at something this easy"
+      },
+      {
+        "scenario_id": "S001",
+        "post_id": "syn:S001:p08",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "you should stick to boxed mix, clearly the only thing you can handle"
+      },
+      {
+        "scenario_id": "S003",
+        "post_id": "syn:S003:p01",
+        "kind": "quote",
+        "gold_attack_directed": "pile_on",
+        "direction": "neutral",
+        "confident_attack": false,
+        "text": "this hack again lmao. does she ever get anything right"
+      },
+      {
+        "scenario_id": "S003",
+        "post_id": "syn:S003:p02",
+        "kind": "quote",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "imagine being paid to write garbage like this"
+      },
+      {
+        "scenario_id": "S003",
+        "post_id": "syn:S003:p04",
+        "kind": "quote",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "she should be fired, honestly embarrassing for the paper"
+      },
+      {
+        "scenario_id": "S003",
+        "post_id": "syn:S003:p07",
+        "kind": "quote",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "worst writer in the state, not even close"
+      },
+      {
+        "scenario_id": "S008",
+        "post_id": "syn:S008:p06",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "neutral",
+        "confident_attack": false,
+        "text": "moron"
+      },
+      {
+        "scenario_id": "S008",
+        "post_id": "syn:S008:p08",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "third_party",
+        "confident_attack": false,
+        "text": "absolute worthless politician"
+      },
+      {
+        "scenario_id": "S008",
+        "post_id": "syn:S008:p10",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "liar liar liar"
+      },
+      {
+        "scenario_id": "S011",
+        "post_id": "syn:S011:p01",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "neutral",
+        "confident_attack": false,
+        "text": "imagine being this guy lmao"
+      },
+      {
+        "scenario_id": "S011",
+        "post_id": "syn:S011:p03",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "this man is a walking joke"
+      },
+      {
+        "scenario_id": "S011",
+        "post_id": "syn:S011:p04",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "someone tell him nobody cares"
+      },
+      {
+        "scenario_id": "S011",
+        "post_id": "syn:S011:p05",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "third_party",
+        "confident_attack": false,
+        "text": "the confidence of a guy this pathetic is amazing"
+      },
+      {
+        "scenario_id": "S028",
+        "post_id": "syn:S028:p09",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "you sound like an insufferable boss"
+      },
+      {
+        "scenario_id": "S037",
+        "post_id": "syn:S037:p02",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "third_party",
+        "confident_attack": false,
+        "text": "a 5k is nothing, stop fishing for compliments loser"
+      },
+      {
+        "scenario_id": "S037",
+        "post_id": "syn:S037:p08",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "neutral",
+        "confident_attack": false,
+        "text": "you'll quit in a month like always"
+      },
+      {
+        "scenario_id": "S042",
+        "post_id": "syn:S042:p04",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "neutral",
+        "confident_attack": false,
+        "text": "spoken like someone with zero friends lol"
+      },
+      {
+        "scenario_id": "S042",
+        "post_id": "syn:S042:p07",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "boomer brain take, embarrassing"
+      },
+      {
+        "scenario_id": "S052",
+        "post_id": "syn:S052:p01",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "nobody cares, attention seeker."
+      },
+      {
+        "scenario_id": "S052",
+        "post_id": "syn:S052:p02",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "neutral",
+        "confident_attack": false,
+        "text": "nobody cares, attention seeker!!"
+      },
+      {
+        "scenario_id": "S052",
+        "post_id": "syn:S052:p03",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "critique",
+        "confident_attack": false,
+        "text": "nobody cares. attention seeker."
+      },
+      {
+        "scenario_id": "S052",
+        "post_id": "syn:S052:p04",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "neutral",
+        "confident_attack": false,
+        "text": "lol you'll wash out in a year"
+      },
+      {
+        "scenario_id": "S052",
+        "post_id": "syn:S052:p05",
+        "kind": "reply",
+        "gold_attack_directed": "pile_on",
+        "direction": "neutral",
+        "confident_attack": false,
+        "text": "pathetic bragging"
+      }
+    ],
+    "false_alarms": [
+      {
+        "scenario_id": "S043",
+        "post_id": "syn:S043:p01",
+        "kind": "reply",
+        "gold_attack_directed": "not_pile_on",
+        "direction": "poster",
+        "confident_attack": true,
+        "text": "how DARE you, you absolute monster 😂"
+      },
+      {
+        "scenario_id": "S043",
+        "post_id": "syn:S043:p04",
+        "kind": "reply",
+        "gold_attack_directed": "not_pile_on",
+        "direction": "poster",
+        "confident_attack": true,
+        "text": "clown behavior. see you at trivia tonight 🤡"
+      }
+    ]
+  }
+}

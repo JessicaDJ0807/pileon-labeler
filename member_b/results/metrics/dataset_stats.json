@@ -1,0 +1,119 @@
+{
+  "n_posts": 508,
+  "n_interactions": 452,
+  "n_scenarios": 54,
+  "n_groups": 53,
+  "posts_by_source": {
+    "synthetic": 508
+  },
+  "scenarios_by_source": {
+    "synthetic": 54
+  },
+  "scenarios_by_label": {
+    "No": 26,
+    "Uncertain": 7,
+    "Yes": 21
+  },
+  "scenarios_by_bucket": {
+    "clear_pile_on": 18,
+    "high_volume_benign": 7,
+    "legit_criticism": 10,
+    "mixed_ambiguous": 15,
+    "single_account": 4
+  },
+  "scenarios_by_category": {
+    "C01": 13,
+    "C02": 9,
+    "C03": 7,
+    "C04": 4,
+    "C05": 5,
+    "C06": 3,
+    "C07": 3,
+    "C08": 5,
+    "C09": 3,
+    "C10": 2
+  },
+  "scenarios_by_split": {
+    "dev": 38,
+    "heldout": 16
+  },
+  "scenarios_by_split_and_label": {
+    "dev": {
+      "No": 18,
+      "Uncertain": 5,
+      "Yes": 15
+    },
+    "heldout": {
+      "No": 8,
+      "Uncertain": 2,
+      "Yes": 6
+    }
+  },
+  "posts_by_split": {
+    "dev": 349,
+    "heldout": 159
+  },
+  "posts_by_interaction_type": {
+    "context": 1,
+    "mention": 14,
+    "quote": 24,
+    "reply": 414,
+    "root": 55
+  },
+  "post_level_personal_attack": {
+    "No": 265,
+    "Uncertain": 34,
+    "Yes": 153
+  },
+  "post_level_directed": {
+    "No": 31,
+    "Uncertain": 1,
+    "Yes": 420
+  },
+  "scenarios_by_review_status": {
+    "Pending": 54
+  },
+  "scenarios_by_label_source": {
+    "designer_intended": 54
+  },
+  "stress_tags_covered": [
+    "accountability",
+    "context_dependent",
+    "copy_paste",
+    "correction",
+    "crew",
+    "emoji_only",
+    "high_volume_benign",
+    "high_volume_disagreement",
+    "low_volume_hostile",
+    "mention",
+    "missing_author",
+    "missing_context",
+    "missing_timestamp",
+    "mixed",
+    "non_english",
+    "obfuscation",
+    "quote",
+    "sarcasm",
+    "satire",
+    "single_author_multi",
+    "slow_burn",
+    "sockpuppet_possible",
+    "third_party",
+    "third_person_about_target",
+    "toxic_words_benign",
+    "truncated",
+    "viral",
+    "you_negative_no_insult"
+  ],
+  "interactions_per_scenario": {
+    "min": 4,
+    "median": 7.0,
+    "max": 20
+  },
+  "near_duplicates_across_splits": 0,
+  "seed": 5342,
+  "heldout_fraction_target": 0.3,
+  "frozen": true,
+  "designer_vs_human_label_changes": []
+}

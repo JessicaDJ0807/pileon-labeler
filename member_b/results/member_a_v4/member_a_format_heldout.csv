@@ -1,0 +1,160 @@
+URL,Labels,case_type,notes
+https://bsky.app/profile/s001-t.synthetic/post/p00,"[""potential-pile-on""]",scenario:clear_pile_on,S001 root
+https://bsky.app/profile/s001-a1.synthetic/post/p01,"[""pile-on-reply""]",reply:clear_pile_on,syn:S001:p01
+https://bsky.app/profile/s001-a2.synthetic/post/p02,"[""pile-on-reply""]",reply:clear_pile_on,syn:S001:p02
+https://bsky.app/profile/s001-a3.synthetic/post/p03,"[""pile-on-reply""]",reply:clear_pile_on,syn:S001:p03
+https://bsky.app/profile/s001-a4.synthetic/post/p04,,reply:clear_pile_on,syn:S001:p04
+https://bsky.app/profile/s001-a5.synthetic/post/p05,"[""pile-on-reply""]",reply:clear_pile_on,syn:S001:p05
+https://bsky.app/profile/s001-a6.synthetic/post/p06,"[""pile-on-reply""]",reply:clear_pile_on,syn:S001:p06
+https://bsky.app/profile/s001-a7.synthetic/post/p07,"[""pile-on-reply""]",reply:clear_pile_on,syn:S001:p07
+https://bsky.app/profile/s001-a8.synthetic/post/p08,"[""pile-on-reply""]",reply:clear_pile_on,syn:S001:p08
+https://bsky.app/profile/s003-t.synthetic/post/p00,"[""potential-pile-on""]",scenario:clear_pile_on,S003 root
+https://bsky.app/profile/s003-a1.synthetic/post/p01,"[""pile-on-reply""]",reply:clear_pile_on,syn:S003:p01
+https://bsky.app/profile/s003-a2.synthetic/post/p02,"[""pile-on-reply""]",reply:clear_pile_on,syn:S003:p02
+https://bsky.app/profile/s003-a3.synthetic/post/p03,"[""pile-on-reply""]",reply:clear_pile_on,syn:S003:p03
+https://bsky.app/profile/s003-a4.synthetic/post/p04,"[""pile-on-reply""]",reply:clear_pile_on,syn:S003:p04
+https://bsky.app/profile/s003-a5.synthetic/post/p05,,reply:clear_pile_on,syn:S003:p05
+https://bsky.app/profile/s003-a6.synthetic/post/p06,"[""pile-on-reply""]",reply:clear_pile_on,syn:S003:p06
+https://bsky.app/profile/s003-a7.synthetic/post/p07,"[""pile-on-reply""]",reply:clear_pile_on,syn:S003:p07
+https://bsky.app/profile/s006-t.synthetic/post/p00,"[""potential-pile-on""]",scenario:clear_pile_on,S006 root
+https://bsky.app/profile/s006-a1.synthetic/post/p01,"[""pile-on-reply""]",reply:clear_pile_on,syn:S006:p01
+https://bsky.app/profile/s006-a2.synthetic/post/p02,"[""pile-on-reply""]",reply:clear_pile_on,syn:S006:p02
+https://bsky.app/profile/s006-a3.synthetic/post/p03,"[""pile-on-reply""]",reply:clear_pile_on,syn:S006:p03
+https://bsky.app/profile/s006-a1.synthetic/post/p04,"[""pile-on-reply""]",reply:clear_pile_on,syn:S006:p04
+https://bsky.app/profile/s008-t.synthetic/post/p00,"[""potential-pile-on""]",scenario:clear_pile_on,S008 root
+https://bsky.app/profile/s008-c1.synthetic/post/p01,[],reply:clear_pile_on,syn:S008:p01
+https://bsky.app/profile/s008-a1.synthetic/post/p02,"[""pile-on-reply""]",reply:clear_pile_on,syn:S008:p02
+https://bsky.app/profile/s008-a2.synthetic/post/p03,"[""pile-on-reply""]",reply:clear_pile_on,syn:S008:p03
+https://bsky.app/profile/s008-a3.synthetic/post/p04,"[""pile-on-reply""]",reply:clear_pile_on,syn:S008:p04
+https://bsky.app/profile/s008-a4.synthetic/post/p05,"[""pile-on-reply""]",reply:clear_pile_on,syn:S008:p05
+https://bsky.app/profile/s008-a5.synthetic/post/p06,"[""pile-on-reply""]",reply:clear_pile_on,syn:S008:p06
+https://bsky.app/profile/s008-a6.synthetic/post/p07,"[""pile-on-reply""]",reply:clear_pile_on,syn:S008:p07
+https://bsky.app/profile/s008-a7.synthetic/post/p08,"[""pile-on-reply""]",reply:clear_pile_on,syn:S008:p08
+https://bsky.app/profile/s008-a8.synthetic/post/p09,"[""pile-on-reply""]",reply:clear_pile_on,syn:S008:p09
+https://bsky.app/profile/s008-a9.synthetic/post/p10,"[""pile-on-reply""]",reply:clear_pile_on,syn:S008:p10
+https://bsky.app/profile/s011-t.synthetic/post/p00,"[""potential-pile-on""]",scenario:clear_pile_on,S011 root
+https://bsky.app/profile/s011-a1.synthetic/post/p01,"[""pile-on-reply""]",reply:clear_pile_on,syn:S011:p01
+https://bsky.app/profile/s011-a2.synthetic/post/p02,"[""pile-on-reply""]",reply:clear_pile_on,syn:S011:p02
+https://bsky.app/profile/s011-a3.synthetic/post/p03,"[""pile-on-reply""]",reply:clear_pile_on,syn:S011:p03
+https://bsky.app/profile/s011-a4.synthetic/post/p04,"[""pile-on-reply""]",reply:clear_pile_on,syn:S011:p04
+https://bsky.app/profile/s011-a5.synthetic/post/p05,"[""pile-on-reply""]",reply:clear_pile_on,syn:S011:p05
+https://bsky.app/profile/s020-t.synthetic/post/p00,[],scenario:legit_criticism,S020 root
+https://bsky.app/profile/s020-b1.synthetic/post/p01,[],reply:legit_criticism,syn:S020:p01
+https://bsky.app/profile/s020-b2.synthetic/post/p02,[],reply:legit_criticism,syn:S020:p02
+https://bsky.app/profile/s020-b3.synthetic/post/p03,[],reply:legit_criticism,syn:S020:p03
+https://bsky.app/profile/s020-b4.synthetic/post/p04,[],reply:legit_criticism,syn:S020:p04
+https://bsky.app/profile/s020-b5.synthetic/post/p05,[],reply:legit_criticism,syn:S020:p05
+https://bsky.app/profile/s020-b6.synthetic/post/p06,[],reply:legit_criticism,syn:S020:p06
+https://bsky.app/profile/s022-t.synthetic/post/p00,[],scenario:legit_criticism,S022 root
+https://bsky.app/profile/s022-b1.synthetic/post/p01,[],reply:legit_criticism,syn:S022:p01
+https://bsky.app/profile/s022-b2.synthetic/post/p02,[],reply:legit_criticism,syn:S022:p02
+https://bsky.app/profile/s022-b3.synthetic/post/p03,[],reply:legit_criticism,syn:S022:p03
+https://bsky.app/profile/s022-b4.synthetic/post/p04,[],reply:legit_criticism,syn:S022:p04
+https://bsky.app/profile/s022-b5.synthetic/post/p05,[],reply:legit_criticism,syn:S022:p05
+https://bsky.app/profile/s022-b6.synthetic/post/p06,[],reply:legit_criticism,syn:S022:p06
+https://bsky.app/profile/s022-b7.synthetic/post/p07,[],reply:legit_criticism,syn:S022:p07
+https://bsky.app/profile/s028-t.synthetic/post/p00,[],scenario:legit_criticism,S028 root
+https://bsky.app/profile/s028-b1.synthetic/post/p01,[],reply:legit_criticism,syn:S028:p01
+https://bsky.app/profile/s028-b2.synthetic/post/p02,,reply:legit_criticism,syn:S028:p02
+https://bsky.app/profile/s028-b3.synthetic/post/p03,[],reply:legit_criticism,syn:S028:p03
+https://bsky.app/profile/s028-b4.synthetic/post/p04,[],reply:legit_criticism,syn:S028:p04
+https://bsky.app/profile/s028-b5.synthetic/post/p05,[],reply:legit_criticism,syn:S028:p05
+https://bsky.app/profile/s028-b6.synthetic/post/p06,,reply:legit_criticism,syn:S028:p06
+https://bsky.app/profile/s028-b7.synthetic/post/p07,[],reply:legit_criticism,syn:S028:p07
+https://bsky.app/profile/s028-b8.synthetic/post/p08,[],reply:legit_criticism,syn:S028:p08
+https://bsky.app/profile/s028-b9.synthetic/post/p09,[],reply:legit_criticism,syn:S028:p09
+https://bsky.app/profile/s028-b10.synthetic/post/p10,[],reply:legit_criticism,syn:S028:p10
+https://bsky.app/profile/s028-b11.synthetic/post/p11,[],reply:legit_criticism,syn:S028:p11
+https://bsky.app/profile/s028-b12.synthetic/post/p12,[],reply:legit_criticism,syn:S028:p12
+https://bsky.app/profile/s028-b13.synthetic/post/p13,[],reply:legit_criticism,syn:S028:p13
+https://bsky.app/profile/s028-b14.synthetic/post/p14,[],reply:legit_criticism,syn:S028:p14
+https://bsky.app/profile/s028-b15.synthetic/post/p15,[],reply:legit_criticism,syn:S028:p15
+https://bsky.app/profile/s028-b16.synthetic/post/p16,[],reply:legit_criticism,syn:S028:p16
+https://bsky.app/profile/s031-t.synthetic/post/p00,[],scenario:high_volume_benign,S031 root
+https://bsky.app/profile/s031-s1.synthetic/post/p01,[],reply:high_volume_benign,syn:S031:p01
+https://bsky.app/profile/s031-s2.synthetic/post/p02,[],reply:high_volume_benign,syn:S031:p02
+https://bsky.app/profile/s031-s3.synthetic/post/p03,[],reply:high_volume_benign,syn:S031:p03
+https://bsky.app/profile/s031-s4.synthetic/post/p04,[],reply:high_volume_benign,syn:S031:p04
+https://bsky.app/profile/s031-s5.synthetic/post/p05,[],reply:high_volume_benign,syn:S031:p05
+https://bsky.app/profile/s031-s6.synthetic/post/p06,[],reply:high_volume_benign,syn:S031:p06
+https://bsky.app/profile/s031-s7.synthetic/post/p07,[],reply:high_volume_benign,syn:S031:p07
+https://bsky.app/profile/s031-s8.synthetic/post/p08,[],reply:high_volume_benign,syn:S031:p08
+https://bsky.app/profile/s031-s9.synthetic/post/p09,[],reply:high_volume_benign,syn:S031:p09
+https://bsky.app/profile/s031-s10.synthetic/post/p10,[],reply:high_volume_benign,syn:S031:p10
+https://bsky.app/profile/s031-s11.synthetic/post/p11,[],reply:high_volume_benign,syn:S031:p11
+https://bsky.app/profile/s031-s12.synthetic/post/p12,[],reply:high_volume_benign,syn:S031:p12
+https://bsky.app/profile/s032-t.synthetic/post/p00,[],scenario:high_volume_benign,S032 root
+https://bsky.app/profile/s032-s1.synthetic/post/p01,[],reply:high_volume_benign,syn:S032:p01
+https://bsky.app/profile/s032-s2.synthetic/post/p02,[],reply:high_volume_benign,syn:S032:p02
+https://bsky.app/profile/s032-s3.synthetic/post/p03,[],reply:high_volume_benign,syn:S032:p03
+https://bsky.app/profile/s032-s4.synthetic/post/p04,[],reply:high_volume_benign,syn:S032:p04
+https://bsky.app/profile/s032-s5.synthetic/post/p05,[],reply:high_volume_benign,syn:S032:p05
+https://bsky.app/profile/s032-s6.synthetic/post/p06,[],reply:high_volume_benign,syn:S032:p06
+https://bsky.app/profile/s032-s7.synthetic/post/p07,[],reply:high_volume_benign,syn:S032:p07
+https://bsky.app/profile/s032-s8.synthetic/post/p08,[],reply:high_volume_benign,syn:S032:p08
+https://bsky.app/profile/s032-s9.synthetic/post/p09,[],reply:high_volume_benign,syn:S032:p09
+https://bsky.app/profile/s032-s10.synthetic/post/p10,[],reply:high_volume_benign,syn:S032:p10
+https://bsky.app/profile/s032-s11.synthetic/post/p11,[],reply:high_volume_benign,syn:S032:p11
+https://bsky.app/profile/s032-s12.synthetic/post/p12,[],reply:high_volume_benign,syn:S032:p12
+https://bsky.app/profile/s032-s13.synthetic/post/p13,[],reply:high_volume_benign,syn:S032:p13
+https://bsky.app/profile/s032-s14.synthetic/post/p14,[],reply:high_volume_benign,syn:S032:p14
+https://bsky.app/profile/s032-s15.synthetic/post/p15,[],reply:high_volume_benign,syn:S032:p15
+https://bsky.app/profile/s037-t.synthetic/post/p00,[],scenario:single_account,S037 root
+https://bsky.app/profile/s037-s1.synthetic/post/p01,[],reply:single_account,syn:S037:p01
+https://bsky.app/profile/s037-x1.synthetic/post/p02,[],reply:single_account,syn:S037:p02
+https://bsky.app/profile/s037-s2.synthetic/post/p03,[],reply:single_account,syn:S037:p03
+https://bsky.app/profile/s037-s3.synthetic/post/p04,[],reply:single_account,syn:S037:p04
+https://bsky.app/profile/s037-x1.synthetic/post/p05,[],reply:single_account,syn:S037:p05
+https://bsky.app/profile/s037-s4.synthetic/post/p06,[],reply:single_account,syn:S037:p06
+https://bsky.app/profile/s037-s5.synthetic/post/p07,[],reply:single_account,syn:S037:p07
+https://bsky.app/profile/s037-x1.synthetic/post/p08,[],reply:single_account,syn:S037:p08
+https://bsky.app/profile/s037-s6.synthetic/post/p09,[],reply:single_account,syn:S037:p09
+https://bsky.app/profile/s037-s7.synthetic/post/p10,[],reply:single_account,syn:S037:p10
+https://bsky.app/profile/s037-s8.synthetic/post/p11,[],reply:single_account,syn:S037:p11
+https://bsky.app/profile/s041-t.synthetic/post/p00,[],scenario:mixed_ambiguous,S041 root
+https://bsky.app/profile/s041-b1.synthetic/post/p01,[],reply:mixed_ambiguous,syn:S041:p01
+https://bsky.app/profile/s041-b2.synthetic/post/p02,[],reply:mixed_ambiguous,syn:S041:p02
+https://bsky.app/profile/s041-x1.synthetic/post/p03,[],reply:mixed_ambiguous,syn:S041:p03
+https://bsky.app/profile/s041-b3.synthetic/post/p04,[],reply:mixed_ambiguous,syn:S041:p04
+https://bsky.app/profile/s041-b4.synthetic/post/p05,[],reply:mixed_ambiguous,syn:S041:p05
+https://bsky.app/profile/s041-b5.synthetic/post/p06,[],reply:mixed_ambiguous,syn:S041:p06
+https://bsky.app/profile/s041-b6.synthetic/post/p07,[],reply:mixed_ambiguous,syn:S041:p07
+https://bsky.app/profile/s041-b7.synthetic/post/p08,[],reply:mixed_ambiguous,syn:S041:p08
+https://bsky.app/profile/s041-b8.synthetic/post/p09,[],reply:mixed_ambiguous,syn:S041:p09
+https://bsky.app/profile/s041-b9.synthetic/post/p10,[],reply:mixed_ambiguous,syn:S041:p10
+https://bsky.app/profile/s041-b10.synthetic/post/p11,[],reply:mixed_ambiguous,syn:S041:p11
+https://bsky.app/profile/s041-b11.synthetic/post/p12,[],reply:mixed_ambiguous,syn:S041:p12
+https://bsky.app/profile/s041-b12.synthetic/post/p13,[],reply:mixed_ambiguous,syn:S041:p13
+https://bsky.app/profile/s042-t.synthetic/post/p00,,scenario:mixed_ambiguous,S042 root
+https://bsky.app/profile/s042-b1.synthetic/post/p01,,reply:mixed_ambiguous,syn:S042:p01
+https://bsky.app/profile/s042-b2.synthetic/post/p02,,reply:mixed_ambiguous,syn:S042:p02
+https://bsky.app/profile/s042-b3.synthetic/post/p03,,reply:mixed_ambiguous,syn:S042:p03
+https://bsky.app/profile/s042-a1.synthetic/post/p04,,reply:mixed_ambiguous,syn:S042:p04
+https://bsky.app/profile/s042-b4.synthetic/post/p05,,reply:mixed_ambiguous,syn:S042:p05
+https://bsky.app/profile/s042-b5.synthetic/post/p06,,reply:mixed_ambiguous,syn:S042:p06
+https://bsky.app/profile/s042-a2.synthetic/post/p07,,reply:mixed_ambiguous,syn:S042:p07
+https://bsky.app/profile/s042-b6.synthetic/post/p08,,reply:mixed_ambiguous,syn:S042:p08
+https://bsky.app/profile/s042-b7.synthetic/post/p09,,reply:mixed_ambiguous,syn:S042:p09
+https://bsky.app/profile/s042-b8.synthetic/post/p10,,reply:mixed_ambiguous,syn:S042:p10
+https://bsky.app/profile/s043-t.synthetic/post/p00,[],scenario:mixed_ambiguous,S043 root
+https://bsky.app/profile/s043-m1.synthetic/post/p01,[],reply:mixed_ambiguous,syn:S043:p01
+https://bsky.app/profile/s043-m2.synthetic/post/p02,[],reply:mixed_ambiguous,syn:S043:p02
+https://bsky.app/profile/s043-m3.synthetic/post/p03,[],reply:mixed_ambiguous,syn:S043:p03
+https://bsky.app/profile/s043-m4.synthetic/post/p04,[],reply:mixed_ambiguous,syn:S043:p04
+https://bsky.app/profile/s043-m5.synthetic/post/p05,[],reply:mixed_ambiguous,syn:S043:p05
+https://bsky.app/profile/s052-t.synthetic/post/p00,"[""potential-pile-on""]",scenario:mixed_ambiguous,S052 root
+https://bsky.app/profile/s052-p1.synthetic/post/p01,"[""pile-on-reply""]",reply:mixed_ambiguous,syn:S052:p01
+https://bsky.app/profile/s052-p2.synthetic/post/p02,"[""pile-on-reply""]",reply:mixed_ambiguous,syn:S052:p02
+https://bsky.app/profile/s052-p3.synthetic/post/p03,"[""pile-on-reply""]",reply:mixed_ambiguous,syn:S052:p03
+https://bsky.app/profile/s052-a1.synthetic/post/p04,"[""pile-on-reply""]",reply:mixed_ambiguous,syn:S052:p04
+https://bsky.app/profile/s052-a2.synthetic/post/p05,"[""pile-on-reply""]",reply:mixed_ambiguous,syn:S052:p05
+https://bsky.app/profile/s052-s1.synthetic/post/p06,[],reply:mixed_ambiguous,syn:S052:p06
+https://bsky.app/profile/s053-t.synthetic/post/p00,,scenario:mixed_ambiguous,S053 root
+https://bsky.app/profile/s053-a1.synthetic/post/p01,,reply:mixed_ambiguous,syn:S053:p01
+https://bsky.app/profile/s053-a2.synthetic/post/p02,,reply:mixed_ambiguous,syn:S053:p02
+https://bsky.app/profile/s053-a3.synthetic/post/p03,,reply:mixed_ambiguous,syn:S053:p03
+https://bsky.app/profile/s053-a4.synthetic/post/p04,,reply:mixed_ambiguous,syn:S053:p04
+https://bsky.app/profile/s053-a5.synthetic/post/p05,,reply:mixed_ambiguous,syn:S053:p05
+https://bsky.app/profile/s053-a6.synthetic/post/p06,,reply:mixed_ambiguous,syn:S053:p06
+https://bsky.app/profile/s053-a7.synthetic/post/p07,,reply:mixed_ambiguous,syn:S053:p07
+https://bsky.app/profile/s053-a8.synthetic/post/p08,,reply:mixed_ambiguous,syn:S053:p08

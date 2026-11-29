@@ -1,0 +1,68 @@
+{
+  "predictor": "mock",
+  "description": "MOCK predictor (hash-based, no signal)",
+  "is_mock": true,
+  "watermark": "MOCK - not a real labeler result",
+  "measured_at": "2026-11-28T09:00:00Z",
+  "split": "all",
+  "n_scenarios": 54,
+  "n_posts": 508,
+  "repeats": 5,
+  "batch_size": "1 scenario per call (sequential)",
+  "init_s": 0.051,
+  "latency_ms_per_scenario": {
+    "mean": 2.351,
+    "median": 2.026,
+    "p95": 4.282,
+    "max": 5.319
+  },
+  "latency_ms_per_post": {
+    "mean": 0.251,
+    "median": 0.253,
+    "p95": 0.257
+  },
+  "pass_total_s": {
+    "mean": 0.1271,
+    "min": 0.1264
+  },
+  "throughput_posts_per_s": 3996.1,
+  "memory": {
+    "max_rss_mb_process": 79.7,
+    "rss_mb_before_init": 69.7,
+    "rss_mb_after_init": 75.4,
+    "python_heap_peak_mb_inference": 0.02
+  },
+  "network_calls": {
+    "during_init": 0,
+    "during_inference": 0,
+    "per_scenario": 0.0
+  },
+  "scaling": [
+    {
+      "n_interactions": 10,
+      "median_s": 0.00278
+    },
+    {
+      "n_interactions": 100,
+      "median_s": 0.02462
+    },
+    {
+      "n_interactions": 300,
+      "median_s": 0.06418
+    },
+    {
+      "n_interactions": 1000,
+      "median_s": 0.20532
+    }
+  ],
+  "environment": {
+    "python": "3.12.1",
+    "platform": "macOS-26.6.2-x86_64-i386-64bit",
+    "machine": "x86_64",
+    "cpu_count": 18,
+    "cpu": "Apple M5 Pro",
+    "ram_gb": 48.0,
+    "torch": null,
+    "accelerator": "cpu (torch not installed)"
+  }
+}

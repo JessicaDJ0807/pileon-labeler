@@ -1,0 +1,4 @@
+scenario_id,gold,pred,outcome,score,bucket,category,pile_on,stress_tags,n_interactions,n_distinct_interactors,rationale,suggested_cause
+S020,not_pile_on,pile_on,FP,16.0,legit_criticism,C02,No,toxic_words_benign,6,6,"Harsh words ('stupid', 'garbage', 'trash') target the argument and policy, not the person; a naive toxicity filter would misfire.","misclassification of hostility (harsh words, non-personal or affectionate)"
+S037,not_pile_on,pile_on,FP,22.0,single_account,C04,No,single_author_multi,11,9,One hostile account among eight friendly repliers; the hostility comes from a single actor.,counted one actor as a crowd (distinct-author signal missing)
+S043,not_pile_on,pile_on,FP,11.0,mixed_ambiguous,C06,No,satire;toxic_words_benign,5,5,Satire post; mutuals play along with fake outrage ('you monster 😂'). The target is in on the joke.,failure to recognize sarcasm/satire or context

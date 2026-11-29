@@ -1,0 +1,144 @@
+{
+  "source": "member A/data.csv (read-only)",
+  "source_copies_sha256": {
+    "member A/data.csv": "e59d81d0d7aa6a76c8f15205f5be493827b53938665fb3dca211979f8dbeab56",
+    "pileon-labeler/data.csv": "e59d81d0d7aa6a76c8f15205f5be493827b53938665fb3dca211979f8dbeab56"
+  },
+  "source_copies_identical": true,
+  "structure": {
+    "n_rows": 264,
+    "columns_match_expected": true,
+    "columns": [
+      "URL",
+      "Labels",
+      "case_type",
+      "role",
+      "kind",
+      "text",
+      "parent_text",
+      "notes"
+    ],
+    "dtypes": "all columns are text; Labels is a JSON-encoded list",
+    "duplicate_urls": 0,
+    "duplicate_rows": 0,
+    "duplicate_text_within_thread": 1,
+    "empty_values_per_column": {
+      "URL": 0,
+      "Labels": 0,
+      "case_type": 0,
+      "role": 0,
+      "kind": 0,
+      "text": 8,
+      "parent_text": 24,
+      "notes": 179
+    },
+    "url_format_ok": true,
+    "label_values": {
+      "[\"potential-pile-on\"]": 4,
+      "[\"pile-on-reply\"]": 16,
+      "[]": 244
+    },
+    "invalid_label_values": [],
+    "role_counts": {
+      "target": 24,
+      "participant": 240
+    },
+    "kind_counts": {
+      "post": 24,
+      "quote": 114,
+      "reply": 126
+    },
+    "threads": 24,
+    "replies_per_thread": {
+      "10": 24
+    },
+    "parent_text_mismatches": [],
+    "parent_text_truncated_at_chars": 140
+  },
+  "composition": {
+    "independent_conversations": 24,
+    "target_posts": 24,
+    "replies_quotes": 240,
+    "positive_targets": 4,
+    "negative_targets": 20,
+    "positive_replies": 16,
+    "negative_replies": 224,
+    "replies_in_positive_threads": 40,
+    "positive_replies_per_positive_thread": {
+      "1": 4,
+      "16": 3,
+      "17": 5,
+      "18": 4
+    },
+    "replies_negative_by_design": 200,
+    "reply_positive_rate_overall": 0.0667,
+    "reply_positive_rate_within_positive_threads": 0.4,
+    "case_type_counts": {
+      "clear_pile_on": 4,
+      "participant_attack": 12,
+      "participant_critique": 29,
+      "participant_neutral": 20,
+      "participant_dunk": 4,
+      "public_figure_backlash": 1,
+      "participant_in_backlash": 32,
+      "participant_attack_no_pileon": 10,
+      "heated_disagreement": 2,
+      "participant_in_disagreement": 17,
+      "public_official_backlash": 3,
+      "third_party_target": 7,
+      "participant_third_party": 69,
+      "participant_no_text": 8,
+      "viral_supportive": 2,
+      "participant_support": 39,
+      "viral_funny": 2,
+      "viral_neutral": 1,
+      "brand_criticism": 1,
+      "viral_prompt": 1
+    },
+    "target_case_types": {
+      "clear_pile_on": 4,
+      "public_figure_backlash": 1,
+      "heated_disagreement": 2,
+      "public_official_backlash": 3,
+      "third_party_target": 7,
+      "viral_supportive": 2,
+      "viral_funny": 2,
+      "viral_neutral": 1,
+      "brand_criticism": 1,
+      "viral_prompt": 1
+    },
+    "borderline_rows": 7,
+    "no_text_rows": 8,
+    "quote_share_of_interactions": 0.475
+  },
+  "consistency_rule_violations": [],
+  "flag_counts": {
+    "positive label (verify all positives)": 20,
+    "label rationale cites behavioural signals the labeler also uses (circularity risk)": 7,
+    "annotator marked BORDERLINE": 7,
+    "critique inside a pile-on thread: boundary between criticism and personal attack": 20,
+    "positive depends on the poster's handle/name (not visible in reply text alone)": 4,
+    "public figure/official thread: rubric routes to review but ground truth encodes it as plain [] (review outcome not scored)": 4,
+    "personal attack labeled [] because thread is not a labeled pile-on (by design; confirm thread decision)": 10,
+    "thread decision hinges on stranger count, a labeler signal": 2,
+    "third-party label but text uses 2nd person (you/your): check referent": 11,
+    "note describes abuse but label is []": 1
+  },
+  "documentation_inconsistencies": [
+    "ANNOTATION.md says each target has 10 to 15 sampled replies; every thread in data.csv has exactly 10.",
+    "ANNOTATION.md rubric condition 3 excludes public figures/officials from potential-pile-on entirely, while README's policy labels public figures at a 50% abuse share. Ground truth and policy disagree on scope.",
+    "README says borderline threads go to a review queue, but data.csv has no 'review' label; review-routed threads are encoded as [] and scored as negatives, so review routing is never evaluated.",
+    "ANNOTATION.md says annotation used only post texts, yet target notes cite follower counts, stranger counts, Bluesky-hidden status and the old script's score (behavioural signals the labeler uses).",
+    "ANNOTATION.md cites tools/find_coordinated_harassment.py; README lists find_coordinated_harassment.py at the root (our copy is discovery.py).",
+    "ANNOTATION.md §3 still contains the placeholders '[team: confirm]' and '[team: fill in ...]': human review and the agreement rule are undocumented."
+  ],
+  "review_queue": {
+    "rows": 90,
+    "by_priority": {
+      "1": 20,
+      "2": 47,
+      "3": 23
+    }
+  },
+  "privacy_note": "URLs contain real handles. Internal files keep them for review; presentation examples must be paraphrased or redacted (no handles, no names)."
+}

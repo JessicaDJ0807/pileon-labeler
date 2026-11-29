@@ -1,0 +1,8 @@
+# Member B evaluation/collection dependencies (tested with Python 3.12)
+atproto==0.0.75        # only needed to import discovery.py / reference predictor
+requests==2.34.2       # live collection via plain XRPC
+pandas==3.1.1
+numpy==2.5.5
+matplotlib==3.11.2
+psutil==7.2.2          # RSS memory in benchmarks (optional; falls back to tracemalloc)
+pytest==9.2.0

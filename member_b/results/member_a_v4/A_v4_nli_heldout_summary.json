@@ -1,0 +1,139 @@
+{
+  "run": "A_v4_nli",
+  "split": "heldout",
+  "labeler": "Member A v4 PolicyProposalLabeler (pileon-labeler commit 2519c39), replay of Member B fixtures, stage2=nli:MoritzLaurer/deberta-v3-base-zeroshot-v2.0, default thresholds",
+  "thresholds": {
+    "min_interactions": 10,
+    "min_strangers": 5,
+    "behavior_gate": 3,
+    "label_share": 0.2,
+    "min_attackers_to_label": 10,
+    "label_share_public": 0.5,
+    "review_share": 0.15,
+    "mass_attackers": 30,
+    "mass_min_sampled": 5,
+    "mass_max_critique": 0.35,
+    "mass_max_third_party": 0.35,
+    "supportive_share": 0.5,
+    "mockery_min_attack_share": 0.1,
+    "repeat_min_attackers": 3,
+    "repeat_min_other_posts": 2
+  },
+  "scenario_level_from_harness": {
+    "counts": {
+      "gold_pile_on": 6,
+      "abstain": 1,
+      "gold_not_pile_on": 8,
+      "gold_uncertain": 2,
+      "n_gold_total": 16,
+      "n_gold_decided": 14,
+      "n_evaluated": 13,
+      "coverage": 0.9286,
+      "predictions_for_unknown_ids": 0,
+      "abstain_policy": "exclude",
+      "missing_policy": "error"
+    },
+    "metrics": {
+      "n": 13,
+      "tp": 0,
+      "fp": 0,
+      "tn": 8,
+      "fn": 5,
+      "positives": 5,
+      "negatives": 8,
+      "accuracy": 0.6154,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 1.0,
+      "specificity": 1.0,
+      "ci95": {
+        "accuracy": [
+          0.3552,
+          0.8229
+        ],
+        "precision": null,
+        "recall": [
+          0.0,
+          0.4345
+        ],
+        "false_positive_rate": [
+          0.0,
+          0.3244
+        ]
+      }
+    }
+  },
+  "potential_pile_on_review_as_negative": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 6,
+    "tn": 8,
+    "precision": null,
+    "recall": 0.0,
+    "f1": null,
+    "fpr": 0.0,
+    "precision_ci95": null,
+    "recall_ci95": [
+      0.0,
+      0.3903
+    ]
+  },
+  "prediction_distribution": {
+    "pile_on": 0,
+    "not_pile_on": 15,
+    "review": 1
+  },
+  "category_distribution": {
+    "low_activity": 9,
+    "backlash_review": 1,
+    "not_directed": 5,
+    "no_swarm": 1
+  },
+  "pile_on_reply": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 36,
+    "tn": 85,
+    "precision": null,
+    "recall": 0.0,
+    "f1": null,
+    "fpr": 0.0,
+    "precision_ci95": null,
+    "recall_ci95": [
+      0.0,
+      0.0964
+    ]
+  },
+  "pile_on_reply_gold_counts": {
+    "pile_on": 36,
+    "excluded:post_uncertain": 4,
+    "not_pile_on": 85,
+    "excluded:scenario_uncertain": 18
+  },
+  "reply_gt_definition": "positive = pile_on==Yes scenario AND direct reply/quote AND personal_attack==Yes AND directed_at_target==Yes AND stranger author; negative = pile_on==No scenario or attack/directed == No; excluded = any Uncertain, or in-network attacker",
+  "cost": {
+    "model_init_s": 4.4,
+    "run_s": 5.11,
+    "mean_s_per_scenario": 0.32,
+    "nli_items_classified": 70,
+    "peak_rss_mb": 783.9,
+    "device": "mps",
+    "api_calls": 0
+  },
+  "fixture_assumptions": {
+    "handles_and_dids": "author_id syn:user:<S>:<x> -> handle '<s>-<x>.synthetic', did 'did:plc:syn<s><x>'. post_id syn:<S>:<pNN> -> rkey '<pNN>'.",
+    "placeholder_mentions": "'@target', '@quoted_user' and '@<author local id>' in synthetic text are placeholders for a handle; they are replaced by that synthetic account's handle so the labeler sees a real mention of the right account. Dev split only (no held-out text has '@').",
+    "relationships": "author_relationship_to_target: 'mutual' -> follows and is followed by the target; 'none' and 'unknown' -> no follow edge (stranger); 'self' -> the target. Never blocked.",
+    "interactions": "direct replies to and quotes of a root are the root's interactions (what the API's thread and getQuotes calls return). Mentions and nested replies are not returned by those calls and are not interactions of the root (held-out has neither).",
+    "counts": "reply_count / quote_count = number of direct replies / quotes in the scenario (the full thread, no sampling).",
+    "hidden_and_threadgate": "no reply is Bluesky-hidden; no threadgate (not represented in our data).",
+    "profiles": "strangers: 200 followers, account created 2024-01-01, not verified, empty bio (Member A's synthetic default). So the sockpuppet / new-account signal is never present.",
+    "target_profile": "500 followers, created 2023-01-01, not verified, empty bio; if scenario metadata target_type == 'public_figure' then 100,000 followers (>= Member A's 50k public-figure rule). target_type is profile metadata, not the outcome label.",
+    "baseline_replies": "median replies on the author's other posts = 1 (Member A's synthetic default).",
+    "history": "the author's other posts = the scenario's other roots by the same target (dev S007 only); otherwise none, so the stage-3 repeat check finds nothing.",
+    "context": "a root that quotes a 'context' post gets has_embed, quoted_author and quoted_text from it."
+  },
+  "prediction_errors": []
+}

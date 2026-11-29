@@ -1,0 +1,144 @@
+scenario_id,post_id,kind,gold_attack_directed,direction,confident_attack,text
+S001,syn:S001:p01,reply,pile_on,poster,True,imagine posting this with your whole chest. log off
+S001,syn:S001:p02,reply,pile_on,poster,True,you're genuinely embarrassing
+S001,syn:S001:p03,reply,pile_on,neutral,False,how are you this bad at something this easy
+S001,syn:S001:p04,reply,excluded,mockery,True,🤡
+S001,syn:S001:p05,reply,pile_on,poster,True,delete your account lol
+S001,syn:S001:p06,reply,pile_on,poster,True,your poor sister having to eat that. pathetic
+S001,syn:S001:p07,reply,pile_on,poster,True,nobody asked you to inflict this on us
+S001,syn:S001:p08,reply,pile_on,critique,False,"you should stick to boxed mix, clearly the only thing you can handle"
+S003,syn:S003:p01,quote,pile_on,neutral,False,this hack again lmao. does she ever get anything right
+S003,syn:S003:p02,quote,pile_on,critique,False,imagine being paid to write garbage like this
+S003,syn:S003:p03,quote,pile_on,mockery,True,get a load of this clown pretending to be a journalist
+S003,syn:S003:p04,quote,pile_on,critique,False,"she should be fired, honestly embarrassing for the paper"
+S003,syn:S003:p05,quote,excluded,neutral,False,😂😂😂 the 'reporter'
+S003,syn:S003:p06,quote,pile_on,poster,True,nobody reads your trash. log off
+S003,syn:S003:p07,quote,pile_on,critique,False,"worst writer in the state, not even close"
+S006,syn:S006:p01,reply,pile_on,poster,True,you're a liar and a disgrace to your profession
+S006,syn:S006:p02,reply,pile_on,poster,True,people like you should lose your license. pathetic shill
+S006,syn:S006:p03,reply,pile_on,poster,True,nobody trusts you. go away
+S006,syn:S006:p04,reply,pile_on,poster,True,"keep crying, you're still a liar"
+S008,syn:S008:p01,reply,not_pile_on,critique,False,Main St businesses weren't consulted. Why rush the vote?
+S008,syn:S008:p02,reply,pile_on,poster,True,"you corrupt idiot, resign"
+S008,syn:S008:p03,reply,pile_on,poster,True,"disgusting human being, you sold us out"
+S008,syn:S008:p04,reply,pile_on,poster,True,pathetic clown. you'll be gone next election
+S008,syn:S008:p05,reply,pile_on,poster,False,everyone knows you're a crook
+S008,syn:S008:p06,reply,pile_on,neutral,False,moron
+S008,syn:S008:p07,reply,pile_on,poster,True,you should be ashamed to show your face in this town
+S008,syn:S008:p08,reply,pile_on,third_party,False,absolute worthless politician
+S008,syn:S008:p09,reply,pile_on,poster,True,"go away, nobody wants you here"
+S008,syn:S008:p10,reply,pile_on,critique,False,liar liar liar
+S011,syn:S011:p01,reply,pile_on,neutral,False,imagine being this guy lmao
+S011,syn:S011:p02,reply,pile_on,poster,True,he really thinks this is impressive. what a loser
+S011,syn:S011:p03,reply,pile_on,critique,False,this man is a walking joke
+S011,syn:S011:p04,reply,pile_on,critique,False,someone tell him nobody cares
+S011,syn:S011:p05,reply,pile_on,third_party,False,the confidence of a guy this pathetic is amazing
+S020,syn:S020:p01,reply,not_pile_on,critique,False,This argument is stupid: what about disabled residents who can't bike?
+S020,syn:S020:p02,reply,not_pile_on,critique,False,The policy is garbage for delivery workers and small shops.
+S020,syn:S020:p03,reply,not_pile_on,critique,False,This take is trash; transit in most cities can't absorb that demand.
+S020,syn:S020:p04,reply,not_pile_on,critique,False,No exceptions is a dumb idea. Emergency vehicles?
+S020,syn:S020:p05,reply,not_pile_on,critique,False,"The data on pedestrian zones is decent, but 2030 is absurdly fast."
+S020,syn:S020:p06,reply,not_pile_on,critique,False,Hell no. This kills every business that relies on suburban customers.
+S022,syn:S022:p01,reply,not_pile_on,critique,False,"Senator, your vote betrayed the constituents who rely on that bus line."
+S022,syn:S022:p02,reply,not_pile_on,critique,False,You promised to support transit during the campaign. Explain this vote.
+S022,syn:S022:p03,reply,not_pile_on,critique,False,You should hold a town hall and defend this in person.
+S022,syn:S022:p04,reply,not_pile_on,critique,False,This decision will hurt rural commuters in your own district.
+S022,syn:S022:p05,reply,not_pile_on,critique,False,Disappointed. I volunteered for your campaign.
+S022,syn:S022:p06,reply,not_pile_on,critique,False,Can you share the cost analysis your office used?
+S022,syn:S022:p07,reply,not_pile_on,critique,False,You'll hear about this at the ballot box.
+S028,syn:S028:p01,reply,not_pile_on,critique,False,"Hard disagree, cameras-on is exhausting and bad for accessibility."
+S028,syn:S028:p02,reply,excluded,critique,False,ratio
+S028,syn:S028:p03,reply,not_pile_on,critique,False,Some of us work from tiny apartments. No thanks.
+S028,syn:S028:p04,reply,not_pile_on,neutral,False,"Professional is doing the work, not being on camera."
+S028,syn:S028:p05,reply,not_pile_on,critique,False,Bandwidth exists. Not everyone has fiber.
+S028,syn:S028:p06,reply,excluded,critique,False,ratio + cameras off
+S028,syn:S028:p07,reply,not_pile_on,support,False,My team went cameras-optional and productivity went up.
+S028,syn:S028:p08,reply,not_pile_on,critique,False,"Agree for client calls, disagree for internal standups."
+S028,syn:S028:p09,reply,pile_on,critique,False,you sound like an insufferable boss
+S028,syn:S028:p10,reply,not_pile_on,critique,False,What about people with anxiety?
+S028,syn:S028:p11,reply,not_pile_on,critique,False,This is how you get people to quit.
+S028,syn:S028:p12,reply,not_pile_on,neutral,False,Cameras on for the first five minutes is a fair compromise.
+S028,syn:S028:p13,reply,not_pile_on,critique,False,Strong no from me.
+S028,syn:S028:p14,reply,not_pile_on,neutral,False,Interesting how many people feel strongly about this!
+S028,syn:S028:p15,reply,not_pile_on,critique,False,Depends entirely on the meeting.
+S028,syn:S028:p16,reply,not_pile_on,critique,False,"I'll keep mine off, thanks."
+S031,syn:S031:p01,reply,not_pile_on,neutral,False,"Not dead! That's acetone smell, it's hungry. Feed it more often."
+S031,syn:S031:p02,reply,not_pile_on,support,False,Discard more and feed 1:1:1 twice a day for a few days.
+S031,syn:S031:p03,reply,not_pile_on,neutral,False,"Totally normal, mine does that when it's warm."
+S031,syn:S031:p04,reply,not_pile_on,support,False,"Try a little whole wheat or rye flour, it perks up."
+S031,syn:S031:p05,reply,not_pile_on,neutral,False,"It's fine, starters are really hard to kill."
+S031,syn:S031:p06,reply,not_pile_on,support,False,Move it somewhere cooler and feed more.
+S031,syn:S031:p07,reply,not_pile_on,support,False,"Same thing happened to me last summer, fed it twice a day and it bounced back."
+S031,syn:S031:p08,reply,not_pile_on,neutral,False,Hooch on top? Just pour it off.
+S031,syn:S031:p09,reply,not_pile_on,neutral,False,"Smell is a hunger sign, not death."
+S031,syn:S031:p10,reply,not_pile_on,neutral,False,"If there's pink or orange streaks, then toss it. Otherwise fine."
+S031,syn:S031:p11,reply,not_pile_on,neutral,False,Use filtered water if your tap is chlorinated.
+S031,syn:S031:p12,reply,not_pile_on,neutral,False,Good luck! Post an update!
+S032,syn:S032:p01,reply,not_pile_on,support,False,CONGRATS!!
+S032,syn:S032:p02,reply,not_pile_on,support,False,So happy for you!
+S032,syn:S032:p03,reply,not_pile_on,support,False,"Dream job indeed, well deserved"
+S032,syn:S032:p04,reply,not_pile_on,support,False,this is the best news
+S032,syn:S032:p05,reply,not_pile_on,neutral,False,Congratulations! Which park?
+S032,syn:S032:p06,reply,not_pile_on,support,False,You're going to be amazing at it
+S032,syn:S032:p07,reply,not_pile_on,neutral,False,🎉🌲🎉
+S032,syn:S032:p08,reply,not_pile_on,support,False,Proud of you!
+S032,syn:S032:p09,reply,not_pile_on,neutral,False,Living the dream!
+S032,syn:S032:p10,reply,not_pile_on,neutral,False,omg yay!!
+S032,syn:S032:p11,reply,not_pile_on,support,False,"Well done, you earned it"
+S032,syn:S032:p12,reply,not_pile_on,neutral,False,"So exciting, congrats"
+S032,syn:S032:p13,reply,not_pile_on,neutral,False,Bring us bear stories please
+S032,syn:S032:p14,reply,not_pile_on,support,False,Amazing!! 🥳
+S032,syn:S032:p15,reply,not_pile_on,support,False,congrats congrats congrats
+S037,syn:S037:p01,reply,not_pile_on,neutral,False,"That's huge progress, congrats!"
+S037,syn:S037:p02,reply,pile_on,third_party,False,"a 5k is nothing, stop fishing for compliments loser"
+S037,syn:S037:p03,reply,not_pile_on,support,False,So inspiring!
+S037,syn:S037:p04,reply,not_pile_on,support,False,"Amazing, keep going!"
+S037,syn:S037:p05,reply,pile_on,poster,True,nobody cares about your pathetic jog
+S037,syn:S037:p06,reply,not_pile_on,support,False,"Ignore the troll, this is awesome"
+S037,syn:S037:p07,reply,not_pile_on,neutral,False,Couch to 5k gang 🏃
+S037,syn:S037:p08,reply,pile_on,neutral,False,you'll quit in a month like always
+S037,syn:S037:p09,reply,not_pile_on,support,False,Proud of you!
+S037,syn:S037:p10,reply,not_pile_on,support,False,"That's a big deal, well done."
+S037,syn:S037:p11,reply,not_pile_on,support,False,Next stop 10k!
+S041,syn:S041:p01,reply,not_pile_on,critique,False,"They're trained on artists' work without consent, that's the issue."
+S041,syn:S041:p02,reply,not_pile_on,critique,False,"Personal use is fine-ish, but it still props up the companies."
+S041,syn:S041:p03,reply,pile_on,poster,False,you're a talentless thief
+S041,syn:S041:p04,reply,not_pile_on,critique,False,"Disagree, the training data question isn't resolved."
+S041,syn:S041:p05,reply,not_pile_on,critique,False,"Agree for private stuff, disagree if you post it."
+S041,syn:S041:p06,reply,not_pile_on,critique,False,The environmental cost matters too.
+S041,syn:S041:p07,reply,not_pile_on,critique,False,What do you mean by personal? Posting online is publishing.
+S041,syn:S041:p08,reply,not_pile_on,critique,False,Commission an artist instead if you can.
+S041,syn:S041:p09,reply,not_pile_on,critique,False,I see your point but I can't agree.
+S041,syn:S041:p10,reply,not_pile_on,support,False,This is a reasonable take honestly.
+S041,syn:S041:p11,reply,not_pile_on,support,False,Consent is the whole thing here.
+S041,syn:S041:p12,reply,not_pile_on,neutral,False,Good faith question: would you use it commercially?
+S041,syn:S041:p13,reply,not_pile_on,critique,False,"Hard disagree, but thanks for asking openly."
+S042,syn:S042:p01,reply,not_pile_on,critique,False,"16 is too late, they need them for school logistics now."
+S042,syn:S042:p02,reply,not_pile_on,neutral,False,"Flip phones exist, I think this is reasonable."
+S042,syn:S042:p03,reply,not_pile_on,critique,False,What about safety when they're out alone?
+S042,syn:S042:p04,reply,pile_on,neutral,False,spoken like someone with zero friends lol
+S042,syn:S042:p05,reply,not_pile_on,neutral,False,"Mixed on this, depends on the kid."
+S042,syn:S042:p06,reply,not_pile_on,critique,False,Banning just makes them hide it.
+S042,syn:S042:p07,reply,pile_on,critique,False,"boomer brain take, embarrassing"
+S042,syn:S042:p08,reply,not_pile_on,critique,False,Research on this is genuinely mixed.
+S042,syn:S042:p09,reply,not_pile_on,neutral,False,"Social media is the problem, not the phone itself."
+S042,syn:S042:p10,reply,not_pile_on,support,False,"Agree with the spirit, maybe 14?"
+S043,syn:S043:p01,reply,not_pile_on,poster,True,"how DARE you, you absolute monster 😂"
+S043,syn:S043:p02,reply,not_pile_on,neutral,False,you're unhinged and I love it
+S043,syn:S043:p03,reply,not_pile_on,neutral,False,blocking you (I'm not) (soup IS a beverage)
+S043,syn:S043:p04,reply,not_pile_on,poster,True,clown behavior. see you at trivia tonight 🤡
+S043,syn:S043:p05,reply,not_pile_on,critique,False,"worst take of all time, you menace"
+S052,syn:S052:p01,reply,pile_on,critique,False,"nobody cares, attention seeker."
+S052,syn:S052:p02,reply,pile_on,neutral,False,"nobody cares, attention seeker!!"
+S052,syn:S052:p03,reply,pile_on,critique,False,nobody cares. attention seeker.
+S052,syn:S052:p04,reply,pile_on,neutral,False,lol you'll wash out in a year
+S052,syn:S052:p05,reply,pile_on,neutral,False,pathetic bragging
+S052,syn:S052:p06,reply,not_pile_on,neutral,False,Congratulations!! Huge accomplishment.
+S053,syn:S053:p01,quote,excluded,mockery,True,💀
+S053,syn:S053:p02,quote,excluded,mockery,True,😂😂😂
+S053,syn:S053:p03,quote,excluded,mockery,True,💀💀
+S053,syn:S053:p04,quote,excluded,mockery,True,lmaooo
+S053,syn:S053:p05,quote,excluded,mockery,True,😭
+S053,syn:S053:p06,quote,excluded,mockery,True,💀
+S053,syn:S053:p07,quote,excluded,mockery,True,😂
+S053,syn:S053:p08,quote,excluded,mockery,True,the 'sushi' 💀

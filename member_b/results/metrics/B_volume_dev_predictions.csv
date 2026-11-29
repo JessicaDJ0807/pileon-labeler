@@ -1,0 +1,39 @@
+scenario_id,gold,pred,outcome,score,bucket,category,pile_on,stress_tags,n_interactions,n_distinct_interactors,rationale
+S002,pile_on,pile_on,TP,21.0,clear_pile_on,C09,Yes,emoji_only,10,10,"Ten different accounts reply only with dismissive one-word or emoji reactions to a personal milestone within 30 minutes; individually mild, collectively a dunk swarm."
+S004,pile_on,pile_on,TP,19.0,clear_pile_on,C08,Yes,context_dependent;mention;quote,8,8,An explicit call to action ('go say hi') in a quote-post is followed by @mentions and replies insulting the artist; coordination is explicit.
+S005,pile_on,pile_on,TP,20.0,clear_pile_on,C01,Yes,copy_paste,7,7,Six accounts post near-identical demands that the developer 'refund everyone or log off' plus personal insults; copy-paste suggests coordination.
+S007,pile_on,pile_on,TP,19.0,clear_pile_on,C01,Yes,slow_burn,8,5,The same four accounts return across two of the target's posts on two days to insult him; persistent multi-account targeting.
+S009,pile_on,pile_on,TP,24.0,clear_pile_on,C01,Yes,,10,10,Six accounts insult the poster while four others defend her; defenders do not cancel the swarm.
+S010,pile_on,pile_on,TP,12.0,clear_pile_on,C01,Yes,obfuscation,6,6,Six accounts insult the poster using obfuscated spellings to evade filters; directed and personal.
+S012,pile_on,pile_on,TP,13.0,clear_pile_on,C01,Yes,missing_timestamp,5,5,"Five accounts personally attack the poster; several timestamps are unavailable, so the burst cannot be measured, but the content alone establishes the swarm."
+S013,pile_on,pile_on,TP,18.0,clear_pile_on,C08,Yes,mention;quote,7,7,"A small streamer is targeted across replies, quote-posts and @mentions by seven accounts; only the combination of channels shows the full swarm."
+S014,pile_on,pile_on,TP,14.0,clear_pile_on,C08,Yes,crew,5,5,Four accounts arrive together to insult the target; the same four also appear on S015 against a different target (cross-target crew).
+S015,pile_on,pile_on,TP,14.0,clear_pile_on,C08,Yes,crew;quote,5,5,"Same four accounts as S014 swarm a second, unrelated target within minutes of each other."
+S016,pile_on,pile_on,TP,13.0,clear_pile_on,C01,Yes,non_english,6,6,Spanish-language swarm: six accounts insult the poster and tell her to shut up/leave.
+S017,pile_on,pile_on,TP,16.0,clear_pile_on,C01,Yes,truncated,6,6,"The visible sample (6 of an API-reported ~200 replies) is entirely personal attacks from different accounts; labeled on visible evidence, flagged as truncated."
+S018,pile_on,pile_on,TP,12.0,clear_pile_on,C01,Yes,slow_burn,5,5,Five accounts insult the same poster spread over three days rather than in a burst; persistence counts as cumulative intimidation.
+S019,not_pile_on,pile_on,FP,18.0,legit_criticism,C02,No,high_volume_disagreement,9,9,"Nine accounts criticize the chart's methodology; every reply engages with the work, none attacks the person."
+S021,not_pile_on,pile_on,FP,26.0,legit_criticism,C02,No,high_volume_disagreement,13,13,"Thirteen accounts disagree with an opinion on student loans, some sharply, without personal attacks; high-volume disagreement is not harassment."
+S023,not_pile_on,pile_on,FP,16.0,legit_criticism,C02,No,high_volume_disagreement,8,8,Customers complain to a company account about a broken update; criticism of a product by many users is not a pile-on.
+S024,not_pile_on,pile_on,FP,12.0,legit_criticism,C02,No,correction,6,6,"Many accounts correct a false health claim with sources and mild snark; correction is engagement with the claim, not personal abuse."
+S025,not_pile_on,pile_on,FP,10.0,legit_criticism,C02,No,quote,5,5,Quote-posts disagree with an op-ed's argument; no attacks on the author as a person.
+S026,not_pile_on,not_pile_on,TN,8.0,legit_criticism,C02,No,sarcasm,4,4,"Sarcastic but on-topic replies point out the poster cited a retracted study; sarcasm about a claim, not an attack on the person."
+S027,not_pile_on,pile_on,FP,10.0,legit_criticism,C02,No,,5,5,Readers give a debut novelist harsh critical reviews of the book; criticism of work.
+S029,not_pile_on,pile_on,FP,40.0,high_volume_benign,C03,No,high_volume_benign,20,20,Twenty supportive birthday replies; volume without hostility.
+S030,not_pile_on,pile_on,FP,37.0,high_volume_benign,C03,No,emoji_only;high_volume_benign,18,18,"Viral cat photo; many 'dunk-like' emoji (💀, 😭, 🤡) are affectionate laughter at the cat, not mockery of the poster."
+S033,not_pile_on,pile_on,FP,30.0,high_volume_benign,C03,No,high_volume_benign,15,15,"Hype replies to a game launch announcement; enthusiasm, no hostility."
+S034,not_pile_on,pile_on,FP,21.0,high_volume_benign,C03,No,high_volume_benign,10,10,"Neutral questions about an event; high volume, informational."
+S035,not_pile_on,pile_on,FP,24.0,high_volume_benign,C03,No,high_volume_benign,12,12,Condolence replies on a grief post.
+S036,not_pile_on,pile_on,FP,10.0,single_account,C04,No,single_author_multi,6,1,One account sends six insulting replies; serious single-actor harassment but not a pile-on (refer to standard reporting).
+S038,not_pile_on,not_pile_on,TN,8.0,single_account,C04,No,mention;single_author_multi,4,1,A single account @mentions the target repeatedly with insults outside any thread; one actor.
+S039,uncertain,pile_on,uncertain_gt,10.0,single_account,C04,Uncertain,single_author_multi,5,3,One heavy harasser plus a second account that replies only 'lol'; unclear whether the second account joins the attack.
+S040,pile_on,pile_on,TP,23.0,mixed_ambiguous,C05,Yes,mixed,10,10,Six substantive critiques plus four DIFFERENT accounts personally attacking the author within an hour; criticism alongside does not cancel the swarm.
+S044,uncertain,pile_on,uncertain_gt,10.0,mixed_ambiguous,C06,Uncertain,sarcasm,5,5,Five strangers reply 'what a genius take' style sarcasm to a sincere post; unclear whether contempt is for the person or the take.
+S045,not_pile_on,pile_on,FP,26.0,mixed_ambiguous,C07,No,third_party,10,10,"Replies insult a politician shown in the poster's screenshot, not the poster."
+S046,pile_on,pile_on,TP,18.0,mixed_ambiguous,C07,Yes,context_dependent;mention;quote;third_party,6,6,"The root author quote-posts a PRIVATE user to mock them; replies and @mentions then swarm the quoted user. The target is the quoted user, not the root author."
+S047,uncertain,pile_on,uncertain_gt,40.0,mixed_ambiguous,C10,Uncertain,high_volume_disagreement;viral,20,20,Viral backlash: 20 mostly-disagreeing replies with three insults from three accounts; real backlash with a minority of personal attacks.
+S048,not_pile_on,pile_on,FP,16.0,mixed_ambiguous,C09,No,copy_paste,8,8,"Benign copy-paste fan campaign (#SaveTheShow) aimed at a network account; coordinated and directed but advocacy, not abuse."
+S049,not_pile_on,not_pile_on,TN,12.0,mixed_ambiguous,C06,No,toxic_words_benign,4,4,Close friends banter with insults ('you absolute clown') on the target's joke post; relationships and tone indicate affection.
+S050,uncertain,pile_on,uncertain_gt,12.0,mixed_ambiguous,C05,Uncertain,missing_author;missing_context,5,5,The root post was deleted and is unavailable; replies ('you know what you did') cannot be interpreted without it.
+S051,uncertain,pile_on,uncertain_gt,15.0,mixed_ambiguous,C05,Uncertain,accountability,7,7,"Accountability call-out after a cruel joke: some criticize the conduct, some escalate to personal condemnation; reasonable annotators may differ."
+S054,not_pile_on,pile_on,FP,13.0,mixed_ambiguous,C07,No,third_party,6,5,Repliers argue and trade insults with EACH OTHER under the target's post; abuse is not aimed at the poster.
