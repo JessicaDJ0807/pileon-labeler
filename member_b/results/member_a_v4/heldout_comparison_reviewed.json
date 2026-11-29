@@ -1,0 +1,227 @@
+{
+  "split": "heldout",
+  "labels": "human-reviewed",
+  "systems": {
+    "A_v4_nli": {
+      "name": "Member A v4 (local NLI, real labeler)",
+      "strict_review_as_negative": {
+        "n": 15,
+        "review_predictions": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "tn": 9,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "fpr": 0.0,
+        "recall_ci95": [
+          0.0,
+          0.3903
+        ],
+        "fpr_ci95": [
+          0.0,
+          0.2992
+        ]
+      },
+      "review_excluded": {
+        "n": 14,
+        "review_predictions": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "tn": 9,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "fpr": 0.0,
+        "recall_ci95": [
+          0.0,
+          0.4345
+        ],
+        "fpr_ci95": [
+          0.0,
+          0.2992
+        ]
+      }
+    },
+    "B_volume": {
+      "name": "Baseline: volume",
+      "strict_review_as_negative": {
+        "n": 15,
+        "review_predictions": 0,
+        "tp": 5,
+        "fp": 9,
+        "fn": 1,
+        "tn": 0,
+        "precision": 0.35714285714285715,
+        "recall": 0.8333333333333334,
+        "f1": 0.5,
+        "fpr": 1.0,
+        "recall_ci95": [
+          0.4365,
+          0.9699
+        ],
+        "fpr_ci95": [
+          0.7008,
+          1.0
+        ]
+      },
+      "review_excluded": {
+        "n": 15,
+        "review_predictions": 0,
+        "tp": 5,
+        "fp": 9,
+        "fn": 1,
+        "tn": 0,
+        "precision": 0.35714285714285715,
+        "recall": 0.8333333333333334,
+        "f1": 0.5,
+        "fpr": 1.0,
+        "recall_ci95": [
+          0.4365,
+          0.9699
+        ],
+        "fpr_ci95": [
+          0.7008,
+          1.0
+        ]
+      }
+    },
+    "B_volume_authors": {
+      "name": "Baseline: distinct authors",
+      "strict_review_as_negative": {
+        "n": 15,
+        "review_predictions": 0,
+        "tp": 5,
+        "fp": 9,
+        "fn": 1,
+        "tn": 0,
+        "precision": 0.35714285714285715,
+        "recall": 0.8333333333333334,
+        "f1": 0.5,
+        "fpr": 1.0,
+        "recall_ci95": [
+          0.4365,
+          0.9699
+        ],
+        "fpr_ci95": [
+          0.7008,
+          1.0
+        ]
+      },
+      "review_excluded": {
+        "n": 15,
+        "review_predictions": 0,
+        "tp": 5,
+        "fp": 9,
+        "fn": 1,
+        "tn": 0,
+        "precision": 0.35714285714285715,
+        "recall": 0.8333333333333334,
+        "f1": 0.5,
+        "fpr": 1.0,
+        "recall_ci95": [
+          0.4365,
+          0.9699
+        ],
+        "fpr_ci95": [
+          0.7008,
+          1.0
+        ]
+      }
+    },
+    "B_hostile_lexicon": {
+      "name": "Baseline: hostile lexicon",
+      "strict_review_as_negative": {
+        "n": 15,
+        "review_predictions": 0,
+        "tp": 6,
+        "fp": 4,
+        "fn": 0,
+        "tn": 5,
+        "precision": 0.6,
+        "recall": 1.0,
+        "f1": 0.7499999999999999,
+        "fpr": 0.4444444444444444,
+        "recall_ci95": [
+          0.6097,
+          1.0
+        ],
+        "fpr_ci95": [
+          0.1888,
+          0.7334
+        ]
+      },
+      "review_excluded": {
+        "n": 15,
+        "review_predictions": 0,
+        "tp": 6,
+        "fp": 4,
+        "fn": 0,
+        "tn": 5,
+        "precision": 0.6,
+        "recall": 1.0,
+        "f1": 0.7499999999999999,
+        "fpr": 0.4444444444444444,
+        "recall_ci95": [
+          0.6097,
+          1.0
+        ],
+        "fpr_ci95": [
+          0.1888,
+          0.7334
+        ]
+      }
+    },
+    "discovery_ref": {
+      "name": "A2 discovery.py prototype",
+      "strict_review_as_negative": {
+        "n": 15,
+        "review_predictions": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 5,
+        "tn": 9,
+        "precision": 1.0,
+        "recall": 0.16666666666666666,
+        "f1": 0.2857142857142857,
+        "fpr": 0.0,
+        "recall_ci95": [
+          0.0301,
+          0.5635
+        ],
+        "fpr_ci95": [
+          0.0,
+          0.2992
+        ]
+      },
+      "review_excluded": {
+        "n": 14,
+        "review_predictions": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 4,
+        "tn": 9,
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1": 0.33333333333333337,
+        "fpr": 0.0,
+        "recall_ci95": [
+          0.0362,
+          0.6245
+        ],
+        "fpr_ci95": [
+          0.0,
+          0.2992
+        ]
+      }
+    }
+  },
+  "n_scenarios": 16,
+  "n_uncertain_excluded": 1,
+  "uncertain_excluded_ids": [
+    "S053"
+  ],
+  "v4_claude": "not run: Claude stage 2 needs cached answers for these scenarios (none exist) or paid API calls (not authorized)"
+}

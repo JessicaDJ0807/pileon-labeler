@@ -49,14 +49,26 @@ def score(df: pd.DataFrame, review_as: str) -> dict:
             "fpr_ci95": wilson(fp, fp + tn) if fp + tn else None}
 
 
+REVIEWED = "--reviewed" in sys.argv     # gold from the human-reviewed labels (results/review/)
+SUFFIX = "_reviewed" if REVIEWED else ""
+
+
+def regold(df: pd.DataFrame) -> pd.DataFrame:
+    if not REVIEWED:
+        return df
+    lab = pd.read_csv(ROOT / "results" / "review" / "scenario_labels_reviewed.csv", dtype=str, keep_default_na=False)
+    gold = {r.scenario_id: {"Yes": "pile_on", "No": "not_pile_on"}.get(r.pile_on, "uncertain") for r in lab.itertuples()}
+    return df.assign(gold=df.scenario_id.map(gold))
+
+
 def main():
-    frames, out = {}, {"split": "heldout", "systems": {}}
+    frames, out = {}, {"split": "heldout", "labels": "human-reviewed" if REVIEWED else "original", "systems": {}}
     for key, name in SYSTEMS:
         f = M / f"{key}_heldout_predictions.csv"
         if not f.exists():
             out["systems"][key] = {"name": name, "status": "not run"}
             continue
-        df = pd.read_csv(f, dtype=str, keep_default_na=False)
+        df = regold(pd.read_csv(f, dtype=str, keep_default_na=False))
         frames[key] = df
         out["systems"][key] = {"name": name, "strict_review_as_negative": score(df, "negative"),
                                "review_excluded": score(df, "exclude")}
@@ -66,7 +78,7 @@ def main():
     out["uncertain_excluded_ids"] = sorted(any_df[~any_df.gold.isin(["pile_on", "not_pile_on"])].scenario_id)
     out["v4_claude"] = ("not run: Claude stage 2 needs cached answers for these scenarios (none exist) or paid "
                         "API calls (not authorized)")
-    (OUT / "heldout_comparison.json").write_text(json.dumps(out, indent=2, default=str))
+    (OUT / f"heldout_comparison{SUFFIX}.json").write_text(json.dumps(out, indent=2, default=str))
 
     # per-scenario outcome grid
     eligible = any_df[any_df.gold.isin(["pile_on", "not_pile_on"])].sort_values(["gold", "scenario_id"],
@@ -86,7 +98,7 @@ def main():
                  "FN" if gold[sid] == "pile_on" else "FP")
             cells.append(o)
         lines.append(f"| {sid} | {gold[sid]} | {ninter[sid]} | " + " | ".join(cells) + " |")
-    (OUT / "heldout_per_scenario.md").write_text("\n".join(lines) + "\n")
+    (OUT / f"heldout_per_scenario{SUFFIX}.md").write_text("\n".join(lines) + "\n")
     plot(grid, gold, ninter)
     for key, v in out["systems"].items():
         s = v.get("strict_review_as_negative")
@@ -130,12 +142,15 @@ def plot(grid, gold, ninter):
     ax.legend(handles=[Patch(color=ok, label="correct (TP/TN)"), Patch(color=bad, label="error (FN/FP)"),
                        Patch(color=rev, label="routed to review (no label)")],
               loc="upper center", bbox_to_anchor=(0.45, -0.02), ncol=3, frameon=False, fontsize=8.5)
-    fig.suptitle("Independent synthetic held-out set: per-scenario outcome (14 decided scenarios; 2 Uncertain excluded)",
-                 fontsize=10, y=0.995)
-    fig.text(0.5, -0.03, "Synthetic, designer-intended labels (not human-reviewed). Baselines were tuned on dev only; "
-             "Member A v4 run with its default thresholds, unmodified.", ha="center", fontsize=7.5, color="#57606a")
+    n_unc = 16 - len(grid.index)
+    fig.suptitle(f"Independent synthetic held-out set: per-scenario outcome ({len(grid.index)} decided scenarios; "
+                 f"{n_unc} Uncertain excluded)", fontsize=10, y=0.995)
+    fig.text(0.5, -0.03, ("Labels human-reviewed by one reviewer (AI-suggested, then confirmed or changed). " if REVIEWED else
+                          "Synthetic labels written with AI assistance (not human-reviewed). ")
+             + "Baselines tuned on dev only; Member A v4 run with its default thresholds, unmodified.",
+             ha="center", fontsize=7.5, color="#57606a")
     fig.tight_layout()
-    fig.savefig(FIG / "heldout_v4_vs_baselines.png", dpi=170, bbox_inches="tight")
+    fig.savefig(FIG / f"heldout_v4_vs_baselines{SUFFIX}.png", dpi=170, bbox_inches="tight")
 
 
 if __name__ == "__main__":
